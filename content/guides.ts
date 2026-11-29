@@ -20,6 +20,7 @@ export const GUIDE_IDS = [
   "documents-moroccan-patients",
   "documents-libyan-patients",
   "documents-comparison-maghreb",
+  "endocrinology-treatment-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -108,6 +109,16 @@ export const guides: GuideDefinition[] = [
       fr: "comparaison-documents-maghreb",
       ru: "sravnenie-dokumentov-magriba",
       tr: "magrip-ulkeleri-belge-karsilastirmasi",
+    },
+  },
+  {
+    id: "endocrinology-treatment-turkey",
+    slugs: {
+      ar: "endocrinology-treatment-turkey",
+      en: "endocrinology-treatment-turkey",
+      fr: "traitement-endocrinologie-turquie",
+      ru: "lechenie-endokrinologii-v-turtsii",
+      tr: "turkiyede-endokrinoloji-tedavisi",
     },
   },
 ];
