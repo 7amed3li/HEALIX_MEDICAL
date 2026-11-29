@@ -21,6 +21,8 @@ type Props = {
   dict: Dictionary;
   serviceOptions: ServiceOption[];
   receiverConfigured: boolean;
+  /** When embedded on a service page, preselect that service in the form. */
+  defaultServiceId?: string;
 };
 
 export function ContactForm({
@@ -28,6 +30,7 @@ export function ContactForm({
   dict,
   serviceOptions,
   receiverConfigured,
+  defaultServiceId,
 }: Props) {
   const f = dict.contact.form;
   const [startedAt] = useState<number>(() => Date.now());
@@ -36,7 +39,7 @@ export function ContactForm({
   const [language, setLanguage] = useState<string>(locale);
   const [contactMethod, setContactMethod] = useState<string>("whatsapp");
   const [contactValue, setContactValue] = useState("");
-  const [service, setService] = useState("");
+  const [service, setService] = useState(defaultServiceId ?? "");
   const [consent, setConsent] = useState(false);
   const [website, setWebsite] = useState(""); // honeypot
 

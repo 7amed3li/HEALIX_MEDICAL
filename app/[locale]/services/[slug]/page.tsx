@@ -6,9 +6,11 @@ import { ArrowLeft, ArrowRight, CheckCircle2, Info, ShieldAlert } from "lucide-r
 import { formatNumber, isLocale, locales, type Locale } from "@/lib/i18n/config";
 import { getDictionary, getServiceDictionary } from "@/lib/i18n/dictionaries";
 import { buildMetadata, absoluteUrl, type LocalizedPaths } from "@/lib/seo/metadata";
-import { serviceJsonLd } from "@/lib/seo/jsonld";
+import { faqPageJsonLd, serviceJsonLd } from "@/lib/seo/jsonld";
 import { getServiceBySlug, services } from "@/content/services";
-import { pagePath, servicePath } from "@/lib/i18n/routes";
+import { guidePath, pagePath, servicePath } from "@/lib/i18n/routes";
+import { ContactForm } from "@/components/forms/ContactForm";
+import type { GuideId } from "@/content/guides";
 import { serviceImage } from "@/lib/service-images";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
@@ -68,14 +70,36 @@ export default async function ServiceDetailPage({ params }: Props) {
   const isTransplant =
     svc.id === "liver-transplantation" || svc.id === "kidney-transplantation";
   const related = services.filter((s) => s.id !== svc.id).slice(0, 4);
-  const jsonLd = serviceJsonLd({
-    locale,
-    name: content.name,
-    description: content.metaDescription,
-    url: absoluteUrl(`/${locale}/services/${svc.slugs[locale]}`),
-    homeLabel: dict.nav.home,
-    servicesLabel: dict.nav.services,
-  });
+  const transplantGuideIds: GuideId[] = [
+    "who-can-be-a-living-donor",
+    "transplant-law-foreign-patients",
+    "ethics-commission-documents-approval",
+  ];
+  const jsonLd = [
+    ...serviceJsonLd({
+      locale,
+      name: content.name,
+      description: content.metaDescription,
+      url: absoluteUrl(`/${locale}/services/${svc.slugs[locale]}`),
+      homeLabel: dict.nav.home,
+      servicesLabel: dict.nav.services,
+      ...(isTransplant
+        ? {
+            relatedGuideUrls: transplantGuideIds.map((id) =>
+              absoluteUrl(guidePath(locale as Locale, id))
+            ),
+          }
+        : {}),
+    }),
+    ...(content.faqs.length > 0 ? [faqPageJsonLd(content.faqs)] : []),
+  ];
+  const serviceOptions = services.map((s) => ({
+    id: s.id,
+    name: serviceDict[s.id].name,
+  }));
+  const receiverConfigured = Boolean(
+    process.env.CONTACT_RECEIVER_URL || process.env.RESEND_API_KEY
+  );
 
   return (
     <>
@@ -249,6 +273,27 @@ export default async function ServiceDetailPage({ params }: Props) {
             </div>
             <div className="lg:col-span-8">
               <FaqAccordion items={content.faqs} defaultOpenIndex={0} />
+            </div>
+          </div>
+
+          {/* 4b. Contact form — the same form as /contact, with this service preselected */}
+          <div className="grid items-start gap-8 border-t border-line-soft pt-14 lg:grid-cols-12">
+            <div className="lg:col-span-4">
+              <h2 className="text-2xl font-semibold text-navy sm:text-[1.7rem]">
+                {dict.contact.title}
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-slate">
+                {dict.contact.lead}
+              </p>
+            </div>
+            <div className="lg:col-span-8">
+              <ContactForm
+                locale={locale as Locale}
+                dict={dict}
+                serviceOptions={serviceOptions}
+                receiverConfigured={receiverConfigured}
+                defaultServiceId={svc.id}
+              />
             </div>
           </div>
 

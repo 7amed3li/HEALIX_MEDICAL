@@ -22,21 +22,33 @@ export function faqPageJsonLd(items: FaqItem[]) {
 /**
  * Organization + WebSite only. HEALIX MEDICAL is a coordination company, so we deliberately do NOT use
  * MedicalOrganization / Hospital / Physician types. No ratings or reviews schema. FAQPage schema is
- * emitted only on the FAQ page and guide pages, built from the exact FAQ content those pages render.
+ * emitted on the FAQ page, guide pages and service pages, built from the exact FAQ content those
+ * pages render.
  */
 export function organizationJsonLd(locale: Locale, description: string) {
   const sameAs = Object.values(siteConfig.social).filter(Boolean);
+  const languageNames = locales.map((l) => localeConfig[l].nativeName);
   return [
     {
       "@context": "https://schema.org",
       "@type": "Organization",
       "@id": organizationId,
       name: siteConfig.brand,
+      alternateName: "Healix",
       url: siteConfig.url,
       description,
       ...(siteConfig.logo ? { logo: `${siteConfig.url}${siteConfig.logo.src}` } : {}),
       ...(siteConfig.contact.email ? { email: siteConfig.contact.email } : {}),
       ...(siteConfig.contact.phone ? { telephone: siteConfig.contact.phone } : {}),
+      knowsLanguage: languageNames,
+      areaServed: { "@type": "Country", name: "Türkiye" },
+      contactPoint: {
+        "@type": "ContactPoint",
+        ...(siteConfig.contact.email ? { email: siteConfig.contact.email } : {}),
+        ...(siteConfig.contact.phone ? { telephone: siteConfig.contact.phone } : {}),
+        contactType: "customer service",
+        availableLanguage: languageNames,
+      },
       sameAs,
     },
     {
@@ -56,6 +68,8 @@ export function serviceJsonLd(args: {
   url: string;
   homeLabel: string;
   servicesLabel: string;
+  /** Guides substantively about this service (e.g. transplant guides for the transplant services). */
+  relatedGuideUrls?: string[];
 }) {
   return [
     {
@@ -71,6 +85,9 @@ export function serviceJsonLd(args: {
       ],
       availableLanguage: locales.map((l) => localeConfig[l].nativeName),
       url: args.url,
+      ...(args.relatedGuideUrls && args.relatedGuideUrls.length > 0
+        ? { isRelatedTo: args.relatedGuideUrls.map((url) => ({ "@type": "Article", url })) }
+        : {}),
     },
     {
       "@context": "https://schema.org",
