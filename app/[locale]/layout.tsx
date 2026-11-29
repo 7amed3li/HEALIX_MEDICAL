@@ -11,6 +11,7 @@ import { Footer } from "@/components/layout/Footer";
 import { MotionProvider } from "@/components/ui/MotionProvider";
 import { SmoothScrollProvider } from "@/components/ui/SmoothScrollProvider";
 import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   subsets: ["latin", "latin-ext", "cyrillic"],
@@ -118,6 +119,7 @@ export default async function LocaleRootLayout({
             <FloatingWhatsApp locale={locale} />
           </SmoothScrollProvider>
         </MotionProvider>
+        <Analytics />
       </body>
     </html>
   );
