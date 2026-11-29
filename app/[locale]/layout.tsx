@@ -62,6 +62,11 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
+  verification: {
+    other: {
+      "naver-site-verification": "7b30034e4f908b1e2d560f72a53a4910e4d4a23f",
+    },
+  },
 };
 
 export function generateStaticParams() {
