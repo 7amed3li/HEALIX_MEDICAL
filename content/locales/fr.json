@@ -287,7 +287,15 @@
     "relatedGuidesTitle": "Autres guides",
     "noticeTitle": "Note importante",
     "ctaTitle": "Une question sur votre situation ?",
-    "ctaText": "Envoyez une courte demande. Merci de ne joindre ni rapport médical ni diagnostic."
+    "ctaText": "Envoyez une courte demande. Merci de ne joindre ni rapport médical ni diagnostic.",
+    "checklistTitle": "Liste des documents (PDF)",
+    "checklistDownload": "Télécharger la liste (PDF)",
+    "checklistCountries": {
+      "algeria": "Algérie",
+      "libya": "Libye",
+      "morocco": "Maroc",
+      "tunisia": "Tunisie"
+    }
   },
   "contact": {
     "metaTitle": "Contacter HEALIX MEDICAL – Faire une demande",

@@ -287,7 +287,15 @@
     "relatedGuidesTitle": "Diğer rehberler",
     "noticeTitle": "Önemli not",
     "ctaTitle": "Durumunuzla ilgili sorunuz mu var?",
-    "ctaText": "Kısa bir başvuru gönderin. Lütfen tıbbi rapor veya tanı bilgisi eklemeyin."
+    "ctaText": "Kısa bir başvuru gönderin. Lütfen tıbbi rapor veya tanı bilgisi eklemeyin.",
+    "checklistTitle": "Belge listesi (PDF)",
+    "checklistDownload": "Listeyi indir (PDF)",
+    "checklistCountries": {
+      "algeria": "Cezayir",
+      "libya": "Libya",
+      "morocco": "Fas",
+      "tunisia": "Tunus"
+    }
   },
   "contact": {
     "metaTitle": "İletişim – HEALIX MEDICAL ile İlk Başvuru",

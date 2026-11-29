@@ -287,7 +287,15 @@
     "relatedGuidesTitle": "Other guides",
     "noticeTitle": "Important note",
     "ctaTitle": "Have a question about your case?",
-    "ctaText": "Send a short enquiry. Please do not include medical reports or diagnoses."
+    "ctaText": "Send a short enquiry. Please do not include medical reports or diagnoses.",
+    "checklistTitle": "Document checklist (PDF)",
+    "checklistDownload": "Download the checklist (PDF)",
+    "checklistCountries": {
+      "algeria": "Algeria",
+      "libya": "Libya",
+      "morocco": "Morocco",
+      "tunisia": "Tunisia"
+    }
   },
   "contact": {
     "metaTitle": "Contact HEALIX MEDICAL – Start Your Enquiry",

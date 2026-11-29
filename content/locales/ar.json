@@ -287,7 +287,15 @@
     "relatedGuidesTitle": "أدلة أخرى",
     "noticeTitle": "تنويه مهم",
     "ctaTitle": "هل لديك سؤال عن حالتك؟",
-    "ctaText": "أرسل طلب تواصل أولي مختصرًا دون إدراج تقارير طبية أو تفاصيل تشخيصية."
+    "ctaText": "أرسل طلب تواصل أولي مختصرًا دون إدراج تقارير طبية أو تفاصيل تشخيصية.",
+    "checklistTitle": "قائمة المستندات (PDF)",
+    "checklistDownload": "تنزيل القائمة (PDF)",
+    "checklistCountries": {
+      "algeria": "الجزائر",
+      "libya": "ليبيا",
+      "morocco": "المغرب",
+      "tunisia": "تونس"
+    }
   },
   "contact": {
     "metaTitle": "تواصل معنا – ابدأ استفسارك الأولي",

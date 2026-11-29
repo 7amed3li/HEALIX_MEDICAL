@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowLeft, ArrowRight, CheckCircle2, Info, ShieldAlert } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, Download, Info, ShieldAlert } from "lucide-react";
 import { isLocale, localeConfig, locales, type Locale } from "@/lib/i18n/config";
 import {
   getDictionary,
@@ -10,7 +10,7 @@ import {
 } from "@/lib/i18n/dictionaries";
 import { buildMetadata, absoluteUrl, type LocalizedPaths } from "@/lib/seo/metadata";
 import { guideJsonLd } from "@/lib/seo/jsonld";
-import { getGuideBySlug, guides } from "@/content/guides";
+import { getGuideBySlug, guides, type GuideId } from "@/content/guides";
 import { guidePath, pagePath, servicePath } from "@/lib/i18n/routes";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { GuideIcon } from "@/components/guides/GuideIcon";
@@ -79,6 +79,15 @@ export default async function GuideDetailPage({ params }: Props) {
     faqs: content.faqs,
   });
   const otherGuides = guides.filter((g) => g.id !== guide.id);
+  /** Downloadable PDF checklists exist for the four country document guides and the comparison. */
+  const CHECKLIST_COUNTRIES: Partial<Record<GuideId, string[]>> = {
+    "documents-algerian-patients": ["algeria"],
+    "documents-libyan-patients": ["libya"],
+    "documents-moroccan-patients": ["morocco"],
+    "documents-tunisian-patients": ["tunisia"],
+    "documents-comparison-maghreb": ["algeria", "libya", "morocco", "tunisia"],
+  };
+  const checklistCountries = CHECKLIST_COUNTRIES[guide.id] ?? [];
   const transplantServices = ["kidney-transplantation", "liver-transplantation"] as const;
 
   const updatedLabel = new Intl.DateTimeFormat(localeConfig[locale].htmlLang, {
@@ -229,6 +238,33 @@ export default async function GuideDetailPage({ params }: Props) {
               {dict.legal.updated}: <time dateTime={content.updated}>{updatedLabel}</time>
             </p>
           </div>
+
+          {/* 5b. Downloadable PDF checklist (country document guides + comparison only) */}
+          {checklistCountries.length > 0 && (
+            <div className="rounded-[1.5rem] border border-line-soft bg-white p-6 shadow-soft">
+              <h2 className="text-sm font-bold text-navy">
+                {dict.guidesPage.checklistTitle}
+              </h2>
+              <div className="mt-4 flex flex-wrap gap-3">
+                {checklistCountries.map((country) => (
+                  <a
+                    key={country}
+                    href={`/checklists/${country}-${locale}.pdf`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line bg-mist-soft px-5 py-2.5 text-sm font-semibold text-navy transition-colors hover:border-ice hover:bg-mist"
+                  >
+                    <Download className="h-4 w-4 text-action" aria-hidden="true" />
+                    <span>
+                      {checklistCountries.length > 1
+                        ? `${dict.guidesPage.checklistCountries[country as keyof typeof dict.guidesPage.checklistCountries]} (PDF)`
+                        : dict.guidesPage.checklistDownload}
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* 6. CTA banner */}
           <div className="on-dark surface-dark grain relative overflow-hidden rounded-[2rem] p-8 shadow-lift sm:p-11 lg:flex lg:items-center lg:justify-between lg:gap-10">
