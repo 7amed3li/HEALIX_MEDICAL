@@ -109,7 +109,8 @@
     "intro": "Living with Parkinson’s disease often involves long-term care from several specialists. HEALIX MEDICAL helps patients and families who want to explore care options in Türkiye to start a clear, respectful conversation with the relevant medical teams.",
     "overview": [
       "Parkinson’s disease is a progressive neurological condition that affects movement and can also affect other aspects of daily life. Care is planned by neurologists and, where relevant, by other specialists such as neurosurgeons, physiotherapists and speech therapists.",
-      "Which assessments or treatments may be appropriate is decided by the medical team after its own evaluation. HEALIX MEDICAL does not recommend therapies and does not comment on a patient's suitability for any procedure."
+      "Which assessments or treatments may be appropriate is decided by the medical team after its own evaluation. HEALIX MEDICAL does not recommend therapies and does not comment on a patient's suitability for any procedure.",
+      "Some patients ask about stem cell therapies. These approaches aim to replace the dopaminergic neurons that have been lost or to support their function, using embryonic, mesenchymal, neural or induced pluripotent cells. They remain at the research stage: clinical trials are under way in several countries, and they are not an established treatment for the disease today. Any possibility in this area is assessed case by case, solely by the specialists of the treating facility, after review of the complete medical file. Sources: World Health Organization, “Parkinson disease” fact sheet; Isaković et al., Journal of Molecular Medicine, 2025 (PubMed). Information verified on 29 November 2026."
     ],
     "coordination": [
       "Listening to what the patient and family hope to learn, in plain language.",
@@ -148,6 +149,14 @@
       {
         "q": "Why is this listed as a separate service?",
         "a": "This service name follows the HEALIX MEDICAL brochure. In practice, your enquiry is directed to the appropriate neurology-related team chosen by the medical provider."
+      },
+      {
+        "q": "Can cell therapy cure Parkinson’s disease?",
+        "a": "No scientific evidence supports that claim. Current studies assess safety and possible effects on symptoms; long-term effectiveness has not been demonstrated."
+      },
+      {
+        "q": "How is a request concerning stem cells handled?",
+        "a": "Your file is forwarded to the neurology team of the facility concerned, which alone decides on the next steps. HEALIX MEDICAL coordinates the exchanges and the transmission of documents, without taking part in the medical assessment."
       }
     ],
     "cta": "Enquire about coordination for this service"
@@ -466,7 +475,8 @@
     "intro": "Heart-related questions call for careful medical assessment. HEALIX MEDICAL helps international patients plan a non-urgent enquiry with cardiology teams in Türkiye and keeps communication organised.",
     "overview": [
       "Cardiology deals with the heart and blood vessels, including rhythm problems, coronary artery disease, heart valve conditions and heart failure. Cardiologists may work with cardiovascular surgeons when surgical assessment is needed.",
-      "Tests, procedures and treatment plans are decided by the cardiology team. HEALIX MEDICAL does not provide medical opinions, and it is not suitable for urgent or emergency situations."
+      "Tests, procedures and treatment plans are decided by the cardiology team. HEALIX MEDICAL does not provide medical opinions, and it is not suitable for urgent or emergency situations.",
+      "Among the vascular conditions followed in cardiology is renal artery stenosis: a narrowing of one or both arteries supplying the kidneys, most often linked to atherosclerosis. It can cause high blood pressure that is difficult to balance and a progressive decline in kidney function, often without symptoms at first. Diagnosis rests on imaging — duplex ultrasound, CT angiography or MR angiography. Management generally combines medication for blood pressure and, depending on the situation, angioplasty with stent placement or surgery, decided by the medical team. Sources: National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), “Renal Artery Stenosis”; MedlinePlus, “Renovascular hypertension”. Information verified on 29 November 2026."
     ],
     "coordination": [
       "Handling non-urgent enquiries and explaining the coordination process.",
@@ -505,6 +515,14 @@
       {
         "q": "Do you work with heart surgeons?",
         "a": "If the cardiology team considers surgical assessment, it is arranged by the medical provider. We coordinate communication only."
+      },
+      {
+        "q": "What signs can point to renal artery stenosis?",
+        "a": "Blood pressure that appears suddenly, worsens quickly or resists several medications, together with an unexplained decline in kidney function. Only imaging examinations confirm the diagnosis."
+      },
+      {
+        "q": "Is a stent always necessary for renal artery stenosis?",
+        "a": "No. Many situations are managed with medication and monitoring; the decision on angioplasty or surgery belongs to the cardiology and nephrology team after a complete assessment."
       }
     ],
     "cta": "Enquire about coordination for this service"

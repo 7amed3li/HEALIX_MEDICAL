@@ -109,7 +109,8 @@
     "intro": "Vivre avec la maladie de Parkinson implique souvent un suivi pluridisciplinaire au long cours. HEALIX MEDICAL accompagne les patients et leurs familles souhaitant s’informer sur une prise en charge en Turquie pour organiser un premier échange clair avec les équipes concernées.",
     "overview": [
       "La maladie de Parkinson est une affection neurologique évolutive touchant le mouvement et d’autres aspects du quotidien. La prise en charge est définie par des neurologues et, selon les cas, par des neurochirurgiens et des spécialistes de la rééducation.",
-      "Les bilans ou traitements appropriés sont décidés uniquement par l’équipe médicale après évaluation. HEALIX MEDICAL ne recommande aucun traitement et ne se prononce pas sur l’indication d’une intervention."
+      "Les bilans ou traitements appropriés sont décidés uniquement par l’équipe médicale après évaluation. HEALIX MEDICAL ne recommande aucun traitement et ne se prononce pas sur l’indication d’une intervention.",
+      "Certains patients s’interrogent sur les thérapies à base de cellules souches. Ces approches visent à remplacer les neurones dopaminergiques perdus ou à soutenir leur fonctionnement, à partir de cellules embryonnaires, mésenchymateuses, neurales ou pluripotentes induites. Elles restent au stade de la recherche : des essais cliniques sont en cours dans plusieurs pays, sans constituer à ce jour un traitement établi de la maladie. Toute possibilité dans ce domaine s’apprécie au cas par cas, uniquement par les spécialistes de l’établissement traitant, après examen du dossier médical complet. Sources : Organisation mondiale de la santé, fiche d’information « Maladie de Parkinson » ; Isaković et al., Journal of Molecular Medicine, 2025 (PubMed). Informations vérifiées le 29 novembre 2026."
     ],
     "coordination": [
       "Écouter avec attention ce que le patient et sa famille souhaitent explorer.",
@@ -148,6 +149,14 @@
       {
         "q": "Pourquoi ce service porte-t-il le nom de la maladie ?",
         "a": "Cet intitulé reprend la brochure officielle de HEALIX MEDICAL. En pratique, votre demande est orientée vers l’équipe de neurologie compétente."
+      },
+      {
+        "q": "La thérapie cellulaire peut-elle guérir la maladie de Parkinson ?",
+        "a": "Aucune donnée scientifique ne permet de l’affirmer. Les travaux actuels évaluent la sécurité et des effets possibles sur les symptômes ; l’efficacité à long terme n’est pas démontrée."
+      },
+      {
+        "q": "Comment une demande portant sur les cellules souches est-elle traitée ?",
+        "a": "Votre dossier est transmis à l’équipe de neurologie de l’établissement concerné, qui décide seule de la suite à donner. HEALIX MEDICAL coordonne les échanges et la transmission des documents, sans intervenir dans l’évaluation médicale."
       }
     ],
     "cta": "Demander une coordination pour ce service"
@@ -466,7 +475,8 @@
     "intro": "Les questions touchant au cœur appellent une évaluation médicale attentive. HEALIX MEDICAL aide les patients internationaux à organiser une demande non urgente auprès d’équipes de cardiologie en Turquie.",
     "overview": [
       "La cardiologie prend en charge les affections du cœur et des vaisseaux — troubles du rythme, maladie coronarienne, valvulopathies, insuffisance cardiaque — parfois en lien avec la chirurgie cardiovasculaire.",
-      "Les examens, actes et traitements sont décidés par l’équipe de cardiologie. HEALIX MEDICAL ne donne aucun avis médical et n’intervient pas pour les urgences."
+      "Les examens, actes et traitements sont décidés par l’équipe de cardiologie. HEALIX MEDICAL ne donne aucun avis médical et n’intervient pas pour les urgences.",
+      "Parmi les affections vasculaires suivies en cardiologie figure la sténose de l’artère rénale : un rétrécissement d’une ou des deux artères qui irriguent les reins, le plus souvent lié à l’athérosclérose. Elle peut provoquer une hypertension artérielle difficile à équilibrer et une baisse progressive de la fonction rénale, souvent sans symptôme au départ. Le diagnostic repose sur l’imagerie — échographie duplex, angioscanner ou angio-IRM. La prise en charge associe en général un traitement médicamenteux de la pression artérielle et, selon la situation, une angioplastie avec pose de stent ou une chirurgie, décidés par l’équipe médicale. Sources : National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), « Renal Artery Stenosis » ; MedlinePlus, « Renovascular hypertension ». Informations vérifiées le 29 novembre 2026."
     ],
     "coordination": [
       "Traiter les demandes non urgentes et expliquer le processus de coordination.",
@@ -505,6 +515,14 @@
       {
         "q": "Travaillez-vous aussi pour des demandes de chirurgie cardiaque ?",
         "a": "Si l’équipe de cardiologie estime qu’un avis chirurgical est pertinent, l’établissement médical l’organise ; nous coordonnons uniquement la communication."
+      },
+      {
+        "q": "Quels signes peuvent faire suspecter une sténose de l’artère rénale ?",
+        "a": "Une hypertension qui apparaît brutalement, qui s’aggrave rapidement ou qui résiste à plusieurs médicaments, ainsi qu’une dégradation inexpliquée de la fonction rénale. Seuls des examens d’imagerie confirment le diagnostic."
+      },
+      {
+        "q": "Un stent est-il toujours nécessaire en cas de sténose de l’artère rénale ?",
+        "a": "Non. Beaucoup de situations sont gérées par les médicaments et la surveillance ; la décision d’une angioplastie ou d’une chirurgie appartient à l’équipe de cardiologie et de néphrologie après bilan complet."
       }
     ],
     "cta": "Demander une coordination pour ce service"

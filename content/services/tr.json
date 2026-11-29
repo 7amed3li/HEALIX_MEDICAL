@@ -109,7 +109,8 @@
     "intro": "Parkinson hastalığıyla yaşamak çoğu zaman birden fazla uzmanlık dalının uzun süreli takibini gerektirir. HEALIX MEDICAL, Türkiye’deki bakım seçeneklerini araştırmak isteyen hasta ve ailelerin ilgili tıbbi ekiplerle net bir iletişim başlatmasına yardımcı olur.",
     "overview": [
       "Parkinson hastalığı hareketi ve günlük yaşamın farklı yönlerini etkileyebilen ilerleyici bir nörolojik durumdur. Bakım planlaması nörologlar ve gerektiğinde beyin cerrahları ile rehabilitasyon uzmanları tarafından yapılır.",
-      "Hangi değerlendirme veya tedavilerin uygun olacağına tıbbi ekip kendi muayenesi sonrasında karar verir. HEALIX MEDICAL tedavi önermez ve herhangi bir işleme uygunluk konusunda görüş bildirmez."
+      "Hangi değerlendirme veya tedavilerin uygun olacağına tıbbi ekip kendi muayenesi sonrasında karar verir. HEALIX MEDICAL tedavi önermez ve herhangi bir işleme uygunluk konusunda görüş bildirmez.",
+      "Bazı hastalar kök hücre tedavileri hakkında soru soruyor. Bu yaklaşımlar, kaybedilen dopaminerjik nöronların yerini almayı veya işlevlerini desteklemeyi amaçlar; embriyonik, mezenkimal, nöral veya uyarılmış pluripotent hücreler kullanılır. Henüz araştırma aşamasındadırlar: birçok ülkede klinik çalışmalar sürmektedir ve bugün için hastalığın yerleşik bir tedavisi değildirler. Bu alandaki her olasılık, yalnızca tedaviyi üstlenen kurumun uzmanları tarafından, tıbbi dosyanın tamamı incelendikten sonra, vaka bazında değerlendirilir. Kaynaklar: Dünya Sağlık Örgütü, “Parkinson hastalığı” bilgi notu; Isaković ve ark., Journal of Molecular Medicine, 2025 (PubMed). Bilgiler 29 Kasım 2026 tarihinde doğrulandı."
     ],
     "coordination": [
       "Hasta ve ailesinin ne öğrenmek istediğini sade bir dille dinlemek.",
@@ -148,6 +149,14 @@
       {
         "q": "Bu başlık neden ayrı bir hizmet olarak yer alıyor?",
         "a": "Bu hizmet adı HEALIX MEDICAL broşürünü izler. Uygulamada başvurunuz sağlık kuruluşunun ilgili nöroloji ekibine yönlendirilir."
+      },
+      {
+        "q": "Hücre tedavisi Parkinson hastalığını iyileştirebilir mi?",
+        "a": "Bunu destekleyen bilimsel bir kanıt yoktur. Mevcut çalışmalar güvenliği ve belirtiler üzerindeki olası etkileri değerlendirmektedir; uzun vadeli etkinlik gösterilmemiştir."
+      },
+      {
+        "q": "Kök hücreyle ilgili bir talep nasıl ele alınır?",
+        "a": "Dosyanız ilgili kurumun nöroloji ekibine iletilir; sonraki adımlara yalnızca bu ekip karar verir. HEALIX MEDICAL, tıbbi değerlendirmeye katılmadan yazışmaları ve belge iletimini koordine eder."
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin"
@@ -466,7 +475,8 @@
     "intro": "Kalple ilgili sorular dikkatli tıbbi değerlendirme gerektirir. HEALIX MEDICAL, uluslararası hastaların Türkiye’deki kardiyoloji ekipleriyle acil olmayan başvurularını planlamasına ve iletişimi düzenli tutmasına yardımcı olur.",
     "overview": [
       "Kardiyoloji; ritim bozuklukları, koroner arter hastalığı, kalp kapak rahatsızlıkları ve kalp yetmezliği dahil kalp ve kan damarlarıyla ilgilenir. Cerrahi değerlendirme gerektiğinde kardiyologlar kalp ve damar cerrahlarıyla birlikte çalışabilir.",
-      "Tetkikler, işlemler ve tedavi planları kardiyoloji ekibi tarafından kararlaştırılır. HEALIX MEDICAL tıbbi görüş vermez ve acil durumlar için uygun değildir."
+      "Tetkikler, işlemler ve tedavi planları kardiyoloji ekibi tarafından kararlaştırılır. HEALIX MEDICAL tıbbi görüş vermez ve acil durumlar için uygun değildir.",
+      "Kardiyolojide izlenen damar hastalıkları arasında renal arter stenozu da yer alır: böbrekleri besleyen bir veya iki arterin, çoğunlukla ateroskleroza bağlı daralması. Dengelenmesi zor yüksek tansiyona ve böbrek işlevinde ilerleyici azalmaya yol açabilir; başlangıçta çoğu zaman belirti vermez. Tanı görüntülemeye dayanır — dupleks ultrason, BT anjiyografi veya MR anjiyografi. Tedavi genellikle tansiyon ilaçlarını ve duruma göre stent yerleştirilen anjiyoplasti veya cerrahiyi birleştirir; karar tıbbi ekibindir. Kaynaklar: National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), “Renal Artery Stenosis”; MedlinePlus, “Renovascular hypertension”. Bilgiler 29 Kasım 2026 tarihinde doğrulandı."
     ],
     "coordination": [
       "Acil olmayan başvuruları ele almak ve koordinasyon sürecini açıklamak.",
@@ -505,6 +515,14 @@
       {
         "q": "Kalp cerrahlarıyla da çalışıyor musunuz?",
         "a": "Kardiyoloji ekibi cerrahi değerlendirme gerektiğini düşünürse bu süreç sağlık kuruluşu tarafından düzenlenir; biz yalnızca iletişimi koordine ederiz."
+      },
+      {
+        "q": "Hangi işaretler renal arter stenozuna işaret edebilir?",
+        "a": "Aniden ortaya çıkan, hızla kötüleşen veya birden çok ilaca dirençli yüksek tansiyon ile açıklanamayan böbrek işlevi kaybı. Tanıyı yalnızca görüntüleme incelemeleri doğrular."
+      },
+      {
+        "q": "Renal arter stenozunda stent her zaman gerekli midir?",
+        "a": "Hayır. Birçok durum ilaç ve izlemle yönetilir; anjiyoplasti veya cerrahi kararı, tam değerlendirmenin ardından kardiyoloji ve nefroloji ekibinindir."
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin"
