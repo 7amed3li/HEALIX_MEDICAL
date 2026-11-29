@@ -12,6 +12,7 @@ import { MotionProvider } from "@/components/ui/MotionProvider";
 import { SmoothScrollProvider } from "@/components/ui/SmoothScrollProvider";
 import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
 import { Analytics } from "@vercel/analytics/next";
+import { ClickTracker } from "@/components/ui/ClickTracker";
 
 const inter = Inter({
   subsets: ["latin", "latin-ext", "cyrillic"],
@@ -120,6 +121,7 @@ export default async function LocaleRootLayout({
           </SmoothScrollProvider>
         </MotionProvider>
         <Analytics />
+        <ClickTracker />
       </body>
     </html>
   );

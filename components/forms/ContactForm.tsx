@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@vercel/analytics";
 import Link from "next/link";
 import { AlertCircle, CheckCircle2, Info, Mail, Phone } from "lucide-react";
 import { TactileButton } from "@/components/ui/TactileButton";
@@ -92,6 +93,7 @@ export function ContactForm({
     setErrors([]);
 
     if (!receiverConfigured) {
+      track("contact_form_submit", { service: check.data.service, locale, via: "mailto" });
       const url = buildMailtoUrl(check.data);
       setMailtoHref(url);
       setStatus("unavailable");
@@ -113,6 +115,7 @@ export function ContactForm({
         }),
       });
       if (res.status === 503) {
+        track("contact_form_submit", { service: check.data.service, locale, via: "mailto" });
         const url = buildMailtoUrl(check.data);
         setMailtoHref(url);
         setStatus("unavailable");
@@ -120,6 +123,7 @@ export function ContactForm({
           window.location.href = url;
         }
       } else if (res.ok) {
+        track("contact_form_submit", { service: check.data.service, locale, via: "form" });
         setStatus("success");
       } else {
         setStatus("error");
