@@ -67,6 +67,7 @@ export const metadata: Metadata = {
   verification: {
     other: {
       "naver-site-verification": "7b30034e4f908b1e2d560f72a53a4910e4d4a23f",
+      "yandex-verification": "2379258c310b3ef8",
     },
   },
 };
