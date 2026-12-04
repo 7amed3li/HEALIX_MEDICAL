@@ -188,6 +188,73 @@
       }
     ]
   },
+  "brandPage": {
+    "metaTitle": "Healix, tourisme médical à Istanbul – HEALIX MEDICAL",
+    "metaDescription": "La page officielle de HEALIX MEDICAL, le service de coordination des patients internationaux à Istanbul : ce que nous coordonnons, les services couverts et comment nous joindre directement.",
+    "title": "Healix, tourisme médical à Istanbul",
+    "lead": "Ceci est la page officielle de HEALIX MEDICAL, le service de coordination des patients internationaux à Istanbul. Elle explique ce que nous coordonnons, les services que nous couvrons et comment commencer votre demande.",
+    "aboutTitle": "Qu'est-ce que Healix ?",
+    "about": [
+      "HEALIX MEDICAL est un service de coordination pour les patients internationaux. HEALIX MEDICAL coordonne la communication avec 33 établissements de santé conventionnés en Turquie dans le cadre d'accords existants, dont les hôpitaux Medical Park et Liv Hospital et leurs centres universitaires affiliés.",
+      "Notre nom s'écrit Healix. Si une recherche sur notre nom vous a mené à des pages sans rapport, cette page est la bonne : ceci est le site officiel de HEALIX MEDICAL pour la coordination des patients internationaux.",
+      "Nous sommes un service de coordination et de communication pour les patients internationaux, et non un hôpital ou un prestataire de soins. Le diagnostic, l'éligibilité, les décisions de traitement et les soins médicaux relèvent de l'hôpital et de l'équipe médicale agréés, et nous ne promettons ni résultat de traitement, ni acceptation, ni taux de réussite."
+    ],
+    "servicesTitle": "Douze domaines pour lesquels nous coordonnons les demandes",
+    "servicesLead": "Pour chaque service, notre rôle se limite à coordonner la communication, tandis que l'équipe médicale agréée réalise l'évaluation et prend la décision clinique.",
+    "steps": [
+      {
+        "title": "Premier contact",
+        "text": "Vous envoyez une courte demande indiquant votre nom, votre pays, votre langue préférée, votre moyen de contact et le service qui vous intéresse. Nous ne demandons aucun document médical à ce stade."
+      },
+      {
+        "title": "Préciser le besoin",
+        "text": "Un coordinateur vous contacte pour comprendre votre demande en termes non médicaux : qui est le patient, qui l’accompagne et ce que vous souhaitez savoir."
+      },
+      {
+        "title": "Coordination avec le prestataire médical",
+        "text": "Si vous choisissez de poursuivre, nous coordonnons la communication avec un prestataire médical approprié. Lorsque des dossiers médicaux sont demandés, ils sont transmis par un canal sécurisé distinct, avec votre consentement."
+      },
+      {
+        "title": "Organisation du voyage et suivi",
+        "text": "Une fois que le prestataire médical a donné ses indications, l’organisation du voyage et du suivi est abordée en fonction du service disponible et du périmètre confirmé pour votre dossier."
+      }
+    ],
+    "stepsTitle": "Comment se déroule la coordination",
+    "contactTitle": "Contactez-nous directement",
+    "contactLead": "Indiquez vos coordonnées de base et le service qui vous intéresse, et notre coordinateur vous contactera par le moyen que vous préférez.",
+    "whatsappLabel": "WhatsApp",
+    "phoneLabel": "Téléphone",
+    "emailLabel": "E-mail",
+    "formLabel": "Formulaire de contact",
+    "faqTitle": "Questions sur Healix",
+    "faqs": [
+      {
+        "q": "Est-ce le site officiel de Healix ?",
+        "a": "Oui. Ceci est le site officiel de HEALIX MEDICAL, à l'adresse healixistanbul.com.tr, et les premières demandes commencent ici, via le formulaire de contact ou les canaux publiés sur cette page."
+      },
+      {
+        "q": "Où se trouve Healix ?",
+        "a": "HEALIX MEDICAL est un service de coordination pour les patients internationaux, assuré par une communication directe avec un coordinateur. Nous coordonnons la communication avec des établissements de santé conventionnés à Istanbul et dans d'autres villes de Turquie."
+      },
+      {
+        "q": "Pour quels traitements coordonnez-vous les demandes ?",
+        "a": "Nous coordonnons les demandes dans douze domaines, dont la transplantation hépatique, la transplantation rénale, la chirurgie orthopédique, la neurochirurgie, l'oncologie, la cardiologie, ainsi que la rééducation et la physiothérapie. La liste complète figure dans le répertoire des services, et les décisions de traitement et d'éligibilité restent à l'hôpital et à l'équipe médicale agréés."
+      },
+      {
+        "q": "Comment vous joindre rapidement ?",
+        "a": "Vous pouvez nous écrire sur WhatsApp, appeler le numéro publié sur cette page ou envoyer le formulaire de contact. Merci de ne pas joindre de rapports médicaux à votre première demande ; si des dossiers médicaux sont nécessaires plus tard, nous vous indiquerons un canal sécurisé distinct."
+      }
+    ],
+    "sources": [
+      "La liste des établissements conventionnés publiée sur ce site, sur la page des établissements",
+      "Les coordonnées officielles publiées sur ce site, sur la page de contact"
+    ],
+    "updated": "2026-12-04",
+    "homeLinkText": "Vous cherchez Healix ?",
+    "homeLinkLabel": "Healix, tourisme médical à Istanbul",
+    "aboutLinkText": "Vous nous avez trouvés sous notre nom ?",
+    "aboutLinkLabel": "Healix, tourisme médical à Istanbul"
+  },
   "faqPage": {
     "metaTitle": "Questions fréquentes – HEALIX MEDICAL",
     "metaDescription": "Réponses aux questions générales sur la prise de contact avec HEALIX MEDICAL, notre rôle de coordination, les langues du site, la confidentialité et le voyage en Turquie.",

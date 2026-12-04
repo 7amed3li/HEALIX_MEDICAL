@@ -10,6 +10,7 @@ import { HowHealixHelps } from "@/components/home/HowHealixHelps";
 import { HomeFaq } from "@/components/home/HomeFaq";
 import { ContactCta } from "@/components/home/ContactCta";
 import { ContractedFacilities } from "@/components/home/ContractedFacilities";
+import { BrandPageLink } from "@/components/home/BrandPageLink";
 import { RevealOnScroll } from "@/components/ui/RevealOnScroll";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -52,6 +53,11 @@ export default async function HomePage({ params }: Props) {
       <RevealOnScroll>
         <ContractedFacilities locale={locale} dict={dict} />
       </RevealOnScroll>
+      <BrandPageLink
+        locale={locale}
+        text={dict.brandPage.homeLinkText}
+        label={dict.brandPage.homeLinkLabel}
+      />
       <RevealOnScroll>
         <HomeFaq locale={locale} dict={dict} />
       </RevealOnScroll>

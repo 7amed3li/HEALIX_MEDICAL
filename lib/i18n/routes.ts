@@ -13,6 +13,7 @@ export const staticPages = {
   facilities: "/facilities",
   journey: "/patient-journey",
   about: "/about",
+  brand: "/healix-medical-tourism-istanbul",
   faq: "/faq",
   links: "/links",
   contact: "/contact",

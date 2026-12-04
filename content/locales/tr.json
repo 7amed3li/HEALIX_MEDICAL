@@ -188,6 +188,73 @@
       }
     ]
   },
+  "brandPage": {
+    "metaTitle": "Healix: İstanbul'da Uluslararası Hasta Koordinasyonu – HEALIX MEDICAL",
+    "metaDescription": "HEALIX MEDICAL'in İstanbul'daki uluslararası hasta koordinasyon hizmetinin resmî sayfası: neyi koordine ettiğimiz, hangi hizmetleri kapsadığımız ve bize doğrudan nasıl ulaşacağınız.",
+    "title": "Healix: İstanbul'da uluslararası hasta koordinasyonu",
+    "lead": "Bu sayfa, İstanbul'daki uluslararası hasta koordinasyon hizmeti HEALIX MEDICAL'in resmî sayfasıdır. Neyi koordine ettiğimizi, hangi hizmetleri kapsadığımızı ve talebinizi nasıl başlatacağınızı açıklar.",
+    "aboutTitle": "Healix nedir?",
+    "about": [
+      "HEALIX MEDICAL, uluslararası hastalar için bir koordinasyon hizmetidir. HEALIX MEDICAL, Medical Park ve Liv Hospital hastaneleri ile bağlı üniversite merkezleri de dahil olmak üzere, Türkiye'de 33 anlaşmalı sağlık kuruluşuyla mevcut anlaşmalar kapsamında iletişimi koordine eder.",
+      "Adımız Healix olarak yazılır. Adımızla yaptığınız bir arama sizi ilgisiz sayfalara götürdüyse doğru yerdesiniz: burası, uluslararası hasta koordinasyonu için HEALIX MEDICAL'in resmî web sitesidir.",
+      "Uluslararası hastalar için bir koordinasyon ve iletişim hizmetiyiz; hastane veya tedavi sağlayıcısı değiliz. Tanı, uygunluk, tedavi kararları ve tıbbi bakım, lisanslı hastanenin ve sağlık ekibinin sorumluluğundadır; tedavi sonucu, kabul veya başarı oranı vaat etmeyiz."
+    ],
+    "servicesTitle": "Talepleri koordine ettiğimiz on iki alan",
+    "servicesLead": "Her hizmette rolümüz iletişimi koordine etmekle sınırlıdır; değerlendirmeyi ve klinik kararı lisanslı sağlık ekibi verir.",
+    "steps": [
+      {
+        "title": "İlk iletişim",
+        "text": "Adınız, ülkeniz, tercih ettiğiniz dil, iletişim yöntemi ve bilgi almak istediğiniz hizmeti içeren kısa formu gönderirsiniz. Bu aşamada tıbbi belge istenmez."
+      },
+      {
+        "title": "İhtiyacın netleştirilmesi",
+        "text": "Bir koordinatör sizinle iletişime geçerek talebinizi genel çerçevede anlar: hastanın kim olduğu, iletişimi kimin yürüttüğü ve hangi konuda bilgi arandığı netleştirilir."
+      },
+      {
+        "title": "Sağlık kuruluşuyla iletişimin koordinasyonu",
+        "text": "Devam etmek isterseniz uygun sağlık kuruluşuyla iletişimi koordine ederiz. Tıbbi belgeler talep edildiğinde yalnızca onayınızla ve ayrı, güvenli bir kanal üzerinden paylaşılır."
+      },
+      {
+        "title": "Mevcut hizmete göre seyahat ve takip düzenlemeleri",
+        "text": "Sağlık kuruluşunun yönlendirmesi sonrasında, sunulan hizmet ve vakanız için teyit edilen kapsam doğrultusunda seyahat ve takip düzenlemeleri görüşülür."
+      }
+    ],
+    "stepsTitle": "Koordinasyon nasıl ilerler",
+    "contactTitle": "Bize doğrudan ulaşın",
+    "contactLead": "Temel iletişim bilgilerinizi ve bilgi almak istediğiniz hizmeti paylaşın; koordinatörümüz tercih ettiğiniz yöntemle size ulaşsın.",
+    "whatsappLabel": "WhatsApp",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-posta",
+    "formLabel": "İletişim formu",
+    "faqTitle": "Healix hakkında sorular",
+    "faqs": [
+      {
+        "q": "Bu, Healix'in resmî web sitesi mi?",
+        "a": "Evet. Burası, healixistanbul.com.tr adresindeki resmî HEALIX MEDICAL web sitesidir ve ilk talepler buradan, iletişim formu veya bu sayfada yayımlanan iletişim kanalları üzerinden başlar."
+      },
+      {
+        "q": "Healix nerede?",
+        "a": "HEALIX MEDICAL, bir koordinatörle doğrudan iletişim üzerinden yürütülen, uluslararası hastalara yönelik bir koordinasyon hizmetidir. İstanbul'da ve Türkiye'nin diğer şehirlerindeki anlaşmalı sağlık kuruluşlarıyla iletişimi koordine ederiz."
+      },
+      {
+        "q": "Hangi tedaviler için talepleri koordine ediyorsunuz?",
+        "a": "Karaciğer nakli, böbrek nakli, ortopedik cerrahi, beyin cerrahisi, onkoloji, kardiyoloji ile rehabilitasyon ve fizyoterapi dahil on iki alanda talepleri koordine ederiz. Tam liste hizmetler dizinindedir; tedavi ve uygunluk kararları lisanslı hastaneye ve sağlık ekibine aittir."
+      },
+      {
+        "q": "Size hızlıca nasıl ulaşırım?",
+        "a": "WhatsApp üzerinden yazabilir, bu sayfada yayımlanan numarayı arayabilir veya iletişim formunu gönderebilirsiniz. Lütfen ilk talebinize tıbbi rapor eklemeyin; tıbbi dosyalara daha sonra ihtiyaç duyulursa ayrı ve güvenli bir kanal açıklanır."
+      }
+    ],
+    "sources": [
+      "Bu web sitesinde Kuruluşlar sayfasında yayımlanan anlaşmalı kuruluşlar listesi",
+      "Bu web sitesinde İletişim sayfasında yayımlanan resmî iletişim bilgileri"
+    ],
+    "updated": "2026-12-04",
+    "homeLinkText": "Healix'i mi arıyorsunuz?",
+    "homeLinkLabel": "Healix: İstanbul'da uluslararası hasta koordinasyonu",
+    "aboutLinkText": "Bize marka adımızla mı ulaştınız?",
+    "aboutLinkLabel": "Healix: İstanbul'da uluslararası hasta koordinasyonu"
+  },
   "faqPage": {
     "metaTitle": "Sıkça Sorulan Sorular – HEALIX MEDICAL",
     "metaDescription": "HEALIX MEDICAL ile ilk iletişim, koordinasyon rolümüz, desteklenen diller, gizlilik ve Türkiye’ye seyahat süreci hakkında genel bilgiler.",

@@ -8,6 +8,7 @@ import { getDictionary } from "@/lib/i18n/dictionaries";
 import { buildMetadata, samePathForAllLocales } from "@/lib/seo/metadata";
 import { pagePath } from "@/lib/i18n/routes";
 import { ContactCta } from "@/components/home/ContactCta";
+import { BrandPageLink } from "@/components/home/BrandPageLink";
 import { BdiText } from "@/components/ui/BdiText";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -102,6 +103,14 @@ export default async function AboutPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <div className="bg-white pt-14 sm:pt-20">
+        <BrandPageLink
+          locale={locale as Locale}
+          text={dict.brandPage.aboutLinkText}
+          label={dict.brandPage.aboutLinkLabel}
+        />
+      </div>
 
       <ContactCta locale={locale} dict={dict} />
     </>
