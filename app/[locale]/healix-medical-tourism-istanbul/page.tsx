@@ -32,7 +32,6 @@ import { FacilityBadge } from "@/components/ui/FacilityBadge";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { TactileButton } from "@/components/ui/TactileButton";
-import { BrandStickyBar } from "@/components/brand/BrandStickyBar";
 import { BrandEnquiryForm } from "@/components/brand/BrandEnquiryForm";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -670,8 +669,6 @@ export default async function BrandPage({ params }: Props) {
         </div>
       </section>
 
-      {/* 0. STICKY MOBILE BAR */}
-      <BrandStickyBar whatsappLabel={page.stickyWhatsapp} callLabel={page.stickyCall} />
     </>
   );
 }
