@@ -73,6 +73,7 @@ export async function POST(request: Request) {
       `Contact method: ${d.contactMethod}`,
       `Contact value: ${d.contactValue}`,
       `Service: ${d.service}`,
+      ...(d.message ? [`Message: ${d.message}`] : []),
       `Submitted at: ${new Date().toISOString()}`,
     ].join("\n");
 

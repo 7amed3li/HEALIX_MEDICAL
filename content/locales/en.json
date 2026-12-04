@@ -189,71 +189,313 @@
     ]
   },
   "brandPage": {
-    "metaTitle": "Healix Medical Tourism in Istanbul – HEALIX MEDICAL",
-    "metaDescription": "The official page of HEALIX MEDICAL, the international patient coordination service in Istanbul: what we coordinate, the services we cover, and how to reach us directly.",
-    "title": "Healix medical tourism in Istanbul",
-    "lead": "This is the official page of HEALIX MEDICAL, the international patient coordination service in Istanbul. It explains what we coordinate, which services we cover, and how to start your enquiry.",
-    "aboutTitle": "What is Healix?",
-    "about": [
-      "HEALIX MEDICAL is an international patient coordination service. HEALIX MEDICAL coordinates communication with 33 contracted healthcare facilities in Türkiye under existing agreements, including Medical Park and Liv Hospital hospitals and their affiliated university centres.",
-      "Our name is written Healix. If a search for our name took you to unrelated pages, this page is the right place: this is the official HEALIX MEDICAL website for international patient coordination.",
-      "We are a coordination and communication service for international patients, not a hospital or a treatment provider. Diagnosis, eligibility, treatment decisions and medical care are the responsibility of the licensed hospital and medical team, and we do not promise treatment outcomes, acceptance or success rates."
+    "metaTitle": "Healix for Medical Tourism in Istanbul | Treatment Coordination in Türkiye",
+    "metaDescription": "Healix is an international patient coordination service in Istanbul. We arrange your contact with 33 contracted healthcare facilities in Türkiye for organ transplants, oncology and specialised fields, and explain the documents and steps before you travel. Start your enquiry on WhatsApp.",
+    "eyebrow": "International Patient Coordination · Istanbul, Türkiye",
+    "title": "Healix for Medical Tourism in Istanbul: We Coordinate Your Treatment Journey From the First Message",
+    "lead": "Healix is a coordination service for international patients. We arrange your contact with 33 contracted healthcare facilities in Türkiye, explain the documents you need and the steps of your journey before you travel, and the medical decision stays entirely with the hospital and its licensed team.",
+    "heroWhatsapp": "Start your enquiry on WhatsApp",
+    "heroExplore": "See the services and steps",
+    "heroNote": "We never ask for medical reports in the first message. Just tell us the service and your country.",
+    "heroImageAlt": "A Healix coordinator speaking with an international patient in Istanbul",
+    "stickyWhatsapp": "WhatsApp",
+    "stickyCall": "Call",
+    "trust": [
+      {
+        "value": "33",
+        "label": "contracted healthcare facilities in Türkiye"
+      },
+      {
+        "value": "12",
+        "label": "medical fields we coordinate enquiries for"
+      },
+      {
+        "value": "Arabic",
+        "label": "coordination and accompaniment available in Arabic"
+      },
+      {
+        "value": "A human coordinator",
+        "label": "answers your first enquiry, not an automated reply"
+      }
     ],
-    "servicesTitle": "Twelve areas we coordinate enquiries in",
-    "servicesLead": "For each service, our role is limited to coordinating communication, while the licensed medical team carries out the assessment and makes the clinical decision.",
+    "verifyTitle": "Have you reached the right place?",
+    "verifyText": "Our name is written in Arabic as هيليكس, and some people mistype it as هايلكس and reach results that have nothing to do with us. This is the official website of HEALIX MEDICAL, the international patient journey coordination service, at healixistanbul.com.tr, and our only WhatsApp number is +90 552 138 97 21.",
+    "servicesTitle": "What we coordinate for you",
+    "servicesLead": "Twelve medical fields. In each one our role is limited to coordinating contact and organising your file, while assessment and medical decisions belong to the hospital and its licensed team. Choose your field and read its details.",
+    "serviceLines": [
+      "Liver transplantation in Türkiye from a living related donor: conditions, documents and the ethics committee",
+      "Kidney transplantation in Türkiye for non-Turkish patients: donor conditions, proof of kinship and length of stay",
+      "Parkinson's treatment in Türkiye and deep brain stimulation: who is a candidate and how assessment works",
+      "Knee replacement, spinal surgery and disc treatment in Türkiye",
+      "Brain tumour surgery, precision spinal surgery and stroke care in Istanbul",
+      "Prostate treatment, kidney stone fragmentation and urological surgery in Istanbul",
+      "Thyroid treatment and endocrine surgery in Türkiye",
+      "Gastrointestinal endoscopy, liver disease treatment and colon surgery in Türkiye",
+      "A second medical opinion in oncology and a multidisciplinary tumour board in Istanbul",
+      "Cardiac catheterisation, open heart surgery and stents in Istanbul",
+      "Rehabilitation after stroke and spinal cord injury at centres in Türkiye",
+      "Bone marrow and stem cell transplantation in Türkiye: transplant types and lengths of stay"
+    ],
+    "costTitle": "How the cost of treatment in Türkiye is formed",
+    "costIntro": [
+      "The price question is the first question, and its honest answer is that nobody can give you a final number before the hospital sees your file and assesses your case.",
+      "What we can do here is explain what builds that number, and show you the ranges published openly in the market with their sources, so you can compare with open eyes."
+    ],
+    "costFactorsTitle": "The factors that build the final number",
+    "costFactors": [
+      "The hospital, its level and the treating medical team",
+      "The complexity of the case and the preparatory tests required",
+      "Tests for both patient and donor in transplant cases",
+      "Length of stay in hospital and in a hotel after discharge",
+      "The need for intensive care or additional procedures",
+      "Medication required after discharge and the follow-up period",
+      "Translation and accompaniment services during the trip"
+    ],
+    "costTableTitle": "Published market figures, not Healix prices",
+    "costTableHead": {
+      "service": "Service",
+      "range": "Published range",
+      "source": "Source"
+    },
+    "costRows": [
+      {
+        "label": "Liver transplantation in Istanbul",
+        "range": "From $31,500, with some centres between $45,000 and $60,000",
+        "source": "Bookimed, data verified November 2026"
+      },
+      {
+        "label": "Kidney transplantation in Türkiye",
+        "range": "$16,000 to $28,000",
+        "source": "International Clinics, 2026 guide"
+      },
+      {
+        "label": "Kidney transplantation in Istanbul",
+        "range": "$14,500 to $19,500",
+        "source": "Bookimed"
+      },
+      {
+        "label": "Deep brain stimulation for Parkinson's",
+        "range": "Packages around $22,000 to $27,000",
+        "source": "Bookimed"
+      },
+      {
+        "label": "Bone marrow transplantation in Türkiye",
+        "range": "$25,000 to $45,000 overall; autologous $29,000 to $40,500; family donor $52,000 to $80,500",
+        "source": "Bookimed and Turquiemed"
+      }
+    ],
+    "costClosing": "The only number that matters to you is a written quote from the hospital for your own case. Our role is to arrange for your file to reach the right medical side so you can obtain that quote.",
+    "costSources": [
+      "Bookimed: liver transplant, kidney transplant, deep brain stimulation and bone marrow transplant pages, data verified November 2026",
+      "International Clinics: Kidney Transplant Cost in Türkiye 2026 guide",
+      "Turquiemed: bone marrow transplant in Türkiye pages"
+    ],
+    "transplantTitle": "Transplant spotlight: documents before prices",
+    "transplantLead": "Our most serious enquiries come from transplant families. Before any talk of cost, these are the organisational facts that shape your file in Türkiye, taken from Healix's legal guides published on this website.",
+    "liverTitle": "Liver transplantation checklist",
+    "kidneyTitle": "Kidney transplantation checklist",
+    "liverFacts": [
+      {
+        "label": "Who needs it",
+        "text": "Patients with advanced liver failure or specific liver diseases for whom a licensed transplant team decides transplantation is the option on the table. Eligibility is a purely medical decision made after a full clinical assessment."
+      },
+      {
+        "label": "The donor rule",
+        "text": "A living donor is a relative up to the fourth degree or a spouse (with a marriage of at least two years), proven by official documents. A donor outside these degrees is only considered with ethics committee approval."
+      },
+      {
+        "label": "The ethics committee",
+        "text": "The committee reviews the truth of the relationship, the freedom of the donor's consent and the absence of any payment or coercion. The centre submits the application, not the patient, and no transplant date is set before its approval, which is valid for three months and for that centre only."
+      },
+      {
+        "label": "Required documents",
+        "text": "Passports of patient and donor, kinship proof translated into Turkish by a sworn translator and apostilled or consular-certified where requested, recent medical reports and lab results, and the blood types of patient and donor."
+      },
+      {
+        "label": "Expected length of stay",
+        "text": "It varies with the centre's assessment and the course of recovery, and the transplant team sets it for your case. Plan for a relatively long stay covering assessment before the transplant and follow-up after it, and ask us about organising your stay and your companions."
+      }
+    ],
+    "kidneyFacts": [
+      {
+        "label": "Who needs it",
+        "text": "Patients with end-stage kidney failure for whom a licensed transplant team decides transplantation suits their case after full assessment, whether they are on dialysis or before it."
+      },
+      {
+        "label": "The donor rule",
+        "text": "A living donor is a relative up to the fourth degree or a spouse under the documented marriage conditions, proven by official documents. Donors outside these relationships are only accepted with ethics committee approval."
+      },
+      {
+        "label": "The ethics committee",
+        "text": "The committee decides on files of unrelated donors and the cases the law specifies, examining the truth of the relationship, the freedom of consent and the absence of any commercial element. Donation for any material payment is prohibited by law."
+      },
+      {
+        "label": "Required documents",
+        "text": "Passports, official kinship proof translated and certified, dialysis reports and recent lab results including creatinine and eGFR, and the blood types of patient and donor."
+      },
+      {
+        "label": "Expected length of stay",
+        "text": "Treatment centres and platforms publish that the stay of patient and donor together usually extends from 4 to 6 weeks, covering assessment, surgery and early follow-up. The transplant centre sets the actual duration for your case."
+      }
+    ],
+    "transplantGuidesLabel": "Read the full legal guides",
+    "stepsTitle": "Your journey in four steps",
     "steps": [
       {
         "title": "Initial contact",
-        "text": "You send a short enquiry with your name, country, preferred language, contact method and the service you are asking about. We do not request medical documents at this stage."
+        "text": "You send a short enquiry with your name, country, preferred language, contact method and the service you are asking about, without sending any medical reports through the website.",
+        "next": "Next: a human coordinator replies to understand your need organisationally."
       },
       {
         "title": "Clarifying the need",
-        "text": "A coordinator contacts you to understand your request in non-medical terms: who the patient is, who is supporting them and what you hope to learn."
+        "text": "The coordinator contacts you to understand your request organisationally: who the patient is, who communicates on their behalf, and what information or consultation you are looking for.",
+        "next": "Next: we explain what information the medical side may ask for before any further step."
       },
       {
         "title": "Coordinating with the medical provider",
-        "text": "If you choose to continue, we coordinate communication with a suitable medical provider. When medical files are requested, they are shared through a separate secure channel with your consent."
+        "text": "If you wish to proceed, we coordinate contact with the suitable medical provider. When the hospital needs medical reports, they are sent through a separate secure channel after your consent.",
+        "next": "Next: you receive the medical side's direction and what documents or tests it requests."
       },
       {
         "title": "Travel arrangements and follow-up",
-        "text": "After the medical provider gives its guidance, travel and follow-up arrangements are discussed according to the service available and the scope confirmed for your case."
+        "text": "After the medical side gives its direction, travel arrangements and follow-up are discussed according to the available service and the confirmed scope of your case.",
+        "next": "Next: the picture of travel, stay and follow-up becomes clear for your confirmed scope."
       }
     ],
-    "stepsTitle": "How coordination works",
-    "contactTitle": "Contact us directly",
-    "contactLead": "Share your basic contact details and the service you are asking about, and our coordinator will reach out through your preferred method.",
-    "whatsappLabel": "WhatsApp",
-    "phoneLabel": "Phone",
-    "emailLabel": "Email",
-    "formLabel": "Contact form",
-    "faqTitle": "Questions about Healix",
+    "stepsPrivacy": "Your medical reports are never sent through this website. When they are needed, and after your consent, we explain a separate secure channel for them to reach the medical side.",
+    "facilitiesTitle": "Contracted facilities",
+    "facilitiesLead": "We coordinate contact with 33 healthcare facilities in Türkiye, led by Medical Park and Liv Hospital hospitals and university centres.",
+    "facilitiesText": "A contract means the communication channel with the facility's international patient office is arranged in advance. The medical decision, acceptance and final price come from the facility itself.",
+    "facilitiesLinkLabel": "The full list of contracted facilities",
+    "countriesTitle": "Which country are you coming from?",
+    "countriesLead": "Each country has its own path for documents and travel. Choose your country and start with a ready message, and if your country has a documents guide on our website you will find it on its card.",
+    "countries": [
+      {
+        "name": "Iraq",
+        "note": "One of the largest treatment routes to Türkiye. There are direct flights from Baghdad, Erbil and Basra to Istanbul, and patients and their companions have a medical visa path (C1) through the hospital, as published by the Turkish Embassy in Baghdad, with the hospital letter part of that route."
+      },
+      {
+        "name": "Saudi Arabia",
+        "note": "Direct flights from Riyadh, Jeddah and Dammam to Istanbul throughout the week."
+      },
+      {
+        "name": "Libya",
+        "note": "Direct flights from Tripoli and Misrata to Istanbul, and Libya has its own documents guide on our website explaining the papers needed before travel."
+      },
+      {
+        "name": "Algeria",
+        "note": "Direct flights from Algiers to Istanbul, and Algeria has its own documents guide on our website."
+      },
+      {
+        "name": "Morocco",
+        "note": "Direct flights from Casablanca to Istanbul, and Morocco has its own documents guide on our website."
+      },
+      {
+        "name": "Tunisia",
+        "note": "Direct flights from Tunis to Istanbul, and Tunisia has its own documents guide on our website."
+      },
+      {
+        "name": "Egypt",
+        "note": "Direct flights from Cairo to Istanbul almost every day, and Egyptian civil documents need sworn translation and certification before they are submitted to Turkish authorities."
+      },
+      {
+        "name": "Kuwait",
+        "note": "Direct flights from Kuwait City to Istanbul, and the documents path is similar to the other Gulf countries."
+      },
+      {
+        "name": "Qatar",
+        "note": "Direct flights from Doha to Istanbul, and the documents path is similar to the other Gulf countries."
+      }
+    ],
+    "countryCta": "Start from your country",
+    "countryGuideLabel": "This country's documents guide",
+    "whatsappGreeting": "Hello, I am from {country} and I would like to enquire about coordinating treatment in Türkiye through Healix.",
+    "tableTitle": "Why a coordinator? And the limits of our role, clearly",
+    "tableWeTitle": "What we do for you",
+    "tableHospitalTitle": "What the hospital alone decides",
+    "tableWe": [
+      "Organising your file and the required documents before it is presented",
+      "Access to the international patient offices of the contracted facilities",
+      "Explaining the steps and organisational conditions in clear language",
+      "Coordinating appointments, translation and organisational accompaniment",
+      "Following up your contact with the medical side until the next step is clear"
+    ],
+    "tableHospital": [
+      "Diagnosis and assessment of medical eligibility",
+      "Accepting a case or declining it",
+      "The treatment plan and its timing",
+      "The final written price for your case",
+      "Carrying out treatment, its outcomes and its medical follow-up"
+    ],
+    "faqTitle": "Frequently asked questions",
     "faqs": [
       {
         "q": "Is this the official Healix website?",
-        "a": "Yes. This is the official HEALIX MEDICAL website at healixistanbul.com.tr, and first enquiries start here through the contact form or the contact channels published on this page."
+        "a": "Yes. This is the official HEALIX MEDICAL website at healixistanbul.com.tr, and our only WhatsApp number is +90 552 138 97 21 and our email is healixtr@gmail.com. Any other page or number does not represent us."
       },
       {
-        "q": "Where is Healix located?",
-        "a": "HEALIX MEDICAL is a coordination service for international patients, run through direct communication with a coordinator. We coordinate communication with contracted healthcare facilities in Istanbul and other cities in Türkiye."
+        "q": "What does a liver transplant cost in Türkiye?",
+        "a": "There is no final number before the hospital assesses your file. The ranges published openly in the market start from $31,500 in Istanbul at Bookimed and reach between $45,000 and $60,000 at some centres. These are published market figures, not our prices, and the price that matters is a written quote from the hospital for your case."
       },
       {
-        "q": "Which treatments do you coordinate enquiries for?",
-        "a": "We coordinate enquiries across twelve areas, including liver transplantation, kidney transplantation, orthopedic surgery, neurosurgery, oncology, cardiology, and rehabilitation and physiotherapy. The full list is in the services directory, and treatment and eligibility decisions stay with the licensed hospital and medical team."
+        "q": "What does a kidney transplant cost in Türkiye?",
+        "a": "According to published guides, ranges run from $14,500 to $19,500 in Istanbul at Bookimed, and from $16,000 to $28,000 in the International Clinics 2026 guide. The transplant centre sets the final number after assessing patient and donor together."
       },
       {
-        "q": "How do I reach you quickly?",
-        "a": "You can message us on WhatsApp, call the number published on this page, or send the contact form. Please do not attach medical reports to your first enquiry; if medical files are needed later, we will explain a separate secure channel."
+        "q": "What are the donor conditions for kidney or liver transplants in Türkiye for non-Turkish patients?",
+        "a": "Turkish law requires a living donor to be an adult who consents freely, and to be a relative up to the fourth degree or a spouse with a documented marriage of at least two years. A donor outside these relationships needs ethics committee approval, and donation for any material payment is prohibited. Full details are in the transplant guides on our website."
+      },
+      {
+        "q": "What documents are needed to start a transplant file?",
+        "a": "You start with the passports of patient and donor, kinship proof translated into Turkish by a sworn translator and certified where requested, recent medical reports and lab results, and the blood types of both sides. Do not send reports through the website; we will explain the secure channel when it is needed."
+      },
+      {
+        "q": "How long will I stay in Türkiye if I travel for a transplant?",
+        "a": "For kidney transplants, centres publish that the stay of patient and donor usually extends from 4 to 6 weeks. For liver transplants the duration varies with assessment and recovery and is set by the transplant team. In all cases the stay covers assessment before surgery and follow-up after it."
+      },
+      {
+        "q": "How do I get a second medical opinion in oncology from Istanbul?",
+        "a": "You first send an enquiry without reports through the website, then we explain the secure channel for sending your file, and coordinate presenting it to the suitable medical side so you receive the specialist team's or tumour board's opinion in writing from the hospital itself."
+      },
+      {
+        "q": "Do you speak Arabic? And how does translation work inside the hospital?",
+        "a": "Yes, coordination and accompaniment in our communication with you is available in Arabic. Inside the contracted facilities there are international patient offices and translation services arranged by the hospital, and we coordinate with them before your arrival so language is never a barrier at any step."
+      },
+      {
+        "q": "Should I send my medical reports through the website?",
+        "a": "No. The website form is for the first enquiry only and does not receive medical files. When the medical side needs your reports, we explain, after your consent, a separate secure channel for sending them."
+      },
+      {
+        "q": "Does Healix guarantee acceptance of my case or the treatment outcome?",
+        "a": "No, and clearly: we guarantee neither acceptance of any case, nor the outcome of any treatment, nor any success rate. Acceptance and medical decisions are the responsibility of the hospital and its licensed team alone, and our role is coordination and organisation from the first message until your next step is clear."
       }
     ],
+    "formTitle": "Tell us the service and your country, and we will explain the next step",
+    "formLead": "A short form with five fields. Do not attach medical reports here; for a first enquiry, your name, country, WhatsApp number and service are enough.",
+    "formWhatsappTitle": "Prefer a direct conversation?",
+    "formWhatsappText": "Most of our patients start with a WhatsApp message. Write us the service and your country, and a human coordinator will reply.",
+    "formPrivacy": "Your data is used only to answer your enquiry, in line with the privacy policy.",
+    "formLabels": {
+      "message": "Short message",
+      "messageOptional": "Optional",
+      "whatsappNumber": "WhatsApp number",
+      "whatsappHint": "Write the number with the country code, for example +964 or +966 then the number.",
+      "countryPlaceholder": "Select your country",
+      "otherCountry": "Another country"
+    },
     "sources": [
       "The contracted facilities list published on this website on the Facilities page",
-      "The official contact details published on this website on the Contact page"
+      "The official contact details published on this website on the Contact page",
+      "Healix's legal guides on organ transplantation published on this website",
+      "The Turkish Embassy in Baghdad's publication on the medical (C1) visa for patients and their companions"
     ],
     "updated": "2026-12-04",
     "homeLinkText": "Searching for Healix?",
     "homeLinkLabel": "Healix medical tourism in Istanbul",
     "aboutLinkText": "Found us under our brand name?",
-    "aboutLinkLabel": "Healix medical tourism in Istanbul"
+    "aboutLinkLabel": "Healix medical tourism in Istanbul",
+    "servicesLinkText": "Hearing about Healix for the first time?",
+    "guideLinkText": "This guide is from Healix for medical tourism"
   },
   "faqPage": {
     "metaTitle": "Frequently Asked Questions – HEALIX MEDICAL",

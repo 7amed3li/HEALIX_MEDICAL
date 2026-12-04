@@ -12,6 +12,7 @@ import { buildMetadata, absoluteUrl, type LocalizedPaths } from "@/lib/seo/metad
 import { guideJsonLd } from "@/lib/seo/jsonld";
 import { getGuideBySlug, guides, type GuideId } from "@/content/guides";
 import { guidePath, pagePath, servicePath } from "@/lib/i18n/routes";
+import { BrandPageLink } from "@/components/home/BrandPageLink";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { GuideIcon } from "@/components/guides/GuideIcon";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
@@ -88,6 +89,17 @@ export default async function GuideDetailPage({ params }: Props) {
     "documents-comparison-maghreb": ["algeria", "libya", "morocco", "tunisia"],
   };
   const checklistCountries = CHECKLIST_COUNTRIES[guide.id] ?? [];
+  /** Guides substantively tied to the brand story (transplant law + country documents) carry the brand-page band. */
+  const BRAND_BAND_GUIDES: GuideId[] = [
+    "transplant-law-foreign-patients",
+    "who-can-be-a-living-donor",
+    "ethics-commission-documents-approval",
+    "documents-tunisian-patients",
+    "documents-algerian-patients",
+    "documents-moroccan-patients",
+    "documents-libyan-patients",
+    "documents-comparison-maghreb",
+  ];
   const transplantServices = ["kidney-transplantation", "liver-transplantation"] as const;
 
   const updatedLabel = new Intl.DateTimeFormat(localeConfig[locale].htmlLang, {
@@ -369,6 +381,14 @@ export default async function GuideDetailPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {BRAND_BAND_GUIDES.includes(guide.id) && (
+        <BrandPageLink
+          locale={locale as Locale}
+          text={dict.brandPage.guideLinkText}
+          label={dict.brandPage.homeLinkLabel}
+        />
+      )}
     </>
   );
 }

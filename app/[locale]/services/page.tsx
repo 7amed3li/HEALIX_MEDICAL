@@ -6,6 +6,7 @@ import { buildMetadata, samePathForAllLocales } from "@/lib/seo/metadata";
 import { services } from "@/content/services";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { ContactCta } from "@/components/home/ContactCta";
+import { BrandPageLink } from "@/components/home/BrandPageLink";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -48,6 +49,12 @@ export default async function ServicesDirectoryPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <BrandPageLink
+        locale={locale}
+        text={dict.brandPage.servicesLinkText}
+        label={dict.brandPage.homeLinkLabel}
+      />
 
       <section className="bg-white py-20 sm:py-24">
         <div className="container-page">

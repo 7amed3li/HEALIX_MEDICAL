@@ -189,71 +189,313 @@
     ]
   },
   "brandPage": {
-    "metaTitle": "Healix, tourisme médical à Istanbul – HEALIX MEDICAL",
-    "metaDescription": "La page officielle de HEALIX MEDICAL, le service de coordination des patients internationaux à Istanbul : ce que nous coordonnons, les services couverts et comment nous joindre directement.",
-    "title": "Healix, tourisme médical à Istanbul",
-    "lead": "Ceci est la page officielle de HEALIX MEDICAL, le service de coordination des patients internationaux à Istanbul. Elle explique ce que nous coordonnons, les services que nous couvrons et comment commencer votre demande.",
-    "aboutTitle": "Qu'est-ce que Healix ?",
-    "about": [
-      "HEALIX MEDICAL est un service de coordination pour les patients internationaux. HEALIX MEDICAL coordonne la communication avec 33 établissements de santé conventionnés en Turquie dans le cadre d'accords existants, dont les hôpitaux Medical Park et Liv Hospital et leurs centres universitaires affiliés.",
-      "Notre nom s'écrit Healix. Si une recherche sur notre nom vous a mené à des pages sans rapport, cette page est la bonne : ceci est le site officiel de HEALIX MEDICAL pour la coordination des patients internationaux.",
-      "Nous sommes un service de coordination et de communication pour les patients internationaux, et non un hôpital ou un prestataire de soins. Le diagnostic, l'éligibilité, les décisions de traitement et les soins médicaux relèvent de l'hôpital et de l'équipe médicale agréés, et nous ne promettons ni résultat de traitement, ni acceptation, ni taux de réussite."
+    "metaTitle": "Healix pour le tourisme médical à Istanbul | Coordination de soins en Turquie",
+    "metaDescription": "Healix est un service de coordination de patients internationaux à Istanbul. Nous organisons votre contact avec 33 établissements de santé conventionnés en Turquie pour les greffes d'organes, l'oncologie et les spécialités pointues, et nous vous expliquons les documents et les étapes avant votre voyage. Commencez votre demande sur WhatsApp.",
+    "eyebrow": "Coordination de patients internationaux · Istanbul, Turquie",
+    "title": "Healix pour le tourisme médical à Istanbul : nous coordonnons votre parcours de soins dès le premier message",
+    "lead": "Healix est un service de coordination pour les patients internationaux. Nous organisons votre contact avec 33 établissements de santé conventionnés en Turquie, nous vous expliquons les documents requis et les étapes de votre parcours avant le voyage, et la décision médicale reste entièrement à l'hôpital et à son équipe agréée.",
+    "heroWhatsapp": "Commencez votre demande sur WhatsApp",
+    "heroExplore": "Voir les services et les étapes",
+    "heroNote": "Nous ne demandons jamais de rapports médicaux dans le premier message. Indiquez-nous seulement le service et votre pays.",
+    "heroImageAlt": "Un coordinateur Healix en conversation avec un patient international à Istanbul",
+    "stickyWhatsapp": "WhatsApp",
+    "stickyCall": "Appeler",
+    "trust": [
+      {
+        "value": "33",
+        "label": "établissements de santé conventionnés en Turquie"
+      },
+      {
+        "value": "12",
+        "label": "domaines médicaux pour lesquels nous coordonnons les demandes"
+      },
+      {
+        "value": "Arabe",
+        "label": "coordination et accompagnement disponibles en arabe"
+      },
+      {
+        "value": "Un coordinateur humain",
+        "label": "répond à votre première demande, pas une réponse automatique"
+      }
     ],
-    "servicesTitle": "Douze domaines pour lesquels nous coordonnons les demandes",
-    "servicesLead": "Pour chaque service, notre rôle se limite à coordonner la communication, tandis que l'équipe médicale agréée réalise l'évaluation et prend la décision clinique.",
+    "verifyTitle": "Êtes-vous au bon endroit ?",
+    "verifyText": "Notre nom s'écrit en arabe هيليكس, et certains le tapent هايلكس par erreur et arrivent à des résultats qui n'ont rien à voir avec nous. Ceci est le site officiel de HEALIX MEDICAL, le service de coordination de parcours de patients internationaux, sur healixistanbul.com.tr, et notre unique numéro WhatsApp est le +90 552 138 97 21.",
+    "servicesTitle": "Ce que nous coordonnons pour vous",
+    "servicesLead": "Douze domaines médicaux. Dans chacun, notre rôle se limite à coordonner le contact et à organiser votre dossier, tandis que l'évaluation et les décisions médicales appartiennent à l'hôpital et à son équipe agréée. Choisissez votre domaine et lisez ses détails.",
+    "serviceLines": [
+      "Greffe de foie en Turquie à partir d'un donneur vivant apparenté : conditions, documents et commission d'éthique",
+      "Greffe de rein en Turquie pour les patients non turcs : conditions du donneur, preuve de parenté et durée de séjour",
+      "Traitement de la maladie de Parkinson en Turquie et stimulation cérébrale profonde : qui est candidat et comment se fait l'évaluation",
+      "Remplacement du genou, chirurgie de la colonne vertébrale et traitement des hernies discales en Turquie",
+      "Chirurgie des tumeurs cérébrales, chirurgie vertébrale de précision et soins de l'AVC à Istanbul",
+      "Traitement de la prostate, fragmentation des calculs rénaux et chirurgie urologique à Istanbul",
+      "Traitement de la thyroïde et chirurgie endocrinienne en Turquie",
+      "Endoscopie digestive, traitement des maladies du foie et chirurgie du côlon en Turquie",
+      "Un deuxième avis médical en oncologie et un conseil tumoral multidisciplinaire à Istanbul",
+      "Cathétérisme cardiaque, chirurgie à cœur ouvert et stents à Istanbul",
+      "Rééducation après un AVC et après une lésion de la moelle épinière dans des centres en Turquie",
+      "Greffe de moelle osseuse et de cellules souches en Turquie : types de greffe et durées de séjour"
+    ],
+    "costTitle": "Comment se forme le coût d'un traitement en Turquie",
+    "costIntro": [
+      "La question du prix est la première question, et sa réponse honnête est que personne ne peut vous donner un chiffre final avant que l'hôpital n'ait vu votre dossier et évalué votre cas.",
+      "Ce que nous pouvons faire ici, c'est expliquer ce qui construit ce chiffre et vous montrer les fourchettes publiées ouvertement sur le marché, avec leurs sources, pour que vous compariez en connaissance de cause."
+    ],
+    "costFactorsTitle": "Les facteurs qui construisent le chiffre final",
+    "costFactors": [
+      "L'hôpital, son niveau et l'équipe médicale traitante",
+      "La complexité du cas et les examens préparatoires requis",
+      "Les examens du patient et du donneur ensemble dans les cas de greffe",
+      "La durée de séjour à l'hôpital et à l'hôtel après la sortie",
+      "Le besoin de soins intensifs ou de procédures supplémentaires",
+      "Les médicaments requis après la sortie et la durée du suivi",
+      "Les services de traduction et d'accompagnement pendant le voyage"
+    ],
+    "costTableTitle": "Chiffres de marché publiés, pas les prix de Healix",
+    "costTableHead": {
+      "service": "Service",
+      "range": "Fourchette publiée",
+      "source": "Source"
+    },
+    "costRows": [
+      {
+        "label": "Greffe de foie à Istanbul",
+        "range": "À partir de 31 500 dollars, certains centres entre 45 000 et 60 000 dollars",
+        "source": "Bookimed, données vérifiées en novembre 2026"
+      },
+      {
+        "label": "Greffe de rein en Turquie",
+        "range": "De 16 000 à 28 000 dollars",
+        "source": "International Clinics, guide 2026"
+      },
+      {
+        "label": "Greffe de rein à Istanbul",
+        "range": "De 14 500 à 19 500 dollars",
+        "source": "Bookimed"
+      },
+      {
+        "label": "Stimulation cérébrale profonde pour Parkinson",
+        "range": "Forfaits autour de 22 000 à 27 000 dollars",
+        "source": "Bookimed"
+      },
+      {
+        "label": "Greffe de moelle osseuse en Turquie",
+        "range": "De 25 000 à 45 000 dollars au total ; autogreffe de 29 000 à 40 500 dollars ; donneur familial de 52 000 à 80 500 dollars",
+        "source": "Bookimed et Turquiemed"
+      }
+    ],
+    "costClosing": "Le seul chiffre qui compte pour vous est un devis écrit de l'hôpital pour votre cas. Notre rôle est d'organiser l'arrivée de votre dossier au bon interlocuteur médical pour que vous obteniez ce devis.",
+    "costSources": [
+      "Bookimed : pages greffe de foie, greffe de rein, stimulation cérébrale profonde et greffe de moelle osseuse, données vérifiées en novembre 2026",
+      "International Clinics : guide 2026 du coût de la greffe de rein en Turquie",
+      "Turquiemed : pages greffe de moelle osseuse en Turquie"
+    ],
+    "transplantTitle": "Zoom sur les greffes : les documents avant les prix",
+    "transplantLead": "Nos demandes les plus sérieuses viennent des familles de greffe. Avant tout propos sur le coût, voici les faits organisationnels qui façonnent votre dossier en Turquie, tirés des guides juridiques de Healix publiés sur ce site.",
+    "liverTitle": "Greffe de foie : la liste de contrôle",
+    "kidneyTitle": "Greffe de rein : la liste de contrôle",
+    "liverFacts": [
+      {
+        "label": "Qui en a besoin",
+        "text": "Les patients atteints d'insuffisance hépatique avancée ou de maladies du foie précises pour lesquels une équipe de greffe agréée décide que la transplantation est l'option envisagée. L'éligibilité est une décision purement médicale, prise après une évaluation clinique complète."
+      },
+      {
+        "label": "La règle du donneur",
+        "text": "Un donneur vivant est un parent jusqu'au quatrième degré ou un conjoint (avec un mariage d'au moins deux ans), prouvé par des documents officiels. Un donneur hors de ces degrés n'est examiné qu'avec l'approbation de la commission d'éthique."
+      },
+      {
+        "label": "La commission d'éthique",
+        "text": "La commission vérifie la réalité du lien, la liberté du consentement du donneur et l'absence de tout paiement ou coercition. C'est le centre qui dépose la demande, pas le patient, et aucune date de greffe n'est fixée avant son approbation, valable trois mois et pour ce centre uniquement."
+      },
+      {
+        "label": "Documents requis",
+        "text": "Passeports du patient et du donneur, preuve de parenté traduite en turc par un traducteur assermenté et apostillée ou certifiée au consulat lorsque c'est demandé, rapports médicaux et résultats de laboratoire récents, et groupes sanguins du patient et du donneur."
+      },
+      {
+        "label": "Durée de séjour attendue",
+        "text": "Elle varie selon l'évaluation du centre et le cours de la récupération, et l'équipe de greffe la fixe pour votre cas. Prévoyez un séjour relativement long couvrant l'évaluation avant la greffe et le suivi après, et demandez-nous l'organisation de votre séjour et de vos accompagnants."
+      }
+    ],
+    "kidneyFacts": [
+      {
+        "label": "Qui en a besoin",
+        "text": "Les patients atteints d'insuffisance rénale terminale pour lesquels une équipe de greffe agréée décide que la transplantation convient à leur cas après une évaluation complète, qu'ils soient sous dialyse ou avant."
+      },
+      {
+        "label": "La règle du donneur",
+        "text": "Un donneur vivant est un parent jusqu'au quatrième degré ou un conjoint dans les conditions de mariage documentées, prouvé par des documents officiels. Les donneurs hors de ces liens ne sont acceptés qu'avec l'approbation de la commission d'éthique."
+      },
+      {
+        "label": "La commission d'éthique",
+        "text": "La commission statue sur les dossiers de donneurs non apparentés et les cas prévus par la loi, en examinant la réalité du lien, la liberté du consentement et l'absence de tout élément commercial. Le don contre tout paiement matériel est interdit par la loi."
+      },
+      {
+        "label": "Documents requis",
+        "text": "Passeports, preuve officielle de parenté traduite et certifiée, rapports de dialyse et résultats de laboratoire récents dont la créatinine et le DFG, et groupes sanguins du patient et du donneur."
+      },
+      {
+        "label": "Durée de séjour attendue",
+        "text": "Les centres et plateformes de traitement publient que le séjour du patient et du donneur ensemble s'étend généralement de 4 à 6 semaines, couvrant l'évaluation, l'opération et le premier suivi. Le centre de greffe fixe la durée réelle pour votre cas."
+      }
+    ],
+    "transplantGuidesLabel": "Lire les guides juridiques complets",
+    "stepsTitle": "Votre parcours en quatre étapes",
     "steps": [
       {
         "title": "Premier contact",
-        "text": "Vous envoyez une courte demande indiquant votre nom, votre pays, votre langue préférée, votre moyen de contact et le service qui vous intéresse. Nous ne demandons aucun document médical à ce stade."
+        "text": "Vous envoyez une courte demande avec votre nom, votre pays, votre langue préférée, votre moyen de contact et le service demandé, sans envoyer de rapports médicaux via le site.",
+        "next": "Ensuite : un coordinateur humain vous répond pour comprendre votre besoin sur le plan organisationnel."
       },
       {
         "title": "Préciser le besoin",
-        "text": "Un coordinateur vous contacte pour comprendre votre demande en termes non médicaux : qui est le patient, qui l’accompagne et ce que vous souhaitez savoir."
+        "text": "Le coordinateur vous contacte pour comprendre votre demande sur le plan organisationnel : qui est le patient, qui communique en son nom, et quelles informations ou consultations vous recherchez.",
+        "next": "Ensuite : nous vous expliquons quelles informations le prestataire médical peut demander avant toute étape suivante."
       },
       {
         "title": "Coordination avec le prestataire médical",
-        "text": "Si vous choisissez de poursuivre, nous coordonnons la communication avec un prestataire médical approprié. Lorsque des dossiers médicaux sont demandés, ils sont transmis par un canal sécurisé distinct, avec votre consentement."
+        "text": "Si vous souhaitez continuer, nous coordonnons le contact avec le prestataire médical adapté. Quand l'hôpital a besoin de rapports médicaux, ils sont envoyés par un canal séparé et sécurisé après votre consentement.",
+        "next": "Ensuite : vous recevez l'orientation du prestataire médical et les documents ou examens qu'il demande."
       },
       {
         "title": "Organisation du voyage et suivi",
-        "text": "Une fois que le prestataire médical a donné ses indications, l’organisation du voyage et du suivi est abordée en fonction du service disponible et du périmètre confirmé pour votre dossier."
+        "text": "Après l'orientation du prestataire médical, l'organisation du voyage et le suivi sont discutés selon le service disponible et la portée confirmée de votre cas.",
+        "next": "Ensuite : l'image du voyage, du séjour et du suivi devient claire pour la portée confirmée de votre cas."
       }
     ],
-    "stepsTitle": "Comment se déroule la coordination",
-    "contactTitle": "Contactez-nous directement",
-    "contactLead": "Indiquez vos coordonnées de base et le service qui vous intéresse, et notre coordinateur vous contactera par le moyen que vous préférez.",
-    "whatsappLabel": "WhatsApp",
-    "phoneLabel": "Téléphone",
-    "emailLabel": "E-mail",
-    "formLabel": "Formulaire de contact",
-    "faqTitle": "Questions sur Healix",
+    "stepsPrivacy": "Vos rapports médicaux ne sont jamais envoyés via ce site. Lorsqu'ils sont nécessaires, et après votre consentement, nous vous expliquons un canal séparé et sécurisé pour qu'ils parviennent au prestataire médical.",
+    "facilitiesTitle": "Établissements conventionnés",
+    "facilitiesLead": "Nous coordonnons le contact avec 33 établissements de santé en Turquie, au premier rang desquels les hôpitaux Medical Park et Liv Hospital et des centres universitaires.",
+    "facilitiesText": "Une convention signifie que le canal de communication avec le bureau des patients internationaux de l'établissement est organisé à l'avance. La décision médicale, l'acceptation et le prix final viennent de l'établissement lui-même.",
+    "facilitiesLinkLabel": "La liste complète des établissements conventionnés",
+    "countriesTitle": "De quel pays venez-vous ?",
+    "countriesLead": "Chaque pays a son propre parcours pour les documents et le voyage. Choisissez votre pays et commencez avec un message prêt, et si votre pays a un guide de documents sur notre site, vous le trouverez sur sa carte.",
+    "countries": [
+      {
+        "name": "Irak",
+        "note": "L'une des plus grandes routes de traitement vers la Turquie. Il existe des vols directs de Bagdad, Erbil et Bassorah vers Istanbul, et les patients et leurs accompagnants disposent d'une voie de visa médical (C1) via l'hôpital, telle que publiée par l'ambassade de Turquie à Bagdad, la lettre de l'hôpital faisant partie de ce parcours."
+      },
+      {
+        "name": "Arabie saoudite",
+        "note": "Vols directs de Riyad, Djeddah et Dammam vers Istanbul tout au long de la semaine."
+      },
+      {
+        "name": "Libye",
+        "note": "Vols directs de Tripoli et Misrata vers Istanbul, et la Libye a son propre guide de documents sur notre site, qui explique les papiers nécessaires avant le voyage."
+      },
+      {
+        "name": "Algérie",
+        "note": "Vols directs d'Alger vers Istanbul, et l'Algérie a son propre guide de documents sur notre site."
+      },
+      {
+        "name": "Maroc",
+        "note": "Vols directs de Casablanca vers Istanbul, et le Maroc a son propre guide de documents sur notre site."
+      },
+      {
+        "name": "Tunisie",
+        "note": "Vols directs de Tunis vers Istanbul, et la Tunisie a son propre guide de documents sur notre site."
+      },
+      {
+        "name": "Égypte",
+        "note": "Vols directs du Caire vers Istanbul presque chaque jour, et les documents civils égyptiens nécessitent une traduction assermentée et une certification avant d'être soumis aux autorités turques."
+      },
+      {
+        "name": "Koweït",
+        "note": "Vols directs de Koweït City vers Istanbul, et le parcours de documents est similaire aux autres pays du Golfe."
+      },
+      {
+        "name": "Qatar",
+        "note": "Vols directs de Doha vers Istanbul, et le parcours de documents est similaire aux autres pays du Golfe."
+      }
+    ],
+    "countryCta": "Commencez depuis votre pays",
+    "countryGuideLabel": "Le guide de documents de ce pays",
+    "whatsappGreeting": "Bonjour, je viens de {country} et je souhaite me renseigner sur la coordination d'un traitement en Turquie via Healix.",
+    "tableTitle": "Pourquoi un coordinateur ? Et les limites de notre rôle, clairement",
+    "tableWeTitle": "Ce que nous faisons pour vous",
+    "tableHospitalTitle": "Ce que l'hôpital seul décide",
+    "tableWe": [
+      "Organiser votre dossier et les documents requis avant sa présentation",
+      "L'accès aux bureaux des patients internationaux des établissements conventionnés",
+      "Expliquer les étapes et les conditions organisationnelles dans une langue claire",
+      "Coordonner les rendez-vous, la traduction et l'accompagnement organisationnel",
+      "Suivre votre contact avec le prestataire médical jusqu'à ce que l'étape suivante soit claire"
+    ],
+    "tableHospital": [
+      "Le diagnostic et l'évaluation de l'éligibilité médicale",
+      "Accepter un cas ou le refuser",
+      "Le plan de traitement et son calendrier",
+      "Le prix final écrit pour votre cas",
+      "La réalisation du traitement, ses résultats et son suivi médical"
+    ],
+    "faqTitle": "Questions fréquentes",
     "faqs": [
       {
         "q": "Est-ce le site officiel de Healix ?",
-        "a": "Oui. Ceci est le site officiel de HEALIX MEDICAL, à l'adresse healixistanbul.com.tr, et les premières demandes commencent ici, via le formulaire de contact ou les canaux publiés sur cette page."
+        "a": "Oui. Ceci est le site officiel de HEALIX MEDICAL sur healixistanbul.com.tr, et notre unique numéro WhatsApp est le +90 552 138 97 21 et notre e-mail healixtr@gmail.com. Toute autre page ou tout autre numéro ne nous représente pas."
       },
       {
-        "q": "Où se trouve Healix ?",
-        "a": "HEALIX MEDICAL est un service de coordination pour les patients internationaux, assuré par une communication directe avec un coordinateur. Nous coordonnons la communication avec des établissements de santé conventionnés à Istanbul et dans d'autres villes de Turquie."
+        "q": "Combien coûte une greffe de foie en Turquie ?",
+        "a": "Il n'y a pas de chiffre final avant que l'hôpital n'évalue votre dossier. Les fourchettes publiées ouvertement sur le marché commencent à 31 500 dollars à Istanbul chez Bookimed et atteignent entre 45 000 et 60 000 dollars dans certains centres. Ce sont des chiffres de marché publiés, pas nos prix, et le prix qui compte est un devis écrit de l'hôpital pour votre cas."
       },
       {
-        "q": "Pour quels traitements coordonnez-vous les demandes ?",
-        "a": "Nous coordonnons les demandes dans douze domaines, dont la transplantation hépatique, la transplantation rénale, la chirurgie orthopédique, la neurochirurgie, l'oncologie, la cardiologie, ainsi que la rééducation et la physiothérapie. La liste complète figure dans le répertoire des services, et les décisions de traitement et d'éligibilité restent à l'hôpital et à l'équipe médicale agréés."
+        "q": "Combien coûte une greffe de rein en Turquie ?",
+        "a": "Selon les guides publiés, les fourchettes vont de 14 500 à 19 500 dollars à Istanbul chez Bookimed, et de 16 000 à 28 000 dollars dans le guide 2026 d'International Clinics. Le centre de greffe fixe le chiffre final après avoir évalué le patient et le donneur ensemble."
       },
       {
-        "q": "Comment vous joindre rapidement ?",
-        "a": "Vous pouvez nous écrire sur WhatsApp, appeler le numéro publié sur cette page ou envoyer le formulaire de contact. Merci de ne pas joindre de rapports médicaux à votre première demande ; si des dossiers médicaux sont nécessaires plus tard, nous vous indiquerons un canal sécurisé distinct."
+        "q": "Quelles sont les conditions du donneur pour une greffe de rein ou de foie en Turquie pour les patients non turcs ?",
+        "a": "La loi turque exige qu'un donneur vivant soit un adulte qui consent librement, et qu'il soit un parent jusqu'au quatrième degré ou un conjoint avec un mariage documenté d'au moins deux ans. Un donneur hors de ces liens a besoin de l'approbation de la commission d'éthique, et le don contre tout paiement matériel est interdit. Tous les détails sont dans les guides de greffe de notre site."
+      },
+      {
+        "q": "Quels documents faut-il pour ouvrir un dossier de greffe ?",
+        "a": "Vous commencez par les passeports du patient et du donneur, la preuve de parenté traduite en turc par un traducteur assermenté et certifiée lorsque c'est demandé, les rapports médicaux et résultats de laboratoire récents, et les groupes sanguins des deux côtés. N'envoyez pas de rapports via le site ; nous vous expliquerons le canal sécurisé le moment venu."
+      },
+      {
+        "q": "Combien de temps resterai-je en Turquie si je voyage pour une greffe ?",
+        "a": "Pour la greffe de rein, les centres publient que le séjour du patient et du donneur s'étend généralement de 4 à 6 semaines. Pour la greffe de foie, la durée varie selon l'évaluation et la récupération et elle est fixée par l'équipe de greffe. Dans tous les cas, le séjour couvre l'évaluation avant l'opération et le suivi après."
+      },
+      {
+        "q": "Comment obtenir un deuxième avis médical en oncologie depuis Istanbul ?",
+        "a": "Vous envoyez d'abord une demande sans rapports via le site, puis nous vous expliquons le canal sécurisé pour envoyer votre dossier, et nous coordonnons sa présentation au prestataire médical adapté pour que vous receviez l'avis de l'équipe spécialisée ou du conseil tumoral par écrit, de l'hôpital lui-même."
+      },
+      {
+        "q": "Parlez-vous arabe ? Et comment fonctionne la traduction à l'intérieur de l'hôpital ?",
+        "a": "Oui, la coordination et l'accompagnement dans notre communication avec vous sont disponibles en arabe. À l'intérieur des établissements conventionnés, il existe des bureaux de patients internationaux et des services de traduction organisés par l'hôpital, et nous coordonnons avec eux avant votre arrivée pour que la langue ne soit un obstacle à aucune étape."
+      },
+      {
+        "q": "Dois-je envoyer mes rapports médicaux via le site ?",
+        "a": "Non. Le formulaire du site est réservé à la première demande et ne reçoit pas de fichiers médicaux. Quand le prestataire médical a besoin de vos rapports, nous vous expliquons, après votre consentement, un canal séparé et sécurisé pour les envoyer."
+      },
+      {
+        "q": "Healix garantit-il l'acceptation de mon cas ou le résultat du traitement ?",
+        "a": "Non, et clairement : nous ne garantissons ni l'acceptation d'un cas, ni le résultat d'un traitement, ni aucun taux de réussite. L'acceptation et les décisions médicales relèvent de la seule responsabilité de l'hôpital et de son équipe agréée, et notre rôle est la coordination et l'organisation, du premier message jusqu'à ce que votre prochaine étape soit claire."
       }
     ],
+    "formTitle": "Indiquez-nous le service et votre pays, et nous vous expliquerons l'étape suivante",
+    "formLead": "Un court formulaire de cinq champs. Ne joignez pas de rapports médicaux ici ; pour une première demande, votre nom, votre pays, votre numéro WhatsApp et le service suffisent.",
+    "formWhatsappTitle": "Vous préférez une conversation directe ?",
+    "formWhatsappText": "La plupart de nos patients commencent par un message WhatsApp. Écrivez-nous le service et votre pays, et un coordinateur humain vous répondra.",
+    "formPrivacy": "Vos données sont utilisées uniquement pour répondre à votre demande, conformément à la politique de confidentialité.",
+    "formLabels": {
+      "message": "Message court",
+      "messageOptional": "Facultatif",
+      "whatsappNumber": "Numéro WhatsApp",
+      "whatsappHint": "Écrivez le numéro avec l'indicatif du pays, par exemple +964 ou +966 puis le numéro.",
+      "countryPlaceholder": "Sélectionnez votre pays",
+      "otherCountry": "Un autre pays"
+    },
     "sources": [
       "La liste des établissements conventionnés publiée sur ce site, sur la page des établissements",
-      "Les coordonnées officielles publiées sur ce site, sur la page de contact"
+      "Les coordonnées officielles publiées sur ce site, sur la page de contact",
+      "Les guides juridiques de Healix sur la greffe d'organes, publiés sur ce site",
+      "La publication de l'ambassade de Turquie à Bagdad sur le visa médical (C1) pour les patients et leurs accompagnants"
     ],
     "updated": "2026-12-04",
     "homeLinkText": "Vous cherchez Healix ?",
     "homeLinkLabel": "Healix, tourisme médical à Istanbul",
     "aboutLinkText": "Vous nous avez trouvés sous notre nom ?",
-    "aboutLinkLabel": "Healix, tourisme médical à Istanbul"
+    "aboutLinkLabel": "Healix, tourisme médical à Istanbul",
+    "servicesLinkText": "Vous entendez parler de Healix pour la première fois ?",
+    "guideLinkText": "Ce guide est signé Healix, tourisme médical"
   },
   "faqPage": {
     "metaTitle": "Questions fréquentes – HEALIX MEDICAL",

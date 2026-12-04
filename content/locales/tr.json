@@ -189,71 +189,313 @@
     ]
   },
   "brandPage": {
-    "metaTitle": "Healix: İstanbul'da Uluslararası Hasta Koordinasyonu – HEALIX MEDICAL",
-    "metaDescription": "HEALIX MEDICAL'in İstanbul'daki uluslararası hasta koordinasyon hizmetinin resmî sayfası: neyi koordine ettiğimiz, hangi hizmetleri kapsadığımız ve bize doğrudan nasıl ulaşacağınız.",
-    "title": "Healix: İstanbul'da uluslararası hasta koordinasyonu",
-    "lead": "Bu sayfa, İstanbul'daki uluslararası hasta koordinasyon hizmeti HEALIX MEDICAL'in resmî sayfasıdır. Neyi koordine ettiğimizi, hangi hizmetleri kapsadığımızı ve talebinizi nasıl başlatacağınızı açıklar.",
-    "aboutTitle": "Healix nedir?",
-    "about": [
-      "HEALIX MEDICAL, uluslararası hastalar için bir koordinasyon hizmetidir. HEALIX MEDICAL, Medical Park ve Liv Hospital hastaneleri ile bağlı üniversite merkezleri de dahil olmak üzere, Türkiye'de 33 anlaşmalı sağlık kuruluşuyla mevcut anlaşmalar kapsamında iletişimi koordine eder.",
-      "Adımız Healix olarak yazılır. Adımızla yaptığınız bir arama sizi ilgisiz sayfalara götürdüyse doğru yerdesiniz: burası, uluslararası hasta koordinasyonu için HEALIX MEDICAL'in resmî web sitesidir.",
-      "Uluslararası hastalar için bir koordinasyon ve iletişim hizmetiyiz; hastane veya tedavi sağlayıcısı değiliz. Tanı, uygunluk, tedavi kararları ve tıbbi bakım, lisanslı hastanenin ve sağlık ekibinin sorumluluğundadır; tedavi sonucu, kabul veya başarı oranı vaat etmeyiz."
+    "metaTitle": "Healix: İstanbul'da Sağlık Turizmi | Türkiye'de Tedavi Koordinasyonu",
+    "metaDescription": "Healix, İstanbul'da uluslararası hasta koordinasyon hizmetidir. Organ nakli, onkoloji ve özellikli alanlar için Türkiye'deki 33 anlaşmalı sağlık kuruluşuyla iletişiminizi düzenler, seyahatten önce belgeleri ve adımları açıklarız. Sorunuzu WhatsApp üzerinden başlatın.",
+    "eyebrow": "Uluslararası Hasta Koordinasyonu · İstanbul, Türkiye",
+    "title": "İstanbul'da Sağlık Turizmi için Healix: Tedavi Yolculuğunuzu İlk Mesajdan İtibaren Koordine Ediyoruz",
+    "lead": "Healix, uluslararası hastalar için bir koordinasyon hizmetidir. Türkiye'deki 33 anlaşmalı sağlık kuruluşuyla iletişiminizi düzenler, seyahatten önce gerekli belgeleri ve yolculuğunuzun adımlarını açıklarız; tıbbi karar tamamen hastaneye ve lisanslı ekibine aittir.",
+    "heroWhatsapp": "Sorunuzu WhatsApp üzerinden başlatın",
+    "heroExplore": "Hizmetleri ve adımları görün",
+    "heroNote": "İlk mesajda asla tıbbi rapor istemeyiz. Bize yalnızca hizmeti ve ülkenizi söyleyin.",
+    "heroImageAlt": "Bir Healix koordinatörü, İstanbul'da uluslararası bir hastayla konuşuyor",
+    "stickyWhatsapp": "WhatsApp",
+    "stickyCall": "Ara",
+    "trust": [
+      {
+        "value": "33",
+        "label": "Türkiye'de anlaşmalı sağlık kuruluşu"
+      },
+      {
+        "value": "12",
+        "label": "sorgularını koordine ettiğimiz tıbbi alan"
+      },
+      {
+        "value": "Arapça",
+        "label": "koordinasyon ve refakat Arapça olarak sunulur"
+      },
+      {
+        "value": "Gerçek bir koordinatör",
+        "label": "ilk sorunuza otomatik yanıt değil, insan yanıt verir"
+      }
     ],
-    "servicesTitle": "Talepleri koordine ettiğimiz on iki alan",
-    "servicesLead": "Her hizmette rolümüz iletişimi koordine etmekle sınırlıdır; değerlendirmeyi ve klinik kararı lisanslı sağlık ekibi verir.",
+    "verifyTitle": "Doğru yere mi geldiniz?",
+    "verifyText": "Adımız Arapçada هيليكس olarak yazılır ve bazı kişiler yanlışlıkla هايلكس yazarak bizimle ilgisi olmayan sonuçlara ulaşır. Burası, uluslararası hasta yolculuğu koordinasyon hizmeti HEALIX MEDICAL'in healixistanbul.com.tr adresindeki resmî web sitesidir ve tek WhatsApp numaramız +90 552 138 97 21'dir.",
+    "servicesTitle": "Sizin için neyi koordine ediyoruz",
+    "servicesLead": "On iki tıbbi alan. Her birinde rolümüz iletişimi koordine etmek ve dosyanızı düzenlemekle sınırlıdır; değerlendirme ve tıbbi kararlar hastaneye ve lisanslı ekibine aittir. Alanınızı seçin ve ayrıntılarını okuyun.",
+    "serviceLines": [
+      "Türkiye'de canlı akraba vericiden karaciğer nakli: koşullar, belgeler ve etik komisyonu",
+      "Türk olmayan hastalar için Türkiye'de böbrek nakli: verici koşulları, akrabalık kanıtı ve kalış süresi",
+      "Türkiye'de Parkinson tedavisi ve derin beyin stimülasyonu: kim adaydır ve değerlendirme nasıl yapılır",
+      "Türkiye'de diz protezi, omurga cerrahisi ve disk tedavisi",
+      "İstanbul'da beyin tümörü cerrahisi, hassas omurga cerrahisi ve inme bakımı",
+      "İstanbul'da prostat tedavisi, böbrek taşı kırma ve ürolojik cerrahi",
+      "Türkiye'de tiroid tedavisi ve endokrin cerrahisi",
+      "Türkiye'de gastrointestinal endoskopi, karaciğer hastalıkları tedavisi ve kolon cerrahisi",
+      "İstanbul'da onkolojide ikinci tıbbi görüş ve multidisipliner tümör konseyi",
+      "İstanbul'da kalp kateterizasyonu, açık kalp cerrahisi ve stentler",
+      "Türkiye'deki merkezlerde inme ve omurilik yaralanması sonrası rehabilitasyon",
+      "Türkiye'de kemik iliği ve kök hücre nakli: nakil türleri ve kalış süreleri"
+    ],
+    "costTitle": "Türkiye'de tedavi maliyeti nasıl oluşur",
+    "costIntro": [
+      "Fiyat sorusu ilk sorudur ve dürüst yanıtı şudur: hastane dosyanızı görüp durumunuzu değerlendirmeden kimse size nihai bir rakam veremez.",
+      "Burada yapabileceğimiz şey, bu rakamı neyin oluşturduğunu açıklamak ve piyasada açıkça yayımlanan aralıkları kaynaklarıyla birlikte size göstererek açık gözle karşılaştırma yapmanızı sağlamaktır."
+    ],
+    "costFactorsTitle": "Nihai rakamı oluşturan faktörler",
+    "costFactors": [
+      "Hastane, düzeyi ve tedavi eden tıbbi ekip",
+      "Durumun karmaşıklığı ve gerekli hazırlık tetkikleri",
+      "Nakil olgularında hasta ve vericinin birlikte tetkikleri",
+      "Hastanede ve taburcu sonrası otelde kalış süresi",
+      "Yoğun bakım veya ek işlem ihtiyacı",
+      "Taburcu sonrası gerekli ilaçlar ve takip süresi",
+      "Yolculuk sırasında tercüme ve refakat hizmetleri"
+    ],
+    "costTableTitle": "Yayımlanmış piyasa rakamları, Healix fiyatları değildir",
+    "costTableHead": {
+      "service": "Hizmet",
+      "range": "Yayımlanan aralık",
+      "source": "Kaynak"
+    },
+    "costRows": [
+      {
+        "label": "İstanbul'da karaciğer nakli",
+        "range": "31.500 dolardan başlar, bazı merkezlerde 45.000 ile 60.000 dolar arasında",
+        "source": "Bookimed, Kasım 2026'da doğrulanan veriler"
+      },
+      {
+        "label": "Türkiye'de böbrek nakli",
+        "range": "16.000 ile 28.000 dolar arasında",
+        "source": "International Clinics, 2026 rehberi"
+      },
+      {
+        "label": "İstanbul'da böbrek nakli",
+        "range": "14.500 ile 19.500 dolar arasında",
+        "source": "Bookimed"
+      },
+      {
+        "label": "Parkinson için derin beyin stimülasyonu",
+        "range": "22.000 ile 27.000 dolar civarında paketler",
+        "source": "Bookimed"
+      },
+      {
+        "label": "Türkiye'de kemik iliği nakli",
+        "range": "Genel olarak 25.000 ile 45.000 dolar arasında; otolog 29.000 ile 40.500 dolar arasında; aile vericisinden 52.000 ile 80.500 dolar arasında",
+        "source": "Bookimed ve Turquiemed"
+      }
+    ],
+    "costClosing": "Sizin için önemli olan tek rakam, hastanenizin kendi durumunuza özel yazılı teklifidir. Bizim rolümüz, bu teklifi alabilmeniz için dosyanızın doğru tıbbi tarafa ulaşmasını düzenlemektir.",
+    "costSources": [
+      "Bookimed: karaciğer nakli, böbrek nakli, derin beyin stimülasyonu ve kemik iliği nakli sayfaları, Kasım 2026'da doğrulanan veriler",
+      "International Clinics: Türkiye'de Böbrek Nakli Maliyeti 2026 rehberi",
+      "Turquiemed: Türkiye'de kemik iliği nakli sayfaları"
+    ],
+    "transplantTitle": "Nakle odaklanma: fiyatlardan önce belgeler",
+    "transplantLead": "En ciddi sorgularımız nakil ailelerinden gelir. Maliyet hakkında herhangi bir konuşmadan önce, Türkiye'deki dosyanızı şekillendiren ve bu sitede yayımlanan Healix hukuk rehberlerinden alınan organizasyonel gerçekler şunlardır.",
+    "liverTitle": "Karaciğer nakli: kontrol listesi",
+    "kidneyTitle": "Böbrek nakli: kontrol listesi",
+    "liverFacts": [
+      {
+        "label": "Kime gerekir",
+        "text": "İleri karaciğer yetmezliği veya belirli karaciğer hastalıkları olan ve lisanslı bir nakil ekibinin nakli masadaki seçenek olarak kararlaştırdığı hastalar. Uygunluk, tam bir klinik değerlendirmeden sonra verilen tamamen tıbbi bir karardır."
+      },
+      {
+        "label": "Verici kuralı",
+        "text": "Canlı verici, resmî belgelerle kanıtlanan, dördüncü dereceye kadar bir akraba veya bir eştir (en az iki yıllık evlilikle). Bu derecelerin dışındaki bir verici yalnızca etik komisyonu onayıyla değerlendirilir."
+      },
+      {
+        "label": "Etik komisyonu",
+        "text": "Komisyon, ilişkinin gerçekliğini, vericinin rızasının özgürlüğünü ve herhangi bir ödeme veya zorlamanın bulunmadığını inceler. Başvuruyu hasta değil merkez yapar ve onayı olmadan nakil tarihi belirlenmez; onay üç ay geçerlidir ve yalnızca o merkez için geçerlidir."
+      },
+      {
+        "label": "Gerekli belgeler",
+        "text": "Hasta ve vericinin pasaportları, yeminli tercüman tarafından Türkçeye çevrilmiş ve istendiğinde apostilli veya konsolosluk onaylı akrabalık kanıtı, güncel tıbbi raporlar ve laboratuvar sonuçları ile hasta ve vericinin kan grupları."
+      },
+      {
+        "label": "Beklenen kalış süresi",
+        "text": "Merkezin değerlendirmesine ve iyileşme seyrine göre değişir ve nakil ekibi bunu durumunuza göre belirler. Nakil öncesi değerlendirmeyi ve sonrası takibi kapsayan görece uzun bir kalış planlayın ve kalışınız ile refakatçilerinizin düzenlenmesini bize sorun."
+      }
+    ],
+    "kidneyFacts": [
+      {
+        "label": "Kime gerekir",
+        "text": "Son dönem böbrek yetmezliği olan ve lisanslı bir nakil ekibinin tam değerlendirmeden sonra naklin durumlarına uygun olduğuna karar verdiği hastalar; diyalizde olsunlar veya olmasınlar."
+      },
+      {
+        "label": "Verici kuralı",
+        "text": "Canlı verici, resmî belgelerle kanıtlanan, dördüncü dereceye kadar bir akraba veya belgelenmiş evlilik koşulları altında bir eştir. Bu ilişkilerin dışındaki vericiler yalnızca etik komisyonu onayıyla kabul edilir."
+      },
+      {
+        "label": "Etik komisyonu",
+        "text": "Komisyon, akraba olmayan vericilerin dosyalarına ve yasanın belirttiği olgulara, ilişkinin gerçekliğini, rızanın özgürlüğünü ve herhangi bir ticari unsurun bulunmadığını inceleyerek karar verir. Herhangi bir maddi ödeme karşılığında bağış yasayla yasaklanmıştır."
+      },
+      {
+        "label": "Gerekli belgeler",
+        "text": "Pasaportlar, çevrilmiş ve onaylanmış resmî akrabalık kanıtı, diyaliz raporları ile kreatinin ve eGFR dahil güncel laboratuvar sonuçları ve hasta ile vericinin kan grupları."
+      },
+      {
+        "label": "Beklenen kalış süresi",
+        "text": "Tedavi merkezleri ve platformları, hasta ve vericinin birlikte kalışının genellikle 4 ile 6 hafta arasında sürdüğünü, değerlendirmeyi, ameliyatı ve ilk takibi kapsadığını yayımlar. Gerçek süreyi durumunuza göre nakil merkezi belirler."
+      }
+    ],
+    "transplantGuidesLabel": "Hukuk rehberlerinin tamamını okuyun",
+    "stepsTitle": "Dört adımda yolculuğunuz",
     "steps": [
       {
         "title": "İlk iletişim",
-        "text": "Adınız, ülkeniz, tercih ettiğiniz dil, iletişim yöntemi ve bilgi almak istediğiniz hizmeti içeren kısa formu gönderirsiniz. Bu aşamada tıbbi belge istenmez."
+        "text": "Adınızı, ülkenizi, tercih ettiğiniz dili, iletişim yönteminizi ve sorduğunuz hizmeti içeren kısa bir sorgu gönderirsiniz; web sitesi üzerinden herhangi bir tıbbi rapor göndermeden.",
+        "next": "Sonrasında: gerçek bir koordinatör, ihtiyacınızı organizasyonel açıdan anlamak için size yanıt verir."
       },
       {
         "title": "İhtiyacın netleştirilmesi",
-        "text": "Bir koordinatör sizinle iletişime geçerek talebinizi genel çerçevede anlar: hastanın kim olduğu, iletişimi kimin yürüttüğü ve hangi konuda bilgi arandığı netleştirilir."
+        "text": "Koordinatör, talebinizi organizasyonel açıdan anlamak için sizinle iletişime geçer: hasta kimdir, onun adına kim iletişim kuruyor ve ne tür bilgi veya danışmanlık arıyorsunuz.",
+        "next": "Sonrasında: tıbbi tarafın herhangi bir sonraki adımdan önce isteyebileceği bilgileri açıklarız."
       },
       {
         "title": "Sağlık kuruluşuyla iletişimin koordinasyonu",
-        "text": "Devam etmek isterseniz uygun sağlık kuruluşuyla iletişimi koordine ederiz. Tıbbi belgeler talep edildiğinde yalnızca onayınızla ve ayrı, güvenli bir kanal üzerinden paylaşılır."
+        "text": "Devam etmek isterseniz, uygun sağlık kuruluşuyla iletişimi koordine ederiz. Hastanenin tıbbi raporlara ihtiyacı olduğunda, bunlar onayınızdan sonra ayrı ve güvenli bir kanaldan gönderilir.",
+        "next": "Sonrasında: tıbbi tarafın yönlendirmesini ve istediği belgeleri veya tetkikleri alırsınız."
       },
       {
         "title": "Mevcut hizmete göre seyahat ve takip düzenlemeleri",
-        "text": "Sağlık kuruluşunun yönlendirmesi sonrasında, sunulan hizmet ve vakanız için teyit edilen kapsam doğrultusunda seyahat ve takip düzenlemeleri görüşülür."
+        "text": "Tıbbi taraf yönlendirmesini verdikten sonra, seyahat düzenlemeleri ve takip, mevcut hizmete ve durumunuzun onaylanmış kapsamına göre görüşülür.",
+        "next": "Sonrasında: onaylanmış kapsamınız için seyahat, kalış ve takip tablosu netleşir."
       }
     ],
-    "stepsTitle": "Koordinasyon nasıl ilerler",
-    "contactTitle": "Bize doğrudan ulaşın",
-    "contactLead": "Temel iletişim bilgilerinizi ve bilgi almak istediğiniz hizmeti paylaşın; koordinatörümüz tercih ettiğiniz yöntemle size ulaşsın.",
-    "whatsappLabel": "WhatsApp",
-    "phoneLabel": "Telefon",
-    "emailLabel": "E-posta",
-    "formLabel": "İletişim formu",
-    "faqTitle": "Healix hakkında sorular",
+    "stepsPrivacy": "Tıbbi raporlarınız asla bu web sitesi üzerinden gönderilmez. İhtiyaç duyulduğunda ve onayınızdan sonra, tıbbi tarafa ulaşmaları için ayrı ve güvenli bir kanalı açıklarız.",
+    "facilitiesTitle": "Anlaşmalı kuruluşlar",
+    "facilitiesLead": "Türkiye'de, başta Medical Park ve Liv Hospital hastaneleri ile üniversite merkezleri olmak üzere 33 sağlık kuruluşuyla iletişimi koordine ediyoruz.",
+    "facilitiesText": "Anlaşma, kuruluşun uluslararası hasta ofisiyle iletişim kanalının önceden düzenlenmiş olduğu anlamına gelir. Tıbbi karar, kabul ve nihai fiyat kuruluşun kendisinden gelir.",
+    "facilitiesLinkLabel": "Anlaşmalı kuruluşların tam listesi",
+    "countriesTitle": "Hangi ülkeden geliyorsunuz?",
+    "countriesLead": "Her ülkenin belgeler ve seyahat için kendi yolu vardır. Ülkenizi seçin ve hazır bir mesajla başlayın; ülkenizin bu sitede bir belge rehberi varsa, kartında bulursunuz.",
+    "countries": [
+      {
+        "name": "Irak",
+        "note": "Türkiye'ye en büyük tedavi yollarından biri. Bağdat, Erbil ve Basra'dan İstanbul'a doğrudan uçuşlar vardır ve hastalar ile refakatçileri için, Türkiye'nin Bağdat Büyükelçiliği tarafından yayımlandığı şekliyle, hastane üzerinden bir tıbbi vize yolu (C1) bulunur; hastane yazısı bu yolun bir parçasıdır."
+      },
+      {
+        "name": "Suudi Arabistan",
+        "note": "Riyad, Cidde ve Dammam'dan İstanbul'a hafta boyunca doğrudan uçuşlar."
+      },
+      {
+        "name": "Libya",
+        "note": "Trablus ve Misrata'dan İstanbul'a doğrudan uçuşlar ve Libya'nın bu sitede, seyahatten önce gerekli belgeleri açıklayan kendi belge rehberi vardır."
+      },
+      {
+        "name": "Cezayir",
+        "note": "Cezayir'den İstanbul'a doğrudan uçuşlar ve Cezayir'in bu sitede kendi belge rehberi vardır."
+      },
+      {
+        "name": "Fas",
+        "note": "Kazablanka'dan İstanbul'a doğrudan uçuşlar ve Fas'ın bu sitede kendi belge rehberi vardır."
+      },
+      {
+        "name": "Tunus",
+        "note": "Tunus'tan İstanbul'a doğrudan uçuşlar ve Tunus'un bu sitede kendi belge rehberi vardır."
+      },
+      {
+        "name": "Mısır",
+        "note": "Kahire'den İstanbul'a neredeyse her gün doğrudan uçuşlar ve Mısır medeni belgelerinin Türk makamlarına sunulmadan önce yeminli tercüme ve onaya ihtiyacı vardır."
+      },
+      {
+        "name": "Kuveyt",
+        "note": "Kuveyt şehrinden İstanbul'a doğrudan uçuşlar ve belge yolu diğer Körfez ülkelerine benzer."
+      },
+      {
+        "name": "Katar",
+        "note": "Doha'dan İstanbul'a doğrudan uçuşlar ve belge yolu diğer Körfez ülkelerine benzer."
+      }
+    ],
+    "countryCta": "Ülkenizden başlayın",
+    "countryGuideLabel": "Bu ülkenin belge rehberi",
+    "whatsappGreeting": "Merhaba, {country} ülkesindenim ve Healix aracılığıyla Türkiye'de tedavi koordinasyonu hakkında bilgi almak istiyorum.",
+    "tableTitle": "Neden bir koordinatör? Ve rolümüzün sınırları, açıkça",
+    "tableWeTitle": "Sizin için ne yapıyoruz",
+    "tableHospitalTitle": "Yalnızca hastanenin karar verdiği şeyler",
+    "tableWe": [
+      "Dosyanızı ve gerekli belgeleri sunulmadan önce düzenlemek",
+      "Anlaşmalı kuruluşların uluslararası hasta ofislerine erişim",
+      "Adımları ve organizasyonel koşulları açık bir dille açıklamak",
+      "Randevuları, tercümeyi ve organizasyonel refakati koordine etmek",
+      "Bir sonraki adım netleşene kadar tıbbi tarafla iletişiminizi takip etmek"
+    ],
+    "tableHospital": [
+      "Tanı ve tıbbi uygunluğun değerlendirilmesi",
+      "Bir olguyu kabul etmek veya reddetmek",
+      "Tedavi planı ve zamanlaması",
+      "Durumunuza özel nihai yazılı fiyat",
+      "Tedavinin uygulanması, sonuçları ve tıbbi takibi"
+    ],
+    "faqTitle": "Sık sorulan sorular",
     "faqs": [
       {
-        "q": "Bu, Healix'in resmî web sitesi mi?",
-        "a": "Evet. Burası, healixistanbul.com.tr adresindeki resmî HEALIX MEDICAL web sitesidir ve ilk talepler buradan, iletişim formu veya bu sayfada yayımlanan iletişim kanalları üzerinden başlar."
+        "q": "Burası Healix'in resmî web sitesi mi?",
+        "a": "Evet. Burası, healixistanbul.com.tr adresindeki resmî HEALIX MEDICAL web sitesidir ve tek WhatsApp numaramız +90 552 138 97 21, e-postamız healixtr@gmail.com'dır. Başka herhangi bir sayfa veya numara bizi temsil etmez."
       },
       {
-        "q": "Healix nerede?",
-        "a": "HEALIX MEDICAL, bir koordinatörle doğrudan iletişim üzerinden yürütülen, uluslararası hastalara yönelik bir koordinasyon hizmetidir. İstanbul'da ve Türkiye'nin diğer şehirlerindeki anlaşmalı sağlık kuruluşlarıyla iletişimi koordine ederiz."
+        "q": "Türkiye'de karaciğer nakli ne kadara mal olur?",
+        "a": "Hastane dosyanızı değerlendirmeden nihai bir rakam yoktur. Piyasada açıkça yayımlanan aralıklar, Bookimed'de İstanbul'da 31.500 dolardan başlar ve bazı merkezlerde 45.000 ile 60.000 dolar arasına ulaşır. Bunlar yayımlanmış piyasa rakamlarıdır, bizim fiyatlarımız değildir ve önemli olan fiyat, hastanenizin durumunuza özel yazılı teklifidir."
       },
       {
-        "q": "Hangi tedaviler için talepleri koordine ediyorsunuz?",
-        "a": "Karaciğer nakli, böbrek nakli, ortopedik cerrahi, beyin cerrahisi, onkoloji, kardiyoloji ile rehabilitasyon ve fizyoterapi dahil on iki alanda talepleri koordine ederiz. Tam liste hizmetler dizinindedir; tedavi ve uygunluk kararları lisanslı hastaneye ve sağlık ekibine aittir."
+        "q": "Türkiye'de böbrek nakli ne kadara mal olur?",
+        "a": "Yayımlanan rehberlere göre aralıklar, Bookimed'de İstanbul'da 14.500 ile 19.500 dolar arasında ve International Clinics'in 2026 rehberinde 16.000 ile 28.000 dolar arasındadır. Nihai rakamı, hasta ve vericiyi birlikte değerlendirdikten sonra nakil merkezi belirler."
       },
       {
-        "q": "Size hızlıca nasıl ulaşırım?",
-        "a": "WhatsApp üzerinden yazabilir, bu sayfada yayımlanan numarayı arayabilir veya iletişim formunu gönderebilirsiniz. Lütfen ilk talebinize tıbbi rapor eklemeyin; tıbbi dosyalara daha sonra ihtiyaç duyulursa ayrı ve güvenli bir kanal açıklanır."
+        "q": "Türk olmayan hastalar için Türkiye'de böbrek veya karaciğer naklinde verici koşulları nelerdir?",
+        "a": "Türk hukuku, canlı vericinin özgürce rıza gösteren bir yetişkin olmasını ve dördüncü dereceye kadar bir akraba veya en az iki yıllık belgelenmiş evliliği olan bir eş olmasını gerektirir. Bu ilişkilerin dışındaki bir vericinin etik komisyonu onayına ihtiyacı vardır ve herhangi bir maddi ödeme karşılığında bağış yasaktır. Tüm ayrıntılar bu sitedeki nakil rehberlerindedir."
+      },
+      {
+        "q": "Bir nakil dosyası başlatmak için hangi belgeler gerekir?",
+        "a": "Hasta ve vericinin pasaportları, yeminli tercüman tarafından Türkçeye çevrilmiş ve istendiğinde onaylanmış akrabalık kanıtı, güncel tıbbi raporlar ve laboratuvar sonuçları ile her iki tarafın kan gruplarıyla başlarsınız. Raporları web sitesi üzerinden göndermeyin; gerektiğinde güvenli kanalı açıklarız."
+      },
+      {
+        "q": "Nakil için seyahat edersem Türkiye'de ne kadar kalırım?",
+        "a": "Böbrek naklinde merkezler, hasta ve vericinin kalışının genellikle 4 ile 6 hafta arasında sürdüğünü yayımlar. Karaciğer naklinde süre, değerlendirmeye ve iyileşmeye göre değişir ve nakil ekibi tarafından belirlenir. Her durumda kalış, ameliyat öncesi değerlendirmeyi ve sonrası takibi kapsar."
+      },
+      {
+        "q": "İstanbul'dan onkolojide ikinci bir tıbbi görüşü nasıl alırım?",
+        "a": "Önce web sitesi üzerinden raporsuz bir sorgu gönderirsiniz, ardından dosyanızı göndermeniz için güvenli kanalı açıklarız ve uygun tıbbi tarafa sunulmasını koordine ederiz; böylece uzman ekibin veya tümör konseyinin görüşünü yazılı olarak hastanenin kendisinden alırsınız."
+      },
+      {
+        "q": "Arapça konuşuyor musunuz? Ve hastanenin içinde tercüme nasıl işler?",
+        "a": "Evet, sizinle iletişimimizde koordinasyon ve refakat Arapça olarak sunulur. Anlaşmalı kuruluşların içinde, hastane tarafından düzenlenen uluslararası hasta ofisleri ve tercüme hizmetleri bulunur ve varışınızdan önce onlarla koordinasyon sağlarız; böylece dil hiçbir adımda engel olmaz."
+      },
+      {
+        "q": "Tıbbi raporlarımı web sitesi üzerinden göndermeli miyim?",
+        "a": "Hayır. Web sitesi formu yalnızca ilk sorgu içindir ve tıbbi dosya kabul etmez. Tıbbi tarafın raporlarınıza ihtiyacı olduğunda, onayınızdan sonra, onları göndermeniz için ayrı ve güvenli bir kanalı açıklarız."
+      },
+      {
+        "q": "Healix, durumumun kabulünü veya tedavi sonucunu garanti ediyor mu?",
+        "a": "Hayır ve açıkça: herhangi bir durumun kabulünü, herhangi bir tedavinin sonucunu veya herhangi bir başarı oranını garanti etmiyoruz. Kabul ve tıbbi kararlar yalnızca hastanenin ve lisanslı ekibinin sorumluluğundadır ve bizim rolümüz, ilk mesajdan bir sonraki adımınız netleşene kadar koordinasyon ve organizasyondur."
       }
     ],
+    "formTitle": "Bize hizmeti ve ülkenizi söyleyin, bir sonraki adımı açıklayalım",
+    "formLead": "Beş alanlı kısa bir form. Buraya tıbbi rapor eklemeyin; ilk sorgu için adınız, ülkeniz, WhatsApp numaranız ve hizmet yeterlidir.",
+    "formWhatsappTitle": "Doğrudan sohbeti mi tercih edersiniz?",
+    "formWhatsappText": "Hastalarımızın çoğu bir WhatsApp mesajıyla başlar. Bize hizmeti ve ülkenizi yazın, gerçek bir koordinatör yanıt versin.",
+    "formPrivacy": "Verileriniz, gizlilik politikasına uygun olarak yalnızca sorunuza yanıt vermek için kullanılır.",
+    "formLabels": {
+      "message": "Kısa mesaj",
+      "messageOptional": "İsteğe bağlı",
+      "whatsappNumber": "WhatsApp numarası",
+      "whatsappHint": "Numarayı ülke koduyla yazın, örneğin +964 veya +966, ardından numara.",
+      "countryPlaceholder": "Ülkenizi seçin",
+      "otherCountry": "Başka bir ülke"
+    },
     "sources": [
       "Bu web sitesinde Kuruluşlar sayfasında yayımlanan anlaşmalı kuruluşlar listesi",
-      "Bu web sitesinde İletişim sayfasında yayımlanan resmî iletişim bilgileri"
+      "Bu web sitesinde İletişim sayfasında yayımlanan resmî iletişim bilgileri",
+      "Bu web sitesinde yayımlanan Healix organ nakli hukuk rehberleri",
+      "Türkiye'nin Bağdat Büyükelçiliği'nin hastalar ve refakatçileri için tıbbi vize (C1) hakkındaki yayını"
     ],
     "updated": "2026-12-04",
     "homeLinkText": "Healix'i mi arıyorsunuz?",
     "homeLinkLabel": "Healix: İstanbul'da uluslararası hasta koordinasyonu",
     "aboutLinkText": "Bize marka adımızla mı ulaştınız?",
-    "aboutLinkLabel": "Healix: İstanbul'da uluslararası hasta koordinasyonu"
+    "aboutLinkLabel": "Healix: İstanbul'da uluslararası hasta koordinasyonu",
+    "servicesLinkText": "Healix'i ilk kez mi duyuyorsunuz?",
+    "guideLinkText": "Bu rehber, Healix sağlık turizmindendir"
   },
   "faqPage": {
     "metaTitle": "Sıkça Sorulan Sorular – HEALIX MEDICAL",

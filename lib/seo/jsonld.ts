@@ -177,6 +177,65 @@ export function facilityJsonLd(args: {
   ];
 }
 
+/**
+ * Brand landing page graph: an Organization node carrying the Arabic brand
+ * spellings as alternateName (the page exists so patients who search the
+ * transliterated name land on the official service), a WebPage node, an
+ * ItemList of the 12 coordinated services, a BreadcrumbList and the FAQPage
+ * built from the FAQs the page renders. Deliberately NO MedicalClinic /
+ * MedicalOrganization type and NO AggregateRating: Healix coordinates care,
+ * it does not provide it, and no reviews exist.
+ */
+export function brandPageJsonLd(args: {
+  locale: Locale;
+  title: string;
+  description: string;
+  url: string;
+  homeLabel: string;
+  services: { name: string; url: string }[];
+  faqs: FaqItem[];
+}) {
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": organizationId,
+      name: siteConfig.brand,
+      alternateName: ["Healix", "هيليكس", "هايلكس"],
+      url: siteConfig.url,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: args.title,
+      description: args.description,
+      url: args.url,
+      inLanguage: args.locale,
+      about: { "@id": organizationId },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: args.title,
+      numberOfItems: args.services.length,
+      itemListElement: args.services.map((svc, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        item: { "@type": "Service", name: svc.name, url: svc.url },
+      })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: args.homeLabel, item: `${siteConfig.url}/${args.locale}` },
+        { "@type": "ListItem", position: 2, name: args.title, item: args.url },
+      ],
+    },
+    faqPageJsonLd(args.faqs),
+  ];
+}
+
 export function facilitiesItemListJsonLd(args: {
   locale: Locale;
   title: string;

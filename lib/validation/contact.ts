@@ -12,6 +12,8 @@ export type ContactFormInput = {
   contactValue: string;
   service: string;
   consent: boolean;
+  /** Optional short free-text note from the brand landing form. Never for health details. */
+  message?: string;
   /** Honeypot – must stay empty. */
   website?: string;
   /** Timestamp (ms) when the form was rendered – used as a simple bot time-trap. */
@@ -25,7 +27,8 @@ export type ContactField =
   | "contactMethod"
   | "contactValue"
   | "service"
-  | "consent";
+  | "consent"
+  | "message";
 
 export type ValidationResult =
   | { ok: true; data: Omit<ContactFormInput, "website" | "startedAt"> }
@@ -43,6 +46,7 @@ export function validateContact(input: Partial<ContactFormInput>): ValidationRes
   const contactMethod = String(input.contactMethod ?? "");
   const contactValue = String(input.contactValue ?? "").trim();
   const service = String(input.service ?? "");
+  const message = String(input.message ?? "").trim();
 
   if (name.length < 2 || name.length > 100) errors.push("name");
   if (country.length < 2 || country.length > 80) errors.push("country");
@@ -57,10 +61,20 @@ export function validateContact(input: Partial<ContactFormInput>): ValidationRes
     errors.push("service");
   }
   if (input.consent !== true) errors.push("consent");
+  if (message.length > 1000) errors.push("message");
 
   if (errors.length) return { ok: false, errors };
   return {
     ok: true,
-    data: { name, country, language, contactMethod, contactValue, service, consent: true },
+    data: {
+      name,
+      country,
+      language,
+      contactMethod,
+      contactValue,
+      service,
+      consent: true,
+      ...(message ? { message } : {}),
+    },
   };
 }
