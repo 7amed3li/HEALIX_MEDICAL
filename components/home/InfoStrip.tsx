@@ -23,13 +23,15 @@ export function InfoStrip({ dict }: Props) {
                 key={item.title}
                 className="lg:border-s lg:border-line-soft lg:ps-8 lg:first:border-s-0 lg:first:ps-0"
               >
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-bright/35 bg-mist-soft text-action">
-                  <Icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
-                </span>
-                <h2 className="mt-4 text-[1.05rem] font-semibold leading-snug text-navy">
-                  {item.title}
-                </h2>
-                <p className="mt-1.5 text-sm leading-relaxed text-slate">{item.text}</p>
+                <div className="flex items-center gap-3">
+                  <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-bright/35 bg-mist-soft text-action">
+                    <Icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
+                  </span>
+                  <h2 className="text-[1.05rem] font-semibold leading-snug text-navy">
+                    {item.title}
+                  </h2>
+                </div>
+                <p className="mt-2.5 text-sm leading-relaxed text-slate">{item.text}</p>
               </div>
             );
           })}

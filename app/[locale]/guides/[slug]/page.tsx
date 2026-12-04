@@ -128,12 +128,14 @@ export default async function GuideDetailPage({ params }: Props) {
           </nav>
 
           <div className="mt-6 max-w-3xl">
-            <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-mist text-action ring-1 ring-line-soft">
-              <GuideIcon id={guide.id} className="h-5 w-5" />
-            </span>
-            <h1 className="mt-5 text-4xl font-semibold leading-[1.12] text-navy sm:text-5xl">
-              {content.name}
-            </h1>
+            <div className="flex items-center gap-4">
+              <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-mist text-action ring-1 ring-line-soft">
+                <GuideIcon id={guide.id} className="h-5 w-5" />
+              </span>
+              <h1 className="text-4xl font-semibold leading-[1.12] text-navy sm:text-5xl">
+                {content.name}
+              </h1>
+            </div>
             <p className="mt-4 text-base leading-relaxed text-slate sm:text-lg">
               <BdiText text={content.intro} />
             </p>
