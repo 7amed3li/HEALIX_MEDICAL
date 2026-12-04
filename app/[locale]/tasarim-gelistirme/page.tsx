@@ -170,12 +170,11 @@ export default async function CaseStudyPage({ params }: Props) {
           <h1 className="display-type mt-2.5 max-w-3xl text-[1.65rem] font-bold leading-[1.18] text-white sm:mt-3 sm:text-5xl lg:text-[3.3rem]">
             {isAr ? (
               <>
-                من غياب رقمي كامل إلى{" "}
-                <span className="text-ice-soft">النتيجة الأولى في جوجل.</span>
+                من غياب رقمي كامل إلى النتيجة الأولى في جوجل.
               </>
             ) : (
               <>
-                From invisible <em className="font-normal italic text-ice-soft">to first.</em>
+                From invisible <em className="font-normal italic">to first.</em>
               </>
             )}
           </h1>
