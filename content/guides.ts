@@ -22,6 +22,7 @@ export const GUIDE_IDS = [
   "documents-comparison-maghreb",
   "endocrinology-treatment-turkey",
   "kidney-transplant-turkey",
+  "renal-artery-stenosis-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -130,6 +131,16 @@ export const guides: GuideDefinition[] = [
       fr: "greffe-du-rein-turquie",
       ru: "peresadka-pochki-v-turtsii",
       tr: "turkiyede-bobrek-nakli",
+    },
+  },
+  {
+    id: "renal-artery-stenosis-turkey",
+    slugs: {
+      ar: "renal-artery-stenosis-turkey",
+      en: "renal-artery-stenosis-turkey",
+      fr: "stenose-artere-renale-turquie",
+      ru: "stenoz-pochechnoy-arterii-v-turtsii",
+      tr: "turkiyede-bobrek-atardamar-darligi",
     },
   },
 ];

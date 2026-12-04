@@ -75,6 +75,12 @@ export default async function ServiceDetailPage({ params }: Props) {
     "transplant-law-foreign-patients",
     "ethics-commission-documents-approval",
   ];
+  const cardiologyGuideIds: GuideId[] = ["renal-artery-stenosis-turkey"];
+  const relatedGuideIds: GuideId[] = isTransplant
+    ? transplantGuideIds
+    : svc.id === "cardiology"
+      ? cardiologyGuideIds
+      : [];
   const jsonLd = [
     ...serviceJsonLd({
       locale,
@@ -83,9 +89,9 @@ export default async function ServiceDetailPage({ params }: Props) {
       url: absoluteUrl(`/${locale}/services/${svc.slugs[locale]}`),
       homeLabel: dict.nav.home,
       servicesLabel: dict.nav.services,
-      ...(isTransplant
+      ...(relatedGuideIds.length > 0
         ? {
-            relatedGuideUrls: transplantGuideIds.map((id) =>
+            relatedGuideUrls: relatedGuideIds.map((id) =>
               absoluteUrl(guidePath(locale as Locale, id))
             ),
           }
