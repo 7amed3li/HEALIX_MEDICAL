@@ -55,6 +55,7 @@ const TRANSPLANT_GUIDES: GuideId[] = [
   "transplant-law-foreign-patients",
   "who-can-be-a-living-donor",
   "ethics-commission-documents-approval",
+  "kidney-transplant-turkey",
 ];
 
 /** Country document guides aligned by index with dict.brandPage.countries (Iraq, Saudi, Libya, Algeria, Morocco, Tunisia, Egypt, Kuwait, Qatar). */

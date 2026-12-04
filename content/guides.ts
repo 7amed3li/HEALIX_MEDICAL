@@ -21,6 +21,7 @@ export const GUIDE_IDS = [
   "documents-libyan-patients",
   "documents-comparison-maghreb",
   "endocrinology-treatment-turkey",
+  "kidney-transplant-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -119,6 +120,16 @@ export const guides: GuideDefinition[] = [
       fr: "traitement-endocrinologie-turquie",
       ru: "lechenie-endokrinologii-v-turtsii",
       tr: "turkiyede-endokrinoloji-tedavisi",
+    },
+  },
+  {
+    id: "kidney-transplant-turkey",
+    slugs: {
+      ar: "kidney-transplant-turkey",
+      en: "kidney-transplant-turkey",
+      fr: "greffe-du-rein-turquie",
+      ru: "peresadka-pochki-v-turtsii",
+      tr: "turkiyede-bobrek-nakli",
     },
   },
 ];

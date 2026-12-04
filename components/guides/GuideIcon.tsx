@@ -1,4 +1,4 @@
-import { ClipboardList, FileText, Scale, Users } from "lucide-react";
+import { Activity, ClipboardList, FileText, Scale, Users } from "lucide-react";
 import type { GuideId } from "@/content/guides";
 
 type Props = {
@@ -17,6 +17,8 @@ export function GuideIcon({ id, className = "h-6 w-6" }: Props) {
       return <Scale className={className} strokeWidth={1.75} aria-hidden="true" />;
     case "who-can-be-a-living-donor":
       return <Users className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case "kidney-transplant-turkey":
+      return <Activity className={className} strokeWidth={1.75} aria-hidden="true" />;
     case "ethics-commission-documents-approval":
       return <ClipboardList className={className} strokeWidth={1.75} aria-hidden="true" />;
     case "documents-tunisian-patients":

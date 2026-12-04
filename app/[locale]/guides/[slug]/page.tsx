@@ -94,6 +94,7 @@ export default async function GuideDetailPage({ params }: Props) {
     "transplant-law-foreign-patients",
     "who-can-be-a-living-donor",
     "ethics-commission-documents-approval",
+    "kidney-transplant-turkey",
     "documents-tunisian-patients",
     "documents-algerian-patients",
     "documents-moroccan-patients",
