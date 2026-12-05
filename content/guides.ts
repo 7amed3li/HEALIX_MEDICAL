@@ -22,6 +22,7 @@ export const GUIDE_IDS = [
   "documents-comparison-maghreb",
   "endocrinology-treatment-turkey",
   "kidney-transplant-turkey",
+  "liver-transplant-turkey",
   "renal-artery-stenosis-turkey",
 ] as const;
 
@@ -131,6 +132,16 @@ export const guides: GuideDefinition[] = [
       fr: "greffe-du-rein-turquie",
       ru: "peresadka-pochki-v-turtsii",
       tr: "turkiyede-bobrek-nakli",
+    },
+  },
+  {
+    id: "liver-transplant-turkey",
+    slugs: {
+      ar: "liver-transplant-turkey",
+      en: "liver-transplant-turkey",
+      fr: "greffe-du-foie-turquie",
+      ru: "peresadka-pecheni-v-turtsii",
+      tr: "turkiyede-karaciger-nakli",
     },
   },
   {
