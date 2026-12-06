@@ -21,6 +21,7 @@ export const GUIDE_IDS = [
   "documents-libyan-patients",
   "documents-comparison-maghreb",
   "endocrinology-treatment-turkey",
+  "urology-prostate-treatment-turkey",
   "kidney-transplant-turkey",
   "liver-transplant-turkey",
   "renal-artery-stenosis-turkey",
@@ -122,6 +123,16 @@ export const guides: GuideDefinition[] = [
       fr: "traitement-endocrinologie-turquie",
       ru: "lechenie-endokrinologii-v-turtsii",
       tr: "turkiyede-endokrinoloji-tedavisi",
+    },
+  },
+  {
+    id: "urology-prostate-treatment-turkey",
+    slugs: {
+      ar: "urology-prostate-treatment-turkey",
+      en: "urology-prostate-treatment-turkey",
+      fr: "urologie-prostate-traitement-turquie",
+      ru: "urologiya-i-prostata-lechenie-v-turtsii",
+      tr: "turkiyede-uroloji-ve-prostat-tedavisi",
     },
   },
   {

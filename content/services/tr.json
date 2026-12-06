@@ -310,6 +310,14 @@
       {
         "q": "İletişim yöntemini seçebilir miyim?",
         "a": "Evet. Formda tercih ettiğiniz iletişim yöntemini seçebilirsiniz."
+      },
+      {
+        "a": "Üroloji Bakım Vakfı'nın BPH hasta rehberine (2023) göre olağan değerlendirme şunları içerir: Uluslararası Prostat Semptom Skoru, dijital rektal muayeneyi içeren fizik muayene, idrar testleri, işeme sonrası rezidüel hacim, üroflovmetri, prostat boyutunun ultrasonu ve PSA kan testi. Bunlardan hangilerine ihtiyacınız olduğuna, durumunuzu inceledikten sonra ürolog karar verir; bizim rolümüz ilgili bölümle iletişimi koordine etmektir, test istemek değil.",
+        "q": "Bir ürolog, büyümüş bir prostatı değerlendirirken genellikle hangi testleri ister?"
+      },
+      {
+        "a": "Aynı rehbere göre, prostatın lazerle enükleasyonundan (HoLEP veya ThuLEP) sonra kalış genellikle bir gecedir ve kateter genellikle ertesi gün çıkarılır. Bunlar rehberin genel rakamlarıdır; gerçek kalışınızı, durumunuza, bezin boyutuna ve kullanılan tekniğe göre tedavinizden sorumlu ekip teyit eder.",
+        "q": "Lazer prostat cerrahisinden sonra hastanede kalış ne kadar sürer?"
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin"
@@ -361,6 +369,14 @@
       {
         "q": "Diyabet bu kapsama dahil mi?",
         "a": "Diyabet genellikle endokrinoloji kapsamında ele alınır. Durumunuz için hangi uzmanın en uygun olduğuna tıbbi kuruluş karar verir."
+      },
+      {
+        "a": "Amerikan Diyabet Derneği'nin Diyabette Bakım Standartları'na (2026) göre: stabil ve tedavi hedefinde olan biri için yılda en az iki kez, hedefte olunmadığında veya bir tedavi değişikliğinden sonra yaklaşık her 3 ayda bir. Ölçüm takviminizi endokrinoloğunuz belirler; bizim rolümüz ilgili bölümle iletişimi koordine etmektir, sonuçları yorumlamak değil.",
+        "q": "HbA1c genellikle ne sıklıkla ölçülür?"
+      },
+      {
+        "a": "Aynı standartların 4. Bölümü'ne göre: tanının doğrulanması ve tipin sınıflandırılması, glisemik kontrolün ve geçmiş ve mevcut tedavinin gözden geçirilmesi, komplikasyonlar ve eşlik eden durumlar için tarama, kan basıncının ölçülmesi, göz muayenesi veya bir göz uzmanına sevk, ayak muayenesi ve idrar ve kan testleriyle yıllık böbrek taraması. Bunlardan hangilerinin durumunuza ve hangi sırayla uygulanacağına hekiminiz karar verir.",
+        "q": "Kapsamlı bir diyabet değerlendirmesi neleri içerir?"
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin"

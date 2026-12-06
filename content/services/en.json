@@ -310,6 +310,14 @@
       {
         "q": "Can I choose the contact method?",
         "a": "Yes. You can select your preferred contact method in the form."
+      },
+      {
+        "a": "According to the Urology Care Foundation's BPH patient guide (2023), the usual evaluation includes: the International Prostate Symptom Score, a physical examination including a digital rectal exam, urine tests, post-void residual volume, uroflowmetry, an ultrasound of prostate size, and a PSA blood test. Which of these you need is decided by the urologist after reviewing your case; our role is coordinating communication with the relevant department, not ordering tests.",
+        "q": "What tests does a urologist usually request when evaluating an enlarged prostate?"
+      },
+      {
+        "a": "According to the same guide, after laser enucleation of the prostate (HoLEP or ThuLEP) the stay is usually one night, and the catheter is usually removed the next day. These are the guide's general figures; your actual stay is confirmed by the treating team according to your case, the size of the gland and the technique used.",
+        "q": "How long is the hospital stay after laser prostate surgery?"
       }
     ],
     "cta": "Enquire about coordination for this service"
@@ -361,6 +369,14 @@
       {
         "q": "Is diabetes included?",
         "a": "Diabetes is generally managed within endocrinology. The medical team decides which specialist is most suitable for your situation."
+      },
+      {
+        "a": "According to the American Diabetes Association Standards of Care in Diabetes (2026): at least twice a year for someone stable and at their treatment goal, and about every 3 months when not at goal or after a treatment change. Your endocrinologist sets your testing schedule; our role is coordinating communication with the relevant department, not interpreting results.",
+        "q": "How often is HbA1c usually measured?"
+      },
+      {
+        "a": "According to Section 4 of the same standards: confirming the diagnosis and classifying the type, reviewing glycemic control and previous and current treatment, screening for complications and coexisting conditions, measuring blood pressure, an eye examination or referral to an eye specialist, a foot examination, and annual kidney screening with urine and blood tests. Your doctor decides which of these apply to your case and in what order.",
+        "q": "What does a comprehensive diabetes evaluation include?"
       }
     ],
     "cta": "Enquire about coordination for this service"

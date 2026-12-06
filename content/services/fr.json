@@ -310,6 +310,14 @@
       {
         "q": "Puis-je choisir comment être recontacté ?",
         "a": "Oui, vous choisissez votre mode de contact préféré dans le formulaire."
+      },
+      {
+        "a": "Selon le guide patient sur l'hypertrophie bénigne de la prostate de l'Urology Care Foundation (2023), l'évaluation habituelle comprend : le score international des symptômes prostatiques, un examen clinique incluant un toucher rectal, des analyses d'urine, le volume résiduel post-mictionnel, la débitmétrie urinaire, une échographie de la taille de la prostate et un dosage du PSA. Ceux dont vous avez besoin sont décidés par l'urologue après examen de votre cas ; notre rôle est de coordonner la communication avec le service concerné, et non de prescrire des examens.",
+        "q": "Quels examens un urologue demande-t-il habituellement pour évaluer une prostate hypertrophiée ?"
+      },
+      {
+        "a": "Selon le même guide, après une énucléation prostatique au laser (HoLEP ou ThuLEP), le séjour est habituellement d'une nuit, et la sonde est généralement retirée le lendemain. Ce sont les chiffres généraux du guide ; votre séjour réel est confirmé par l'équipe traitante selon votre cas, la taille de la glande et la technique employée.",
+        "q": "Combien de temps dure le séjour à l'hôpital après une chirurgie prostatique au laser ?"
       }
     ],
     "cta": "Demander une coordination pour ce service"
@@ -361,6 +369,14 @@
       {
         "q": "Le diabète relève-t-il de ce service ?",
         "a": "Le diabète est généralement suivi en endocrinologie ; l’établissement médical confirme le spécialiste approprié."
+      },
+      {
+        "a": "Selon les Standards of Care in Diabetes de l'American Diabetes Association (2026) : au moins deux fois par an pour une personne stable et à son objectif de traitement, et environ tous les 3 mois lorsque l'objectif n'est pas atteint ou après un changement de traitement. Votre endocrinologue fixe votre calendrier de mesures ; notre rôle est de coordonner la communication avec le service concerné, et non d'interpréter les résultats.",
+        "q": "À quelle fréquence l'HbA1c est-elle habituellement mesurée ?"
+      },
+      {
+        "a": "Selon la section 4 des mêmes standards : confirmer le diagnostic et classer le type, revoir le contrôle glycémique et les traitements passés et actuels, dépister les complications et les affections associées, mesurer la tension artérielle, un examen des yeux ou une orientation vers un spécialiste des yeux, un examen des pieds, et un dépistage rénal annuel par analyses d'urine et de sang. Votre médecin décide lesquels s'appliquent à votre cas et dans quel ordre.",
+        "q": "Que comprend une évaluation complète du diabète ?"
       }
     ],
     "cta": "Demander une coordination pour ce service"
