@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -89,6 +90,16 @@ export default async function GuideDetailPage({ params }: Props) {
     "documents-comparison-maghreb": ["algeria", "libya", "morocco", "tunisia"],
   };
   const checklistCountries = CHECKLIST_COUNTRIES[guide.id] ?? [];
+  /** Country-picker block (comparison guide only): after the shared-frame
+      section, each patient clicks through to their own country's guide,
+      which now carries that country's transplant-reality section. */
+  const countryNav = "countryNav" in content ? content.countryNav : undefined;
+  const COUNTRY_GUIDE_IDS: GuideId[] = [
+    "documents-algerian-patients",
+    "documents-moroccan-patients",
+    "documents-tunisian-patients",
+    "documents-libyan-patients",
+  ];
   /** Guides substantively tied to the brand story (transplant law + country documents) carry the brand-page band. */
   const BRAND_BAND_GUIDES: GuideId[] = [
     "transplant-law-foreign-patients",
@@ -178,8 +189,8 @@ export default async function GuideDetailPage({ params }: Props) {
 
           {/* 3. Guide sections: heading rail + paragraphs and checklist bullets */}
           {content.sections.map((section, idx) => (
+            <Fragment key={section.heading}>
             <div
-              key={section.heading}
               className={`grid items-start gap-8 lg:grid-cols-12 ${
                 idx > 0 ? "border-t border-line-soft pt-14" : ""
               }`}
@@ -223,6 +234,37 @@ export default async function GuideDetailPage({ params }: Props) {
                 )}
               </div>
             </div>
+            {idx === 6 && countryNav && (
+              <div className="rounded-[1.5rem] border border-line-soft bg-mist-soft p-6 sm:p-8">
+                <h2 className="text-xl font-semibold text-navy sm:text-2xl">
+                  {countryNav.heading}
+                </h2>
+                <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-strong">
+                  {countryNav.text}
+                </p>
+                <div className="mt-6 grid gap-4 sm:grid-cols-2">
+                  {COUNTRY_GUIDE_IDS.map((id) => (
+                    <Link
+                      key={id}
+                      href={guidePath(locale as Locale, id)}
+                      className="group flex items-center gap-3 rounded-2xl border border-line-soft bg-white p-4 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-bright/40 hover:shadow-lift"
+                    >
+                      <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-mist text-action transition-colors duration-300 group-hover:bg-navy group-hover:text-ice">
+                        <GuideIcon id={id} className="h-4 w-4" />
+                      </span>
+                      <span className="text-sm font-semibold text-navy group-hover:text-action">
+                        {guideDict[id].name}
+                      </span>
+                      <ArrowRight
+                        className="flip-rtl ms-auto h-4 w-4 shrink-0 text-action"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+            </Fragment>
           ))}
 
           {/* 4. Guide FAQ accordion */}
