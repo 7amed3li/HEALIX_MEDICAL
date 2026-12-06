@@ -90,10 +90,12 @@ export default async function AboutPage({ params }: Props) {
                   key={v.title}
                   className="rounded-[1.5rem] border border-line-soft bg-mist-soft p-7"
                 >
-                  <span className="display-type inline-block text-[1.6rem] font-semibold leading-none text-gold-deep">
-                    {formatNumber(i + 1, locale as Locale, 2)}
-                  </span>
-                  <h3 className="display-type mt-3 text-[1.1rem] font-semibold text-navy">{v.title}</h3>
+                  <h3 className="display-type flex items-baseline gap-2.5 text-[1.1rem] font-semibold text-navy">
+                    <span className="display-type shrink-0 text-[1.6rem] font-semibold leading-none text-gold-deep">
+                      {formatNumber(i + 1, locale as Locale, 2)}
+                    </span>
+                    <span>{v.title}</span>
+                  </h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate-strong">
                     {v.text}
                   </p>

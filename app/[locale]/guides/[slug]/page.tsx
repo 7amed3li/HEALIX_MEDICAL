@@ -185,11 +185,11 @@ export default async function GuideDetailPage({ params }: Props) {
               }`}
             >
               <div className="lg:col-span-4">
-                <span className="display-type inline-block text-[1.6rem] font-semibold leading-none text-bright">
-                  0{idx + 1}
-                </span>
-                <h2 className="mt-3 text-2xl font-semibold text-navy sm:text-[1.7rem]">
-                  {section.heading}
+                <h2 className="flex items-baseline gap-3 text-2xl font-semibold text-navy sm:text-[1.7rem]">
+                  <span className="display-type shrink-0 text-[1.6rem] font-semibold leading-none text-bright">
+                    0{idx + 1}
+                  </span>
+                  <span>{section.heading}</span>
                 </h2>
               </div>
               <div className="lg:col-span-8">

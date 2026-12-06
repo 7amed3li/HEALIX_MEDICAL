@@ -203,12 +203,14 @@ export default async function ServiceDetailPage({ params }: Props) {
                     key={paragraph}
                     className="rounded-2xl border border-line-soft bg-white p-6 text-sm leading-relaxed text-navy shadow-soft"
                   >
-                    <span className="display-type inline-block text-[1.6rem] font-semibold leading-none text-bright">
-                      {formatNumber(idx + 1, locale as Locale, 2)}
-                    </span>
-                    <p className="mt-2.5 text-slate-strong">
-                      <BdiText text={paragraph} />
-                    </p>
+                    <div className="flex items-baseline gap-3.5">
+                      <span className="display-type shrink-0 text-[1.6rem] font-semibold leading-none text-bright">
+                        {formatNumber(idx + 1, locale as Locale, 2)}
+                      </span>
+                      <p className="text-slate-strong">
+                        <BdiText text={paragraph} />
+                      </p>
+                    </div>
                   </div>
                 ))}
               </div>
@@ -247,17 +249,11 @@ export default async function ServiceDetailPage({ params }: Props) {
                   key={step.title}
                   className="flex flex-col rounded-3xl border border-line-soft bg-white p-6 shadow-soft"
                 >
-                  <div className="flex items-baseline gap-3">
-                    <span className="display-type text-[2rem] font-semibold leading-none text-bright">
+                  <h3 className="display-type flex items-baseline gap-3 text-[1.15rem] font-semibold leading-snug text-navy">
+                    <span className="display-type shrink-0 text-[2rem] font-semibold leading-none text-bright">
                       {formatNumber(i + 1, locale as Locale)}
                     </span>
-                    <span
-                      className="h-px flex-1 self-center bg-gradient-to-r from-bright/50 to-ice/30 rtl:bg-gradient-to-l"
-                      aria-hidden="true"
-                    />
-                  </div>
-                  <h3 className="display-type mt-4 text-[1.15rem] font-semibold leading-snug text-navy">
-                    {step.title}
+                    <span>{step.title}</span>
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate">
                     {step.text}
