@@ -6,6 +6,7 @@ import { formatNumber, isLocale, locales, type Locale } from "@/lib/i18n/config"
 import {
   getDictionary,
   getFacilityDictionary,
+  getGuideDictionary,
   getServiceDictionary,
 } from "@/lib/i18n/dictionaries";
 import { buildMetadata, absoluteUrl, type LocalizedPaths } from "@/lib/seo/metadata";
@@ -21,6 +22,8 @@ import {
   facilityTypeLabels,
 } from "@/content/facilities";
 import { facilityPath, pagePath, servicePath } from "@/lib/i18n/routes";
+import { SERVICE_RELATED_GUIDES } from "@/lib/service-guides";
+import { RelatedGuidesStrip } from "@/components/guides/RelatedGuidesStrip";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { BdiText } from "@/components/ui/BdiText";
 import { TactileButton } from "@/components/ui/TactileButton";
@@ -71,10 +74,11 @@ export default async function FacilityDetailPage({ params }: Props) {
   const facility = getFacilityBySlug(slug);
   if (!facility) notFound();
 
-  const [dict, facilityDict, serviceDict] = await Promise.all([
+  const [dict, facilityDict, serviceDict, guideDict] = await Promise.all([
     getDictionary(locale),
     getFacilityDictionary(locale),
     getServiceDictionary(locale),
+    getGuideDictionary(locale),
   ]);
 
   const content = facilityDict[facility.id];
@@ -251,6 +255,20 @@ export default async function FacilityDetailPage({ params }: Props) {
               <ArrowRight className="flip-rtl h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
+
+          {/* 4b. Guides strip: the transplant guides that explain the legal
+              and documents process behind the services above. Driven by the
+              same service-to-guide map as the service pages; the dental
+              centre has no linked services and renders no strip. */}
+          {!isDental && (
+            <RelatedGuidesStrip
+              locale={loc}
+              guideIds={SERVICE_RELATED_GUIDES["kidney-transplantation"]}
+              guideDict={guideDict}
+              title={dict.servicesPage.relatedGuidesTitle}
+              allGuidesLabel={dict.guidesPage.backLabel}
+            />
+          )}
 
           {/* 5. Sources — only where facts came from the facility's own site */}
           {content.sourceNote ? (
