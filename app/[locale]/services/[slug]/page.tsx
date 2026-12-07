@@ -74,6 +74,8 @@ export default async function ServiceDetailPage({ params }: Props) {
     "who-can-be-a-living-donor",
     "transplant-law-foreign-patients",
     "ethics-commission-documents-approval",
+    "kidney-transplant-turkey",
+    "liver-transplant-turkey",
   ];
   const cardiologyGuideIds: GuideId[] = ["renal-artery-stenosis-turkey"];
   const relatedGuideIds: GuideId[] = isTransplant

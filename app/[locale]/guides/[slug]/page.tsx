@@ -112,6 +112,9 @@ export default async function GuideDetailPage({ params }: Props) {
     "documents-moroccan-patients",
     "documents-libyan-patients",
     "documents-comparison-maghreb",
+    "renal-artery-stenosis-turkey",
+    "endocrinology-treatment-turkey",
+    "urology-prostate-treatment-turkey",
   ];
   const transplantServices = ["kidney-transplantation", "liver-transplantation"] as const;
 
