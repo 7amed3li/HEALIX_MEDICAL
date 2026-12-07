@@ -315,43 +315,6 @@ export default async function BrandPage({ params }: Props) {
           </div>
 
           <div className="mt-12">
-            <div className="flex items-start gap-3.5 rounded-[1.5rem] border border-gold/45 bg-[#faf6ec] p-6">
-              <Info className="mt-0.5 h-5 w-5 shrink-0 text-gold-deep" aria-hidden="true" />
-              <h3 className="text-base font-bold text-navy sm:text-lg">{page.costTableTitle}</h3>
-            </div>
-            <div className="mt-5 overflow-x-auto rounded-[1.5rem] border border-line-soft">
-              <table className="w-full min-w-[640px] border-collapse bg-white text-start text-sm">
-                <thead>
-                  <tr className="bg-mist-soft text-navy">
-                    <th scope="col" className="px-5 py-4 text-start font-bold">{page.costTableHead.service}</th>
-                    <th scope="col" className="px-5 py-4 text-start font-bold">{page.costTableHead.range}</th>
-                    <th scope="col" className="px-5 py-4 text-start font-bold">{page.costTableHead.source}</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-line-soft">
-                  {page.costRows.map((row) => (
-                    <tr key={row.label}>
-                      <th scope="row" className="px-5 py-4 text-start align-top font-semibold text-navy">
-                        <BdiText text={row.label} />
-                      </th>
-                      <td className="px-5 py-4 align-top leading-[1.8] text-slate-strong">
-                        <BdiText text={row.range} />
-                      </td>
-                      <td className="px-5 py-4 align-top leading-[1.8] text-slate">
-                        <BdiText text={row.source} />
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <ul className="mt-4 space-y-1.5 text-xs leading-relaxed text-slate">
-              {page.costSources.map((source) => (
-                <li key={source}>
-                  <BdiText text={source} />
-                </li>
-              ))}
-            </ul>
             <p className="mt-8 max-w-3xl text-base font-semibold leading-[1.85] text-navy">
               <BdiText text={page.costClosing} />
             </p>

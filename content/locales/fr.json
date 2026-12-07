@@ -238,8 +238,7 @@
     ],
     "costTitle": "Comment se forme le coût d'un traitement en Turquie",
     "costIntro": [
-      "La question du prix est la première question, et sa réponse honnête est que personne ne peut vous donner un chiffre final avant que l'hôpital n'ait vu votre dossier et évalué votre cas.",
-      "Ce que nous pouvons faire ici, c'est expliquer ce qui construit ce chiffre et vous montrer les fourchettes publiées ouvertement sur le marché, avec leurs sources, pour que vous compariez en connaissance de cause."
+      "La question du prix est la première question, et sa réponse honnête est que personne ne peut vous donner un chiffre final avant que l'hôpital n'ait vu votre dossier et évalué votre cas."
     ],
     "costFactorsTitle": "Les facteurs qui construisent le chiffre final",
     "costFactors": [
@@ -251,45 +250,7 @@
       "Les médicaments requis après la sortie et la durée du suivi",
       "Les services de traduction et d'accompagnement pendant le voyage"
     ],
-    "costTableTitle": "Chiffres de marché publiés, pas les prix de Healix",
-    "costTableHead": {
-      "service": "Service",
-      "range": "Fourchette publiée",
-      "source": "Source"
-    },
-    "costRows": [
-      {
-        "label": "Greffe de foie à Istanbul",
-        "range": "À partir de 31 500 dollars, certains centres entre 45 000 et 60 000 dollars",
-        "source": "Bookimed, données vérifiées en novembre 2026"
-      },
-      {
-        "label": "Greffe de rein en Turquie",
-        "range": "De 16 000 à 28 000 dollars",
-        "source": "International Clinics, guide 2026"
-      },
-      {
-        "label": "Greffe de rein à Istanbul",
-        "range": "De 14 500 à 19 500 dollars",
-        "source": "Bookimed"
-      },
-      {
-        "label": "Stimulation cérébrale profonde pour Parkinson",
-        "range": "Forfaits autour de 22 000 à 27 000 dollars",
-        "source": "Bookimed"
-      },
-      {
-        "label": "Greffe de moelle osseuse en Turquie",
-        "range": "De 25 000 à 45 000 dollars au total ; autogreffe de 29 000 à 40 500 dollars ; donneur familial de 52 000 à 80 500 dollars",
-        "source": "Bookimed et Turquiemed"
-      }
-    ],
     "costClosing": "Le seul chiffre qui compte pour vous est un devis écrit de l'hôpital pour votre cas. Notre rôle est d'organiser l'arrivée de votre dossier au bon interlocuteur médical pour que vous obteniez ce devis.",
-    "costSources": [
-      "Bookimed : pages greffe de foie, greffe de rein, stimulation cérébrale profonde et greffe de moelle osseuse, données vérifiées en novembre 2026",
-      "International Clinics : guide 2026 du coût de la greffe de rein en Turquie",
-      "Turquiemed : pages greffe de moelle osseuse en Turquie"
-    ],
     "transplantTitle": "Zoom sur les greffes : les documents avant les prix",
     "transplantLead": "Nos demandes les plus sérieuses viennent des familles de greffe. Avant tout propos sur le coût, voici les faits organisationnels qui façonnent votre dossier en Turquie, tirés des guides juridiques de Healix publiés sur ce site.",
     "liverTitle": "Greffe de foie : la liste de contrôle",
@@ -435,11 +396,11 @@
       },
       {
         "q": "Combien coûte une greffe de foie en Turquie ?",
-        "a": "Il n'y a pas de chiffre final avant que l'hôpital n'évalue votre dossier. Les fourchettes publiées ouvertement sur le marché commencent à 31 500 dollars à Istanbul chez Bookimed et atteignent entre 45 000 et 60 000 dollars dans certains centres. Ce sont des chiffres de marché publiés, pas nos prix, et le prix qui compte est un devis écrit de l'hôpital pour votre cas."
+        "a": "Il n'y a pas de chiffre final avant que l'hôpital n'évalue votre dossier. Le prix qui compte est un devis écrit de l'hôpital pour votre cas."
       },
       {
         "q": "Combien coûte une greffe de rein en Turquie ?",
-        "a": "Selon les guides publiés, les fourchettes vont de 14 500 à 19 500 dollars à Istanbul chez Bookimed, et de 16 000 à 28 000 dollars dans le guide 2026 d'International Clinics. Le centre de greffe fixe le chiffre final après avoir évalué le patient et le donneur ensemble."
+        "a": "Il n'y a pas de chiffre final avant que l'hôpital n'évalue votre dossier. Le centre de greffe fixe le chiffre final après avoir évalué le patient et le donneur ensemble."
       },
       {
         "q": "Quelles sont les conditions du donneur pour une greffe de rein ou de foie en Turquie pour les patients non turcs ?",

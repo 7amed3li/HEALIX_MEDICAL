@@ -238,8 +238,7 @@
     ],
     "costTitle": "How the cost of treatment in Türkiye is formed",
     "costIntro": [
-      "The price question is the first question, and its honest answer is that nobody can give you a final number before the hospital sees your file and assesses your case.",
-      "What we can do here is explain what builds that number, and show you the ranges published openly in the market with their sources, so you can compare with open eyes."
+      "The price question is the first question, and its honest answer is that nobody can give you a final number before the hospital sees your file and assesses your case."
     ],
     "costFactorsTitle": "The factors that build the final number",
     "costFactors": [
@@ -251,45 +250,7 @@
       "Medication required after discharge and the follow-up period",
       "Translation and accompaniment services during the trip"
     ],
-    "costTableTitle": "Published market figures, not Healix prices",
-    "costTableHead": {
-      "service": "Service",
-      "range": "Published range",
-      "source": "Source"
-    },
-    "costRows": [
-      {
-        "label": "Liver transplantation in Istanbul",
-        "range": "From $31,500, with some centres between $45,000 and $60,000",
-        "source": "Bookimed, data verified November 2026"
-      },
-      {
-        "label": "Kidney transplantation in Türkiye",
-        "range": "$16,000 to $28,000",
-        "source": "International Clinics, 2026 guide"
-      },
-      {
-        "label": "Kidney transplantation in Istanbul",
-        "range": "$14,500 to $19,500",
-        "source": "Bookimed"
-      },
-      {
-        "label": "Deep brain stimulation for Parkinson's",
-        "range": "Packages around $22,000 to $27,000",
-        "source": "Bookimed"
-      },
-      {
-        "label": "Bone marrow transplantation in Türkiye",
-        "range": "$25,000 to $45,000 overall; autologous $29,000 to $40,500; family donor $52,000 to $80,500",
-        "source": "Bookimed and Turquiemed"
-      }
-    ],
     "costClosing": "The only number that matters to you is a written quote from the hospital for your own case. Our role is to arrange for your file to reach the right medical side so you can obtain that quote.",
-    "costSources": [
-      "Bookimed: liver transplant, kidney transplant, deep brain stimulation and bone marrow transplant pages, data verified November 2026",
-      "International Clinics: Kidney Transplant Cost in Türkiye 2026 guide",
-      "Turquiemed: bone marrow transplant in Türkiye pages"
-    ],
     "transplantTitle": "Transplant spotlight: documents before prices",
     "transplantLead": "Our most serious enquiries come from transplant families. Before any talk of cost, these are the organisational facts that shape your file in Türkiye, taken from Healix's legal guides published on this website.",
     "liverTitle": "Liver transplantation checklist",
@@ -435,11 +396,11 @@
       },
       {
         "q": "What does a liver transplant cost in Türkiye?",
-        "a": "There is no final number before the hospital assesses your file. The ranges published openly in the market start from $31,500 in Istanbul at Bookimed and reach between $45,000 and $60,000 at some centres. These are published market figures, not our prices, and the price that matters is a written quote from the hospital for your case."
+        "a": "There is no final number before the hospital assesses your file. The price that matters is a written quote from the hospital for your case."
       },
       {
         "q": "What does a kidney transplant cost in Türkiye?",
-        "a": "According to published guides, ranges run from $14,500 to $19,500 in Istanbul at Bookimed, and from $16,000 to $28,000 in the International Clinics 2026 guide. The transplant centre sets the final number after assessing patient and donor together."
+        "a": "There is no final number before the hospital assesses your file. The transplant centre sets the final number after assessing patient and donor together."
       },
       {
         "q": "What are the donor conditions for kidney or liver transplants in Türkiye for non-Turkish patients?",

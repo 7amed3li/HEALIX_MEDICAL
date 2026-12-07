@@ -238,8 +238,7 @@
     ],
     "costTitle": "Türkiye'de tedavi maliyeti nasıl oluşur",
     "costIntro": [
-      "Fiyat sorusu ilk sorudur ve dürüst yanıtı şudur: hastane dosyanızı görüp durumunuzu değerlendirmeden kimse size nihai bir rakam veremez.",
-      "Burada yapabileceğimiz şey, bu rakamı neyin oluşturduğunu açıklamak ve piyasada açıkça yayımlanan aralıkları kaynaklarıyla birlikte size göstererek açık gözle karşılaştırma yapmanızı sağlamaktır."
+      "Fiyat sorusu ilk sorudur ve dürüst yanıtı şudur: hastane dosyanızı görüp durumunuzu değerlendirmeden kimse size nihai bir rakam veremez."
     ],
     "costFactorsTitle": "Nihai rakamı oluşturan faktörler",
     "costFactors": [
@@ -251,45 +250,7 @@
       "Taburcu sonrası gerekli ilaçlar ve takip süresi",
       "Yolculuk sırasında tercüme ve refakat hizmetleri"
     ],
-    "costTableTitle": "Yayımlanmış piyasa rakamları, Healix fiyatları değildir",
-    "costTableHead": {
-      "service": "Hizmet",
-      "range": "Yayımlanan aralık",
-      "source": "Kaynak"
-    },
-    "costRows": [
-      {
-        "label": "İstanbul'da karaciğer nakli",
-        "range": "31.500 dolardan başlar, bazı merkezlerde 45.000 ile 60.000 dolar arasında",
-        "source": "Bookimed, Kasım 2026'da doğrulanan veriler"
-      },
-      {
-        "label": "Türkiye'de böbrek nakli",
-        "range": "16.000 ile 28.000 dolar arasında",
-        "source": "International Clinics, 2026 rehberi"
-      },
-      {
-        "label": "İstanbul'da böbrek nakli",
-        "range": "14.500 ile 19.500 dolar arasında",
-        "source": "Bookimed"
-      },
-      {
-        "label": "Parkinson için derin beyin stimülasyonu",
-        "range": "22.000 ile 27.000 dolar civarında paketler",
-        "source": "Bookimed"
-      },
-      {
-        "label": "Türkiye'de kemik iliği nakli",
-        "range": "Genel olarak 25.000 ile 45.000 dolar arasında; otolog 29.000 ile 40.500 dolar arasında; aile vericisinden 52.000 ile 80.500 dolar arasında",
-        "source": "Bookimed ve Turquiemed"
-      }
-    ],
     "costClosing": "Sizin için önemli olan tek rakam, hastanenizin kendi durumunuza özel yazılı teklifidir. Bizim rolümüz, bu teklifi alabilmeniz için dosyanızın doğru tıbbi tarafa ulaşmasını düzenlemektir.",
-    "costSources": [
-      "Bookimed: karaciğer nakli, böbrek nakli, derin beyin stimülasyonu ve kemik iliği nakli sayfaları, Kasım 2026'da doğrulanan veriler",
-      "International Clinics: Türkiye'de Böbrek Nakli Maliyeti 2026 rehberi",
-      "Turquiemed: Türkiye'de kemik iliği nakli sayfaları"
-    ],
     "transplantTitle": "Nakle odaklanma: fiyatlardan önce belgeler",
     "transplantLead": "En ciddi sorgularımız nakil ailelerinden gelir. Maliyet hakkında herhangi bir konuşmadan önce, Türkiye'deki dosyanızı şekillendiren ve bu sitede yayımlanan Healix hukuk rehberlerinden alınan organizasyonel gerçekler şunlardır.",
     "liverTitle": "Karaciğer nakli: kontrol listesi",
@@ -435,11 +396,11 @@
       },
       {
         "q": "Türkiye'de karaciğer nakli ne kadara mal olur?",
-        "a": "Hastane dosyanızı değerlendirmeden nihai bir rakam yoktur. Piyasada açıkça yayımlanan aralıklar, Bookimed'de İstanbul'da 31.500 dolardan başlar ve bazı merkezlerde 45.000 ile 60.000 dolar arasına ulaşır. Bunlar yayımlanmış piyasa rakamlarıdır, bizim fiyatlarımız değildir ve önemli olan fiyat, hastanenizin durumunuza özel yazılı teklifidir."
+        "a": "Hastane dosyanızı değerlendirmeden nihai bir rakam yoktur. Önemli olan fiyat, hastanenizin durumunuza özel yazılı teklifidir."
       },
       {
         "q": "Türkiye'de böbrek nakli ne kadara mal olur?",
-        "a": "Yayımlanan rehberlere göre aralıklar, Bookimed'de İstanbul'da 14.500 ile 19.500 dolar arasında ve International Clinics'in 2026 rehberinde 16.000 ile 28.000 dolar arasındadır. Nihai rakamı, hasta ve vericiyi birlikte değerlendirdikten sonra nakil merkezi belirler."
+        "a": "Hastane dosyanızı değerlendirmeden nihai bir rakam yoktur. Nihai rakamı, hasta ve vericiyi birlikte değerlendirdikten sonra nakil merkezi belirler."
       },
       {
         "q": "Türk olmayan hastalar için Türkiye'de böbrek veya karaciğer naklinde verici koşulları nelerdir?",
