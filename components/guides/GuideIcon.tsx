@@ -1,4 +1,4 @@
-import { Activity, Bone, ClipboardList, Droplets, FileText, Heart, HeartPulse, Ribbon, Scale, Stethoscope, Users } from "lucide-react";
+import { Activity, Bone, Brain, ClipboardList, Droplets, FileText, Heart, HeartPulse, Ribbon, Scale, Stethoscope, Users } from "lucide-react";
 import type { GuideId } from "@/content/guides";
 
 type Props = {
@@ -39,6 +39,8 @@ export function GuideIcon({ id, className = "h-6 w-6" }: Props) {
       return <Ribbon className={className} strokeWidth={1.75} aria-hidden="true" />;
     case "orthopedic-surgery-turkey":
       return <Bone className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case "neurosurgery-turkey":
+      return <Brain className={className} strokeWidth={1.75} aria-hidden="true" />;
     default:
       return <Scale className={className} strokeWidth={1.75} aria-hidden="true" />;
   }

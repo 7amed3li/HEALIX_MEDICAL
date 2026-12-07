@@ -29,6 +29,7 @@ export const GUIDE_IDS = [
   "cardiology-treatment-turkey",
   "oncology-cancer-treatment-turkey",
   "orthopedic-surgery-turkey",
+  "neurosurgery-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -207,6 +208,16 @@ export const guides: GuideDefinition[] = [
       fr: "chirurgie-orthopedique-turquie",
       ru: "ortopedicheskaya-khirurgiya-v-turtsii",
       tr: "turkiyede-ortopedik-cerrahi",
+    },
+  },
+  {
+    id: "neurosurgery-turkey",
+    slugs: {
+      ar: "neurosurgery-turkey",
+      en: "neurosurgery-turkey",
+      fr: "neurochirurgie-turquie",
+      ru: "neyrokhirurgiya-v-turtsii",
+      tr: "turkiyede-beyin-ve-sinir-cerrahisi",
     },
   },
 ];
