@@ -501,7 +501,7 @@ export default async function BrandPage({ params }: Props) {
                       href={guidePath(locale, guideId)}
                       className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-action hover:text-action-hover"
                     >
-                      <span>{page.countryGuideLabel}</span>
+                      <span>{guideDict[guideId].name}</span>
                       <ArrowRight className="flip-rtl h-4 w-4" aria-hidden="true" />
                     </Link>
                   )}
