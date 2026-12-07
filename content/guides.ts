@@ -32,6 +32,7 @@ export const GUIDE_IDS = [
   "neurosurgery-turkey",
   "gastroenterology-treatment-turkey",
   "parkinsons-disease-treatment-turkey",
+  "rehabilitation-physiotherapy-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -240,6 +241,16 @@ export const guides: GuideDefinition[] = [
       fr: "maladie-de-parkinson-traitement-turquie",
       ru: "lechenie-bolezni-parkinsona-v-turtsii",
       tr: "turkiyede-parkinson-hastaligi-tedavisi",
+    },
+  },
+  {
+    id: "rehabilitation-physiotherapy-turkey",
+    slugs: {
+      ar: "rehabilitation-physiotherapy-turkey",
+      en: "rehabilitation-physiotherapy-turkey",
+      fr: "reeducation-physiotherapie-turquie",
+      ru: "reabilitatsiya-i-fizioterapiya-v-turtsii",
+      tr: "turkiyede-rehabilitasyon-ve-fizyoterapi",
     },
   },
 ];
