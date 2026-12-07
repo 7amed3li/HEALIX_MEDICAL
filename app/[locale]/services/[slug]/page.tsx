@@ -4,13 +4,14 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowLeft, ArrowRight, CheckCircle2, Info, ShieldAlert } from "lucide-react";
 import { formatNumber, isLocale, locales, type Locale } from "@/lib/i18n/config";
-import { getDictionary, getServiceDictionary } from "@/lib/i18n/dictionaries";
+import { getDictionary, getGuideDictionary, getServiceDictionary } from "@/lib/i18n/dictionaries";
 import { buildMetadata, absoluteUrl, type LocalizedPaths } from "@/lib/seo/metadata";
 import { faqPageJsonLd, serviceJsonLd } from "@/lib/seo/jsonld";
 import { getServiceBySlug, services } from "@/content/services";
+import { SERVICE_RELATED_GUIDES } from "@/lib/service-guides";
 import { guidePath, pagePath, servicePath } from "@/lib/i18n/routes";
 import { ContactForm } from "@/components/forms/ContactForm";
-import type { GuideId } from "@/content/guides";
+import { RelatedGuidesStrip } from "@/components/guides/RelatedGuidesStrip";
 import { serviceImage } from "@/lib/service-images";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
@@ -61,28 +62,17 @@ export default async function ServiceDetailPage({ params }: Props) {
   const svc = getServiceBySlug(locale, slug);
   if (!svc) notFound();
 
-  const [dict, serviceDict] = await Promise.all([
+  const [dict, serviceDict, guideDict] = await Promise.all([
     getDictionary(locale),
     getServiceDictionary(locale),
+    getGuideDictionary(locale),
   ]);
 
   const content = serviceDict[svc.id];
   const isTransplant =
     svc.id === "liver-transplantation" || svc.id === "kidney-transplantation";
   const related = services.filter((s) => s.id !== svc.id).slice(0, 4);
-  const transplantGuideIds: GuideId[] = [
-    "who-can-be-a-living-donor",
-    "transplant-law-foreign-patients",
-    "ethics-commission-documents-approval",
-    "kidney-transplant-turkey",
-    "liver-transplant-turkey",
-  ];
-  const cardiologyGuideIds: GuideId[] = ["renal-artery-stenosis-turkey"];
-  const relatedGuideIds: GuideId[] = isTransplant
-    ? transplantGuideIds
-    : svc.id === "cardiology"
-      ? cardiologyGuideIds
-      : [];
+  const relatedGuideIds = SERVICE_RELATED_GUIDES[svc.id];
   const jsonLd = [
     ...serviceJsonLd({
       locale,
@@ -337,6 +327,17 @@ export default async function ServiceDetailPage({ params }: Props) {
               </p>
             </div>
           </div>
+
+          {/* 5b. Visible related-guides strip: the guides that explain this
+              specialty's process, driven by the same map as the JSON-LD
+              citations above. Renders nothing for services without guides. */}
+          <RelatedGuidesStrip
+            locale={locale as Locale}
+            guideIds={relatedGuideIds}
+            guideDict={guideDict}
+            title={dict.servicesPage.relatedGuidesTitle}
+            allGuidesLabel={dict.guidesPage.backLabel}
+          />
 
           {/* 6. Compact "Other services" strip at the bottom of the page (not a crowded sidebar) */}
           <div className="border-t border-line-soft pt-12">
