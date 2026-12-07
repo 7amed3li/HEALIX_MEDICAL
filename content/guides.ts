@@ -25,6 +25,7 @@ export const GUIDE_IDS = [
   "kidney-transplant-turkey",
   "liver-transplant-turkey",
   "renal-artery-stenosis-turkey",
+  "hematology-bone-marrow-transplant-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -163,6 +164,16 @@ export const guides: GuideDefinition[] = [
       fr: "stenose-artere-renale-turquie",
       ru: "stenoz-pochechnoy-arterii-v-turtsii",
       tr: "turkiyede-bobrek-atardamar-darligi",
+    },
+  },
+  {
+    id: "hematology-bone-marrow-transplant-turkey",
+    slugs: {
+      ar: "hematology-bone-marrow-transplant-turkey",
+      en: "hematology-bone-marrow-transplant-turkey",
+      fr: "hematologie-greffe-moelle-osseuse-turquie",
+      ru: "gematologiya-i-transplantatsiya-kostnogo-mozga-v-turtsii",
+      tr: "turkiyede-hematoloji-ve-kemik-iligi-nakli",
     },
   },
 ];

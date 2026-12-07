@@ -1,4 +1,4 @@
-import { Activity, ClipboardList, FileText, HeartPulse, Scale, Stethoscope, Users } from "lucide-react";
+import { Activity, ClipboardList, Droplets, FileText, HeartPulse, Scale, Stethoscope, Users } from "lucide-react";
 import type { GuideId } from "@/content/guides";
 
 type Props = {
@@ -31,6 +31,8 @@ export function GuideIcon({ id, className = "h-6 w-6" }: Props) {
     case "documents-libyan-patients":
     case "documents-comparison-maghreb":
       return <FileText className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case "hematology-bone-marrow-transplant-turkey":
+      return <Droplets className={className} strokeWidth={1.75} aria-hidden="true" />;
     default:
       return <Scale className={className} strokeWidth={1.75} aria-hidden="true" />;
   }

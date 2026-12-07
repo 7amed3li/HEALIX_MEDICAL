@@ -36,5 +36,5 @@ export const SERVICE_RELATED_GUIDES: Record<ServiceId, GuideId[]> = {
   oncology: [],
   cardiology: ["renal-artery-stenosis-turkey"],
   "rehabilitation-physiotherapy": [],
-  hematology: [],
+  hematology: ["hematology-bone-marrow-transplant-turkey"],
 };
