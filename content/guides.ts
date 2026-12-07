@@ -27,6 +27,7 @@ export const GUIDE_IDS = [
   "renal-artery-stenosis-turkey",
   "hematology-bone-marrow-transplant-turkey",
   "cardiology-treatment-turkey",
+  "oncology-cancer-treatment-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -185,6 +186,16 @@ export const guides: GuideDefinition[] = [
       fr: "cardiologie-traitement-turquie",
       ru: "kardiologiya-i-lechenie-serdtsa-v-turtsii",
       tr: "turkiyede-kardiyoloji-ve-kalp-tedavisi",
+    },
+  },
+  {
+    id: "oncology-cancer-treatment-turkey",
+    slugs: {
+      ar: "oncology-cancer-treatment-turkey",
+      en: "oncology-cancer-treatment-turkey",
+      fr: "oncologie-traitement-cancer-turquie",
+      ru: "onkologiya-i-lechenie-raka-v-turtsii",
+      tr: "turkiyede-onkoloji-ve-kanser-tedavisi",
     },
   },
 ];
