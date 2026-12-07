@@ -31,6 +31,7 @@ export const GUIDE_IDS = [
   "orthopedic-surgery-turkey",
   "neurosurgery-turkey",
   "gastroenterology-treatment-turkey",
+  "parkinsons-disease-treatment-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -229,6 +230,16 @@ export const guides: GuideDefinition[] = [
       fr: "gastroenterologie-traitement-turquie",
       ru: "gastroenterologiya-i-lechenie-v-turtsii",
       tr: "turkiyede-gastroenteroloji-tedavisi",
+    },
+  },
+  {
+    id: "parkinsons-disease-treatment-turkey",
+    slugs: {
+      ar: "parkinsons-disease-treatment-turkey",
+      en: "parkinsons-disease-treatment-turkey",
+      fr: "maladie-de-parkinson-traitement-turquie",
+      ru: "lechenie-bolezni-parkinsona-v-turtsii",
+      tr: "turkiyede-parkinson-hastaligi-tedavisi",
     },
   },
 ];
