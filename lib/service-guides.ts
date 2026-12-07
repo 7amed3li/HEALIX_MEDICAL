@@ -28,7 +28,7 @@ export const SERVICE_RELATED_GUIDES: Record<ServiceId, GuideId[]> = {
     "liver-transplant-turkey",
   ],
   "parkinsons-disease": [],
-  "orthopedic-surgery": [],
+  "orthopedic-surgery": ["orthopedic-surgery-turkey"],
   neurosurgery: [],
   "urology-prostate": ["urology-prostate-treatment-turkey"],
   endocrinology: ["endocrinology-treatment-turkey"],

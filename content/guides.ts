@@ -28,6 +28,7 @@ export const GUIDE_IDS = [
   "hematology-bone-marrow-transplant-turkey",
   "cardiology-treatment-turkey",
   "oncology-cancer-treatment-turkey",
+  "orthopedic-surgery-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -196,6 +197,16 @@ export const guides: GuideDefinition[] = [
       fr: "oncologie-traitement-cancer-turquie",
       ru: "onkologiya-i-lechenie-raka-v-turtsii",
       tr: "turkiyede-onkoloji-ve-kanser-tedavisi",
+    },
+  },
+  {
+    id: "orthopedic-surgery-turkey",
+    slugs: {
+      ar: "orthopedic-surgery-turkey",
+      en: "orthopedic-surgery-turkey",
+      fr: "chirurgie-orthopedique-turquie",
+      ru: "ortopedicheskaya-khirurgiya-v-turtsii",
+      tr: "turkiyede-ortopedik-cerrahi",
     },
   },
 ];
