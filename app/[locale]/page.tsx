@@ -1,12 +1,13 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { isLocale } from "@/lib/i18n/config";
-import { getDictionary, getServiceDictionary } from "@/lib/i18n/dictionaries";
+import { getDictionary, getGuideDictionary, getServiceDictionary } from "@/lib/i18n/dictionaries";
 import { buildMetadata, samePathForAllLocales } from "@/lib/seo/metadata";
 import { Hero } from "@/components/home/Hero";
 import { FeaturedServices } from "@/components/home/FeaturedServices";
 import { JourneySteps } from "@/components/home/JourneySteps";
 import { HowHealixHelps } from "@/components/home/HowHealixHelps";
+import { GuidesBlock } from "@/components/home/GuidesBlock";
 import { HomeFaq } from "@/components/home/HomeFaq";
 import { ContactCta } from "@/components/home/ContactCta";
 import { ContractedFacilities } from "@/components/home/ContractedFacilities";
@@ -33,9 +34,10 @@ export default async function HomePage({ params }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
 
-  const [dict, serviceDict] = await Promise.all([
+  const [dict, serviceDict, guideDict] = await Promise.all([
     getDictionary(locale),
     getServiceDictionary(locale),
+    getGuideDictionary(locale),
   ]);
 
   return (
@@ -49,6 +51,9 @@ export default async function HomePage({ params }: Props) {
       </RevealOnScroll>
       <RevealOnScroll>
         <HowHealixHelps dict={dict} />
+      </RevealOnScroll>
+      <RevealOnScroll>
+        <GuidesBlock locale={locale} dict={dict} guideDict={guideDict} />
       </RevealOnScroll>
       <RevealOnScroll>
         <ContractedFacilities locale={locale} dict={dict} />
