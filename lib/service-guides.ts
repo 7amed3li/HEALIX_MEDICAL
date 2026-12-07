@@ -32,7 +32,7 @@ export const SERVICE_RELATED_GUIDES: Record<ServiceId, GuideId[]> = {
   neurosurgery: ["neurosurgery-turkey"],
   "urology-prostate": ["urology-prostate-treatment-turkey"],
   endocrinology: ["endocrinology-treatment-turkey"],
-  gastroenterology: [],
+  gastroenterology: ["gastroenterology-treatment-turkey"],
   oncology: ["oncology-cancer-treatment-turkey"],
   cardiology: ["renal-artery-stenosis-turkey", "cardiology-treatment-turkey"],
   "rehabilitation-physiotherapy": [],

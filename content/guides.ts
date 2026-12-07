@@ -30,6 +30,7 @@ export const GUIDE_IDS = [
   "oncology-cancer-treatment-turkey",
   "orthopedic-surgery-turkey",
   "neurosurgery-turkey",
+  "gastroenterology-treatment-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -218,6 +219,16 @@ export const guides: GuideDefinition[] = [
       fr: "neurochirurgie-turquie",
       ru: "neyrokhirurgiya-v-turtsii",
       tr: "turkiyede-beyin-ve-sinir-cerrahisi",
+    },
+  },
+  {
+    id: "gastroenterology-treatment-turkey",
+    slugs: {
+      ar: "gastroenterology-treatment-turkey",
+      en: "gastroenterology-treatment-turkey",
+      fr: "gastroenterologie-traitement-turquie",
+      ru: "gastroenterologiya-i-lechenie-v-turtsii",
+      tr: "turkiyede-gastroenteroloji-tedavisi",
     },
   },
 ];

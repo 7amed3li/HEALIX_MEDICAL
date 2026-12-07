@@ -41,6 +41,8 @@ export function GuideIcon({ id, className = "h-6 w-6" }: Props) {
       return <Bone className={className} strokeWidth={1.75} aria-hidden="true" />;
     case "neurosurgery-turkey":
       return <Brain className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case "gastroenterology-treatment-turkey":
+      return <Activity className={className} strokeWidth={1.75} aria-hidden="true" />;
     default:
       return <Scale className={className} strokeWidth={1.75} aria-hidden="true" />;
   }
