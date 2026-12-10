@@ -7,7 +7,8 @@
     "intro": "Karaciğer nakli, yalnızca uzman ve lisanslı organ nakli ekipleri tarafından kararlaştırılan ve uygulanan kapsamlı bir tıbbi süreçtir. HEALIX MEDICAL, uluslararası hastaların ve ailelerinin bu iletişime düzenli ve anlaşılır bir adımla başlamasına yardımcı olur.",
     "overview": [
       "Karaciğer nakli, ileri derecede hasar görmüş karaciğerin bir vericiden alınan sağlıklı karaciğer veya karaciğer dokusu ile değiştirilmesini konu alır. Naklin uygun olup olmadığı, hangi yöntemin değerlendirileceği ve hazırlık tetkikleri hastanenin nakil ekibi tarafından tıbbi değerlendirme sonrasında belirlenir.",
-      "Nakil süreçleri ayrıca yürürlükteki mevzuat çerçevesinde hastane ve yetkili makamlarca uygulanan tıbbi, etik ve yasal kurallara tabidir. HEALIX MEDICAL hasta veya verici uygunluğunu değerlendirmez ve organ bağışı mevzuatı hakkında hukuki görüş vermez; bu sorular ilgili tıbbi ve resmi mercilere yönlendirilir."
+      "Nakil süreçleri ayrıca yürürlükteki mevzuat çerçevesinde hastane ve yetkili makamlarca uygulanan tıbbi, etik ve yasal kurallara tabidir. HEALIX MEDICAL hasta veya verici uygunluğunu değerlendirmez ve organ bağışı mevzuatı hakkında hukuki görüş vermez; bu sorular ilgili tıbbi ve resmi mercilere yönlendirilir.",
+      "Fransa'da 2024 yılında 1.439 karaciğer nakli yapıldı ve 1 Ocak 2025 itibarıyla ulusal organ bekleme listesinde 22.585 hasta bulunuyordu; bu veriler, Şubat 2025'te yayımlanan Fransa Biyotıp Ajansı 2024 bilançosuna dayanıyor. Bu tablo, Fransızca konuşan ailelerin kendi ülkelerindeki sürece paralel olarak yurt dışında da düzenli bir dosya hazırlamasının nedenini gösteriyor."
     ],
     "coordination": [
       "İlk başvurunuzu almak ve koordinasyon sürecinin nasıl işlediğini açıklamak.",
@@ -46,6 +47,10 @@
       {
         "q": "Tıbbi raporlarımı iletişim formundan göndermeli miyim?",
         "a": "Hayır. İletişim formu yalnızca ilk başvuru içindir. Daha sonra tıbbi kayıt gerekirse, dosyalara kimlerin erişebileceği açıklanarak ayrı bir güvenli kanal paylaşılır."
+      },
+      {
+        "q": "Fransızca konuşan hastalar neden Türkiye'de de bir başvuru hazırlıyor?",
+        "a": "Çünkü nakle erişim her yerde tıbbi değerlendirmeye ve katı kurallara bağlıdır. Fransa'da 2024 yılında 1.439 karaciğer nakli yapıldığını Fransa Biyotıp Ajansı bildiriyor. HEALIX MEDICAL yalnızca Türkiye'deki ruhsatlı nakil merkezleriyle iletişimi koordine eder; hasta ve verici uygunluğuna hastane ekibi karar verir."
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin"
@@ -110,7 +115,8 @@
     "overview": [
       "Parkinson hastalığı hareketi ve günlük yaşamın farklı yönlerini etkileyebilen ilerleyici bir nörolojik durumdur. Bakım planlaması nörologlar ve gerektiğinde beyin cerrahları ile rehabilitasyon uzmanları tarafından yapılır.",
       "Hangi değerlendirme veya tedavilerin uygun olacağına tıbbi ekip kendi muayenesi sonrasında karar verir. HEALIX MEDICAL tedavi önermez ve herhangi bir işleme uygunluk konusunda görüş bildirmez.",
-      "Bazı hastalar kök hücre tedavileri hakkında soru soruyor. Bu yaklaşımlar, kaybedilen dopaminerjik nöronların yerini almayı veya işlevlerini desteklemeyi amaçlar; embriyonik, mezenkimal, nöral veya uyarılmış pluripotent hücreler kullanılır. Henüz araştırma aşamasındadırlar: birçok ülkede klinik çalışmalar sürmektedir ve bugün için hastalığın yerleşik bir tedavisi değildirler. Bu alandaki her olasılık, yalnızca tedaviyi üstlenen kurumun uzmanları tarafından, tıbbi dosyanın tamamı incelendikten sonra, vaka bazında değerlendirilir. Kaynaklar: Dünya Sağlık Örgütü, “Parkinson hastalığı” bilgi notu; Isaković ve ark., Journal of Molecular Medicine, 2025 (PubMed). Bilgiler 29 Kasım 2026 tarihinde doğrulandı."
+      "Bazı hastalar kök hücre tedavileri hakkında soru soruyor. Bu yaklaşımlar, kaybedilen dopaminerjik nöronların yerini almayı veya işlevlerini desteklemeyi amaçlar; embriyonik, mezenkimal, nöral veya uyarılmış pluripotent hücreler kullanılır. Henüz araştırma aşamasındadırlar: birçok ülkede klinik çalışmalar sürmektedir ve bugün için hastalığın yerleşik bir tedavisi değildirler. Bu alandaki her olasılık, yalnızca tedaviyi üstlenen kurumun uzmanları tarafından, tıbbi dosyanın tamamı incelendikten sonra, vaka bazında değerlendirilir. Kaynaklar: Dünya Sağlık Örgütü, “Parkinson hastalığı” bilgi notu; Isaković ve ark., Journal of Molecular Medicine, 2025 (PubMed). Bilgiler 29 Kasım 2026 tarihinde doğrulandı.",
+      "Fransa'da 275.000 kişi Parkinson hastalığı tedavisi görüyordu ve her yıl 25.000 yeni vaka ortaya çıkıyor; bu veriler 25 Mart 2025'te Fransa Ulusal Meclisi'nde yayımlanan hükümet yanıtına dayanıyor. Fransızca konuşan bir aile için Türkiye başvurusu, nöroloji ekibinin dosyayı tam bağlamıyla değerlendirebilmesi için tedavi geçmişi ve belirtilerin seyriyle hazırlanır."
     ],
     "coordination": [
       "Hasta ve ailesinin ne öğrenmek istediğini sade bir dille dinlemek.",
@@ -157,6 +163,10 @@
       {
         "q": "Kök hücreyle ilgili bir talep nasıl ele alınır?",
         "a": "Dosyanız ilgili kurumun nöroloji ekibine iletilir; sonraki adımlara yalnızca bu ekip karar verir. HEALIX MEDICAL, tıbbi değerlendirmeye katılmadan yazışmaları ve belge iletimini koordine eder."
+      },
+      {
+        "q": "Fransızca konuşan bir aile başvurudan önce neleri toplamalı?",
+        "a": "Nöroloji raporlarını, saatleriyle birlikte tedavi listesini ve belirtilerin son dönemdeki seyrini toplayın. Fransa'da 275.000 kişi Parkinson tedavisi görüyordu; kaynak 25 Mart 2025'te Ulusal Meclis'te yayımlanan yanıttır. HEALIX MEDICAL iletişimi koordine eder; her tıbbi karar bakım ekibine aittir."
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin"
@@ -271,7 +281,8 @@
     "intro": "Üroloji ve prostatla ilgili sorular kişiseldir. HEALIX MEDICAL, hassas ayrıntıları web sitesinin dışında tutarak başvuru başlatmanız ve Türkiye’deki üroloji ekiplerine ulaşmanız için özenli bir yol sunar.",
     "overview": [
       "Üroloji; böbrekler, üreterler ve mesane dahil idrar yolları ile prostat dahil erkek üreme organlarının durumlarını kapsar. Değerlendirme genellikle üroloğun seçtiği muayene ve testlerle başlar.",
-      "Her türlü tanı, tetkik planı veya tedavi seçeneği üroloji ekibi tarafından belirlenir. HEALIX MEDICAL gizliliğinize saygı duyar ve iletişim formunda belirti veya sonuç istemez."
+      "Her türlü tanı, tetkik planı veya tedavi seçeneği üroloji ekibi tarafından belirlenir. HEALIX MEDICAL gizliliğinize saygı duyar ve iletişim formunda belirti veya sonuç istemez.",
+      "Fransa'da yaklaşık 5 milyon erkeğin iyi huylu prostat büyümesi olduğu, bunlardan 2 milyonuna tanı konulduğu tahmin ediliyor; bu veri, 9 Ekim 2024'te onaylanan Fransa Yüksek Sağlık Otoritesi çerçeve notuna dayanıyor. Prostat kanseri de Fransa'da erkeklerde en sık görülen kanserdir ve 2023 yılında tahmini 59.885 yeni vaka bildirilmiştir; kaynak Ulusal Kanser Enstitüsüdür. Fransızca konuşan bir hasta bu yüzden başvurusunu, bakımları farklı olan bu iki durumu net biçimde ayırarak hazırlar."
     ],
     "coordination": [
       "Gizliliğe özen gösteren, sade bir ilk iletişim süreci sunmak.",
@@ -318,6 +329,10 @@
       {
         "a": "Aynı rehbere göre, prostatın lazerle enükleasyonundan (HoLEP veya ThuLEP) sonra kalış genellikle bir gecedir ve kateter genellikle ertesi gün çıkarılır. Bunlar rehberin genel rakamlarıdır; gerçek kalışınızı, durumunuza, bezin boyutuna ve kullanılan tekniğe göre tedavinizden sorumlu ekip teyit eder.",
         "q": "Lazer prostat cerrahisinden sonra hastanede kalış ne kadar sürer?"
+      },
+      {
+        "q": "İyi huylu büyüme ile prostat kanseri aynı şey midir?",
+        "a": "Hayır. İyi huylu büyüme Fransa'da yaklaşık 5 milyon erkeği etkiliyor; kaynak 2024 tarihli Fransa Yüksek Sağlık Otoritesidir. Prostat kanseri ise 2023 yılında tahmini 59.885 yeni vakaya ulaştı; kaynak Ulusal Kanser Enstitüsüdür. HEALIX MEDICAL iletişimi koordine eder; tanı ve tedavi seçimi üroloğa aittir."
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin"
@@ -330,7 +345,8 @@
     "intro": "Hormonal ve metabolik durumlar genellikle dikkatli bir değerlendirme ve uzun süreli takip gerektirir. HEALIX MEDICAL, Türkiye’de uzman konsültasyonu isteyen uluslararası hastaların bu süreci net bir şekilde başlatmasına yardımcı olur.",
     "overview": [
       "Endokrinoloji; tiroid, böbrek üstü bezleri, hipofiz bezi, diyabet ve metabolizma dahil olmak üzere vücudu düzenleyen bezler ve hormonlarla ilgilenir.",
-      "Hangi test ve tedavilerin uygun olduğuna ve ülkenize döndükten sonra takibin nasıl süreceğine endokrinologlar karar verir. HEALIX MEDICAL laboratuvar sonuçlarını yorumlamaz veya tedaviyi değiştirmez."
+      "Hangi test ve tedavilerin uygun olduğuna ve ülkenize döndükten sonra takibin nasıl süreceğine endokrinologlar karar verir. HEALIX MEDICAL laboratuvar sonuçlarını yorumlamaz veya tedaviyi değiştirmez.",
+      "Fransa'da 2024 yılında 4.471.900 kişi diyabet tedavisi görüyordu; bu veri, Haziran 2026'da güncellenen Fransa Sağlık Sigortası hastalık haritasına dayanıyor. Fransızca konuşan bir hasta için Türkiye'de endokrinoloji değerlendirmesi hazırlığı, tıbbi ekibin belgeler üzerinden karar verebilmesi için kan şekeri geçmişi ve güncel tedavilerin toplanmasıyla başlar."
     ],
     "coordination": [
       "Ne tür bir uzman konsültasyonu aradığınızı netleştirmek.",
@@ -377,6 +393,10 @@
       {
         "a": "Aynı standartların 4. Bölümü'ne göre: tanının doğrulanması ve tipin sınıflandırılması, glisemik kontrolün ve geçmiş ve mevcut tedavinin gözden geçirilmesi, komplikasyonlar ve eşlik eden durumlar için tarama, kan basıncının ölçülmesi, göz muayenesi veya bir göz uzmanına sevk, ayak muayenesi ve idrar ve kan testleriyle yıllık böbrek taraması. Bunlardan hangilerinin durumunuza ve hangi sırayla uygulanacağına hekiminiz karar verir.",
         "q": "Kapsamlı bir diyabet değerlendirmesi neleri içerir?"
+      },
+      {
+        "q": "Diyabeti olan Fransızca konuşan bir hasta hangi belgeleri hazırlamalı?",
+        "a": "Son laboratuvar sonuçlarınızı, güncel HbA1c değerinizi ve kullandığınız tedavilerin listesini hazırlayın. Fransa'da 2024 yılında 4.471.900 kişi diyabet tedavisi gördü; kaynak Fransa Sağlık Sigortasıdır. HEALIX MEDICAL iletişimi koordine eder; sonuçların yorumlanması ve tedavi kararları tıbbi ekibe aittir."
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin"
@@ -551,7 +571,8 @@
     "intro": "Rehabilitasyon; yaralanma, ameliyat veya nörolojik hastalık sonrasında iyileşme sürecinin önemli bir parçası olabilir. HEALIX MEDICAL, Türkiye’deki rehabilitasyon ekiplerine ulaşmanıza ve programların nasıl planlandığını anlamanıza yardımcı olur.",
     "overview": [
       "Fiziksel tıp ve rehabilitasyon ile fizyoterapi; hareketi, işlevi ve bağımsızlığı desteklemeyi amaçlar. Programlarda fiziksel tıp ve rehabilitasyon hekimleri, fizyoterapistler, ergoterapistler ve konuşma terapistleri yer alabilir.",
-      "Bir programın içeriği, yoğunluğu ve süresi değerlendirme sonrasında rehabilitasyon ekibi tarafından belirlenir. HEALIX MEDICAL program tasarlamaz veya ilerleme öngörüsünde bulunmaz."
+      "Bir programın içeriği, yoğunluğu ve süresi değerlendirme sonrasında rehabilitasyon ekibi tarafından belirlenir. HEALIX MEDICAL program tasarlamaz veya ilerleme öngörüsünde bulunmaz.",
+      "Fransa'da 2024 yılında 1.793 sağlık kuruluşu tıbbi bakım ve rehabilitasyon faaliyeti bildirdi ve 1,5 milyon yatış kaydedildi; bu veriler DREES'in sağlık kuruluşlarına ilişkin 2026 baskısına dayanıyor. Türkiye'de rehabilitasyonu düşünen Fransızca konuşan bir hasta, ülkesinde zaten yapılandırılmış bir süreci yurt dışında koordine edilen bakımla karşılaştırıyor demektir."
     ],
     "coordination": [
       "Ameliyat sonrası rehabilitasyon gibi başvurunuzun genel amacını anlamak.",
@@ -590,6 +611,10 @@
       {
         "q": "Fizyoterapi seanslarını siz mi veriyorsunuz?",
         "a": "Hayır. Seanslar sağlık kuruluşundaki lisanslı uzmanlar tarafından uygulanır."
+      },
+      {
+        "q": "Rehabilitasyon bakımı Fransa'da da var mı?",
+        "a": "Evet. 2024 yılında Fransa'da 1.793 sağlık kuruluşu tıbbi bakım ve rehabilitasyon faaliyeti bildirdi; kaynak DREES'tir. HEALIX MEDICAL, bu yolu seçen hastalar için Türkiye'deki anlaşmalı kuruluşlarla iletişimi koordine eder; rehabilitasyon programını tıbbi ekip ve fizyoterapistler belirler."
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin"
