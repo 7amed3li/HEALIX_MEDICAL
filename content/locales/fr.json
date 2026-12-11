@@ -501,6 +501,18 @@
       {
         "q": "HEALIX MEDICAL est-il un service d’urgence ?",
         "a": "Non. En cas de situation urgente, contactez immédiatement les services d’urgence de votre pays."
+      },
+      {
+        "q": "Combien coûte un traitement en Turquie ? Et combien coûte l’opération ?",
+        "a": "Il n’existe pas de chiffre unique adapté à chaque cas, et nous ne publions pas de prix sur le site. Le coût se détermine après l’étude de vos comptes rendus : le diagnostic précis, le type d’acte, les jours d’hôpital et de soins intensifs, les examens avant l’intervention, les médicaments, l’hébergement et l’accompagnant. Envoyez vos comptes rendus, analyses et imagerie récents : votre cas est étudié par l’établissement et un plan de traitement écrit vous parvient avant la décision de voyager. Demandez que toute estimation indique le nom de l’établissement, l’acte, ce qu’elle comprend et ne comprend pas, la durée d’hospitalisation incluse et la politique en cas de complications. Toute proposition avec un montant définitif avant d’avoir vu vos comptes rendus est incomplète : posez la question des postes exclus."
+      },
+      {
+        "q": "Je suis d’Irak, d’Arabie saoudite, d’Égypte ou du Maghreb : par où commencer ?",
+        "a": "Commencez par le guide de votre pays dans la section des guides : le guide du patient irakien, celui du patient saoudien et du Golfe, celui du patient égyptien, et les guides de la Libye, de l’Algérie, du Maroc et de la Tunisie. Chaque guide explique le visa selon l’âge, les documents prouvant la parenté si un donneur vous accompagne, ce qu’il faut envoyer comme comptes rendus avant le voyage, et les facteurs de coût sans chiffres publicitaires. Après l’avoir lu, envoyez votre première demande sans comptes rendus via le formulaire du site : les dossiers médicaux se partagent plus tard par un canal séparé et sécurisé, avec votre consentement."
+      },
+      {
+        "q": "Combien de temps l’accompagnant reste-t-il avec le patient en Turquie ?",
+        "a": "La durée de séjour de l’accompagnant est liée au plan de traitement que l’équipe médicale détermine après l’évaluation, et non à un nombre fixe adapté à tous. Certains plans exigent un accompagnant pendant tout le séjour, d’autres seulement certains jours. Demandez à l’établissement avant le voyage la durée de séjour attendue du patient et de l’accompagnant, la possibilité pour l’accompagnant de rester près de l’hôpital, et préparez le visa de l’accompagnant selon son âge et son pays comme le guide de votre pays l’explique."
       }
     ]
   },

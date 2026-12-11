@@ -5,85 +5,134 @@ import { guidePath } from "@/lib/i18n/routes";
 import type { GuideId } from "@/content/guides";
 
 /**
- * Arabic-only country picker: "من أي بلد أنت؟" linking each Arabic-speaking
- * patient to the guide written for their country (visa by age, documents,
- * donor papers, cost factors in their own phrasing). Renders nothing in
- * other locales, where these guides are not published.
+ * Country picker in all five languages: visa rules and kinship documents
+ * differ by the patient's country, so each reader is linked to the guide
+ * written for that country, in the language they are reading.
  */
-const COUNTRIES: { id: GuideId; label: string; text: string }[] = [
-  {
-    id: "documents-iraqi-patients",
-    label: "العراق",
-    text: "التأشيرة بحسب السن للمريض والمتبرع والمرافق، وأوراق القرابة، وخطوات القلب والأورام والزراعة.",
-  },
-  {
-    id: "documents-saudi-gulf-patients",
-    label: "السعودية والخليج",
-    text: "إعفاء التأشيرة، والحالات المعقدة والرأي الثاني، وما ترسله من تقارير قبل السفر.",
-  },
-  {
-    id: "documents-egyptian-patients",
-    label: "مصر",
-    text: "التأشيرة بحسب السن والشروط، ومتى تكون تركيا خياراً منطقياً لحالتك.",
-  },
-  {
-    id: "documents-libyan-patients",
-    label: "ليبيا",
-    text: "التأشيرة بحسب السن، وكتيب العائلة، وتصديق الوثائق وترجمتها.",
-  },
-  {
-    id: "documents-algerian-patients",
-    label: "الجزائر",
-    text: "التأشيرة بحسب السن، وأوراق ملف الزراعة، والأبوستيل والترجمة.",
-  },
-  {
-    id: "documents-moroccan-patients",
-    label: "المغرب",
-    text: "الدخول من دون تأشيرة، وأوراق القرابة، وخطوات المراجعة في تركيا.",
-  },
-  {
-    id: "documents-tunisian-patients",
-    label: "تونس",
-    text: "الدخول من دون تأشيرة، وأوراق القرابة، والأبوستيل والترجمة المحلفة.",
-  },
-  {
-    id: "documents-comparison-maghreb",
-    label: "مقارنة المغرب العربي",
-    text: "الفروق بين الجزائر وليبيا والمغرب وتونس في التأشيرة والوثائق والتصديق.",
-  },
+const COUNTRY_IDS: GuideId[] = [
+  "documents-iraqi-patients",
+  "documents-saudi-gulf-patients",
+  "documents-egyptian-patients",
+  "documents-libyan-patients",
+  "documents-algerian-patients",
+  "documents-moroccan-patients",
+  "documents-tunisian-patients",
+  "documents-comparison-maghreb",
 ];
 
+type PickerCopy = {
+  heading: string;
+  intro: string;
+  countries: { label: string; text: string }[];
+};
+
+const COPY: Record<Locale, PickerCopy> = {
+  ar: {
+    heading: "من أي بلد أنت؟",
+    intro:
+      "قواعد التأشيرة وأوراق إثبات القرابة تختلف من بلد إلى بلد. اختر بلدك لتقرأ الدليل المكتوب لك: ما تحتاجه قبل السفر، وما يجهزه المتبرع والمرافق، وكيف تفهم عوامل التكلفة قبل أن تدفع شيئاً.",
+    countries: [
+      { label: "العراق", text: "التأشيرة بحسب السن للمريض والمتبرع والمرافق، وأوراق القرابة، وخطوات القلب والأورام والزراعة." },
+      { label: "السعودية والخليج", text: "إعفاء التأشيرة، والحالات المعقدة والرأي الثاني، وما ترسله من تقارير قبل السفر." },
+      { label: "مصر", text: "التأشيرة بحسب السن والشروط، ومتى تكون تركيا خياراً منطقياً لحالتك." },
+      { label: "ليبيا", text: "التأشيرة بحسب السن، وكتيب العائلة، وتصديق الوثائق وترجمتها." },
+      { label: "الجزائر", text: "التأشيرة بحسب السن، وأوراق ملف الزراعة، والأبوستيل والترجمة." },
+      { label: "المغرب", text: "الدخول من دون تأشيرة، وأوراق القرابة، وخطوات المراجعة في تركيا." },
+      { label: "تونس", text: "الدخول من دون تأشيرة، وأوراق القرابة، والأبوستيل والترجمة المحلفة." },
+      { label: "مقارنة المغرب العربي", text: "الفروق بين الجزائر وليبيا والمغرب وتونس في التأشيرة والوثائق والتصديق." },
+    ],
+  },
+  en: {
+    heading: "Where are you travelling from?",
+    intro:
+      "Visa rules and proof-of-kinship documents change from one country to the next. Pick your country and read the guide written for you: what to prepare before you fly, what your donor and companion need, and how treatment costs are built up before you pay anything.",
+    countries: [
+      { label: "Iraq", text: "Visa rules by age for the patient, donor and companion, kinship papers, and the steps for heart, cancer and transplant care." },
+      { label: "Saudi Arabia and the Gulf", text: "Visa-free entry, complex cases and second opinions, and which reports to send before you travel." },
+      { label: "Egypt", text: "Visa rules by age and conditions, and when treatment in Türkiye is the sensible option for your case." },
+      { label: "Libya", text: "Visa rules by age, the family book, and how documents are legalised and translated." },
+      { label: "Algeria", text: "Visa rules by age, transplant file documents, apostille and sworn translation." },
+      { label: "Morocco", text: "Visa-free entry, kinship documents, and the review steps once you reach Türkiye." },
+      { label: "Tunisia", text: "Visa-free entry, kinship documents, apostille and sworn translation." },
+      { label: "Maghreb compared", text: "How Algeria, Libya, Morocco and Tunisia differ on visas, documents and legalisation." },
+    ],
+  },
+  fr: {
+    heading: "De quel pays venez-vous ?",
+    intro:
+      "Les règles de visa et les documents prouvant le lien de parenté changent d'un pays à l'autre. Choisissez votre pays et lisez le guide écrit pour vous : ce qu'il faut préparer avant le départ, ce que votre donneur et votre accompagnant doivent réunir, et comment se construit le coût d'un traitement avant de payer quoi que ce soit.",
+    countries: [
+      { label: "Irak", text: "Visa selon l'âge pour le patient, le donneur et l'accompagnant, documents de parenté, et les étapes en cardiologie, oncologie et greffe." },
+      { label: "Arabie saoudite et Golfe", text: "Entrée sans visa, cas complexes et deuxième avis, et les rapports à envoyer avant le voyage." },
+      { label: "Égypte", text: "Visa selon l'âge et les conditions, et quand se soigner en Türkiye est le choix logique pour votre cas." },
+      { label: "Libye", text: "Visa selon l'âge, livret de famille, et légalisation et traduction des documents." },
+      { label: "Algérie", text: "Visa selon l'âge, dossier de greffe, apostille et traduction assermentée." },
+      { label: "Maroc", text: "Entrée sans visa, documents de parenté, et les étapes de l'évaluation en Türkiye." },
+      { label: "Tunisie", text: "Entrée sans visa, documents de parenté, apostille et traduction assermentée." },
+      { label: "Le Maghreb comparé", text: "Les différences entre l'Algérie, la Libye, le Maroc et la Tunisie pour les visas, les documents et la légalisation." },
+    ],
+  },
+  ru: {
+    heading: "Из какой вы страны?",
+    intro:
+      "Правила виз и документы, подтверждающие родство, различаются от страны к стране. Выберите свою страну и прочитайте гид, написанный для вас: что подготовить до вылета, что нужно донору и сопровождающему и из чего складывается стоимость лечения, прежде чем вы что-либо заплатите.",
+    countries: [
+      { label: "Ирак", text: "Виза по возрасту для пациента, донора и сопровождающего, документы о родстве и шаги при лечении сердца, онкологии и трансплантации." },
+      { label: "Саудовская Аравия и Залив", text: "Безвизовый въезд, сложные случаи и второе мнение, а также какие заключения отправить до поездки." },
+      { label: "Египет", text: "Виза по возрасту и условиям и когда лечение в Турции является разумным вариантом в вашем случае." },
+      { label: "Ливия", text: "Виза по возрасту, семейная книга, легализация и перевод документов." },
+      { label: "Алжир", text: "Виза по возрасту, документы для трансплантации, апостиль и присяжный перевод." },
+      { label: "Марокко", text: "Безвизовый въезд, документы о родстве и этапы обследования в Турции." },
+      { label: "Тунис", text: "Безвизовый въезд, документы о родстве, апостиль и присяжный перевод." },
+      { label: "Сравнение стран Магриба", text: "Чем Алжир, Ливия, Марокко и Тунис различаются по визам, документам и легализации." },
+    ],
+  },
+  tr: {
+    heading: "Hangi ülkeden geliyorsunuz?",
+    intro:
+      "Vize kuralları ve akrabalık belgeleri ülkeden ülkeye değişir. Ülkenizi seçin, sizin için yazılan rehberi okuyun: yolculuktan önce ne hazırlanır, verici ve refakatçi ne getirir, tedavi maliyeti siz bir şey ödemeden önce hangi kalemlerden oluşur.",
+    countries: [
+      { label: "Irak", text: "Hasta, verici ve refakatçi için yaşa göre vize, akrabalık belgeleri, kalp, onkoloji ve nakil adımları." },
+      { label: "Suudi Arabistan ve Körfez", text: "Vizesiz giriş, karmaşık vakalar ve ikinci görüş, yolculuktan önce gönderilecek raporlar." },
+      { label: "Mısır", text: "Yaşa ve şartlara göre vize, Türkiye'de tedavinin vakanız için ne zaman mantıklı olduğu." },
+      { label: "Libya", text: "Yaşa göre vize, aile cüzdanı, belgelerin onay ve çevirisi." },
+      { label: "Cezayir", text: "Yaşa göre vize, nakil dosyası belgeleri, apostil ve yeminli çeviri." },
+      { label: "Fas", text: "Vizesiz giriş, akrabalık belgeleri, Türkiye'de değerlendirme adımları." },
+      { label: "Tunus", text: "Vizesiz giriş, akrabalık belgeleri, apostil ve yeminli çeviri." },
+      { label: "Mağrip karşılaştırması", text: "Cezayir, Libya, Fas ve Tunus arasında vize, belge ve onay farkları." },
+    ],
+  },
+};
+
 export function CountryPicker({ locale }: { locale: Locale }) {
-  if (locale !== "ar") return null;
+  const copy = COPY[locale];
   return (
     <section className="bg-white py-14 sm:py-20">
       <div className="container-page">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-semibold text-navy sm:text-4xl">
-            من أي بلد أنت؟
+            {copy.heading}
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate">
-            قواعد التأشيرة وأوراق إثبات القرابة تختلف من بلد إلى بلد. اختر
-            بلدك لتقرأ الدليل المكتوب لك: ما تحتاجه قبل السفر، وما يجهزه
-            المتبرع والمرافق، وكيف تفهم عوامل التكلفة قبل أن تدفع شيئاً.
+            {copy.intro}
           </p>
         </div>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {COUNTRIES.map((country) => (
+          {COUNTRY_IDS.map((id, i) => (
             <Link
-              key={country.id}
-              href={guidePath(locale, country.id)}
+              key={id}
+              href={guidePath(locale, id)}
               className="group rounded-2xl border border-line-soft bg-white p-5 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-bright/40 hover:shadow-lift"
             >
               <span className="flex items-center justify-between gap-2 text-base font-semibold text-navy group-hover:text-action">
-                {country.label}
+                {copy.countries[i].label}
                 <ArrowRight
                   className="flip-rtl h-4 w-4 shrink-0 text-action"
                   aria-hidden="true"
                 />
               </span>
               <span className="mt-2 block text-[13px] leading-relaxed text-slate">
-                {country.text}
+                {copy.countries[i].text}
               </span>
             </Link>
           ))}

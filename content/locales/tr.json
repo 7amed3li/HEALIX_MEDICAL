@@ -501,6 +501,18 @@
       {
         "q": "HEALIX MEDICAL acil sağlık hizmeti veriyor mu?",
         "a": "Hayır. Acil durumlarda derhal bulunduğunuz yerdeki acil sağlık hizmetlerine başvurun."
+      },
+      {
+        "q": "Türkiye'de tedavi maliyeti ne kadar, ameliyat ne kadara mal olur?",
+        "a": "Her vakaya uyan tek bir rakam yoktur ve sitede fiyat yayımlamayız. Maliyet raporlarınız incelendikten sonra belirlenir: kesin tanı, işlemin türü, hastane ve yoğun bakım günleri, ameliyat öncesi tetkikler, ilaçlar, konaklama ve refakatçi. Güncel raporlarınızı, tahlillerinizi ve görüntülerinizi gönderin; vakanız kuruluşta incelenir ve seyahat kararından önce yazılı bir tedavi planı size ulaşır. Her teklifin kuruluşun adını, işlemi, neleri kapsayıp neleri kapsamadığını, kapsanan kalış süresini ve komplikasyon politikasını belirtmesini isteyin. Raporlarınızı görmeden nihai rakam veren her teklif eksiktir, kapsam dışı kalemleri sorun."
+      },
+      {
+        "q": "Yakınım Irak, Suudi Arabistan, Mısır veya Mağrip ülkelerinden birinden geliyor, nereden başlamalıyız?",
+        "a": "Rehberler bölümündeki ülke rehberiyle başlayın: Iraklı hasta rehberi, Suudi ve Körfez hastası rehberi, Mısırlı hasta rehberi ile Libya, Cezayir, Fas ve Tunus rehberleri. Her rehber yaşa göre vizeyi, verici varsa akrabalık belgelerini, seyahatten önce gönderilecek raporları ve reklam rakamları olmadan maliyet etkenlerini açıklar. Okuduktan sonra ilk başvurunuzu raporlar olmadan site formu üzerinden gönderin; tıbbi dosyalar daha sonra onayınızla ayrı ve güvenli bir kanal üzerinden paylaşılır."
+      },
+      {
+        "q": "Refakatçi hastayla Türkiye'de ne kadar kalır?",
+        "a": "Refakatçinin kalış süresi, değerlendirme sonrası tıbbi ekibin belirlediği tedavi planına bağlıdır; herkese uyan sabit bir rakam değildir. Bazı planlar bütün kalış boyunca refakatçi gerektirir, bazıları belirli günlerde. Seyahatten önce kuruluşa hasta ve refakatçi için beklenen kalış süresini ve refakatçinin hastaneye yakın kalma olanağını sorun; refakatçinin vizesini ülke rehberinizin açıkladığı gibi yaşına ve ülkesine göre planlayın."
       }
     ]
   },

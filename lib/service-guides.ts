@@ -1,14 +1,13 @@
 import type { GuideId } from "@/content/guides";
+import type { ServiceId } from "@/content/services";
 
-/** Arabic-only country guides, linked from every Arabic service page. The
- * strip and JSON-LD filter them out in locales they are not published in. */
+/** Country guides (Iraq, Saudi/Gulf, Egypt), published in all five
+ * languages and linked from every service page. */
 const COUNTRY_GUIDES: GuideId[] = [
   "documents-iraqi-patients",
   "documents-saudi-gulf-patients",
   "documents-egyptian-patients",
 ];
-import type { ServiceId } from "@/content/services";
-
 /**
  * Which guides belong to which service.
  *

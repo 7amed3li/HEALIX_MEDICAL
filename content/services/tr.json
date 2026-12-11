@@ -52,9 +52,68 @@
       {
         "q": "Fransızca konuşan hastalar neden Türkiye'de de bir başvuru hazırlıyor?",
         "a": "Çünkü nakle erişim her yerde tıbbi değerlendirmeye ve katı kurallara bağlıdır. Fransa'da 2024 yılında 1.439 karaciğer nakli yapıldığını Fransa Biyotıp Ajansı bildiriyor. HEALIX MEDICAL yalnızca Türkiye'deki ruhsatlı nakil merkezleriyle iletişimi koordine eder; hasta ve verici uygunluğuna hastane ekibi karar verir."
+      },
+      {
+        "a": "Güncel raporlarını, kardeşinin bilgilerini ve akrabalık belgelerini göndererek başlayın ki nakil merkezi iki dosyayı birlikte değerlendirsin. Kardeş, 2238 sayılı kanundaki dördüncü derece sınırı içinde ikinci derece akrabadır; ancak vericinin tıbbi kabulü ve karşılıksız özgür rızası bağımsız iki şarttır, ekip herhangi bir seyahat tarihinden önce ek tetkikler isteyebilir.",
+        "q": "Yakınımda siroz var, kardeşi verici olmak istiyor, seyahatten önce ilk adım nedir?"
+      },
+      {
+        "a": "Tahliller ne kadar düzelirse düzelsin bunları kendiniz kesmeyin ve dozunu azaltmayın. Tedavinin süresine ve kademeli azaltılmasına nakil ekibi, karaciğer fonksiyonlarına, kandaki ilaç düzeyine ve genel durumunuza göre karar verir; ilaç takibi genellikle düzenli kontrollerle uzun süre devam eder.",
+        "q": "Karaciğer nakli sonrası bağışıklık baskılayıcı ilaçlar ne kadar sürer, tahliller düzelirse kesilir mi?"
+      },
+      {
+        "a": "Süre değerlendirme ve ameliyattan önce belirlenemez; çünkü her birinizin taburculuğu iyileşmesine ve tahlillerine bağlıdır. Ekip bazı durumlarda vericinin alıcıdan önce dönüşüne izin verebilir; ancak karar, yara, karaciğer fonksiyonları ve seyahat uygunluğu incelendikten sonra merkeze aittir, ekip bunu yazmadan kesin dönüş rezervasyonu yapmayın.",
+        "q": "Hasta ve verici Türkiye'de ne kadar kalır, verici daha önce dönebilir mi?"
+      },
+      {
+        "a": "Yabancı hasta için pratik yol, dördüncü dereceye kadar akraba canlı verici ya da kanun şartlarıyla eştir; bunun dışında kalan, 9 Aralık 2022 tarihli yönetmelik uyarınca Etik Komisyonu onayına ihtiyaç duyar. Bağış karşılığında her türlü maddi karşılık 2238 sayılı kanunla yasaktır ve arkadaş yalnızca rızasıyla kabul edilmez.",
+        "q": "Yakınımda karaciğer fibrozu var, vericinin akraba olması şart mı, arkadaşı olabilir mi?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de karaciğer nakli maliyeti neye göre belirlenir, siroz durumunda nasıl değişir?",
+        "paragraphs": [
+          "Her karaciğer hastasına uyan tek bir rakam yoktur; çünkü bir kişide siroza karında sıvı birikmesi, yemek borusu varisleri veya pıhtılaşma bozukluğu eşlik edebilirken başka birinde karaciğer fibrozu görece dengelidir. Bu yüzden nakil merkezi teklifini alıcı ile vericinin birlikte değerlendirilmesine ve ekibin karar öncesi ek kalp, akciğer ve böbrek tetkiklerine ihtiyaç duyup duymayacağına dayandırır.",
+          "Teklifin raporlar incelendikten sonra kuruluşun kendisinden yazılı gelmesini isteyin, nihai rakamlı kısa bir mesaj olarak değil. Karaciğer fonksiyon testlerini, görüntülemeyi ve önerilen vericinin raporlarını görmeden tutarı netleştiren her teklif eksiktir; kapsam dışı kalemleri ve ekip gerekli görürse daha uzun yatışın ya da yoğun bakımın nasıl ele alınacağını her zaman sorun."
+        ],
+        "bullets": [
+          "Alıcı için gereken değerlendirme türü, canlı vericinin tetkikleri ile ekibin kararına göre karaciğer damarlarının ve hacminin görüntülenmesi",
+          "Hasta ve verici için ayrı ayrı kapsanan yatış süresi ve teklifteyse yoğun bakım günleri",
+          "Hastane içindeki ilaçlar, özellikle ilk dönem bağışıklık baskılayıcı ilaçlar ve taburculuk ilaçlarının dahil mi ayrı mı alındığı",
+          "Teklifin kapsadığı tahliller, görüntüleme ve endoskopiler ile ülkenizden gönderilmiş olsa bile Türkiye'de yinelenebilecekler",
+          "Komplikasyon, kan nakli ve ek yatış politikası ile teklifte açıkça yazılı kuruluş adı ve işlem"
+        ]
+      },
+      {
+        "heading": "Karaciğer nakli değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "İyi bir dosya birçok soruyu kısaltır ama varışta nakil merkezinin değerlendirmesinin yerini tutmaz. Ekip, tarihe göre sıralanmış güncel raporlar, ilaç adlarının ve dozlarının açık tercümesi ve biliniyorsa karaciğer hastalığının nedeninin belirtilmesini isteyebilir; örneğin viral enfeksiyon, bağışıklık hastalığı veya karaciğer yağlanması. Sonuçları kendiniz yorumlamaya çalışmayın.",
+          "Önerilen verici hakkında mevcut kan grubu ve önceki tahlilleri akrabalık belgeleriyle birlikte gönderin; çünkü canlı verici yolu 2238 sayılı Türk kanununa ve 9 Aralık 2022 tarihinde yayımlanan Organ Nakli Hizmetleri Yönetmeliğine tabidir. Dördüncü dereceye kadar akraba ya da kanunda belirtilen evlilik şartlarıyla eş genellikle belgeli akrabalık yolundan ilerler, bunun dışında kalan nakil öncesi Etik Komisyonu onayına ihtiyaç duyar."
+        ],
+        "bullets": [
+          "Karaciğer fonksiyon testleri, pıhtılaşma, kan sayımı, böbrek fonksiyonları ve elektrolitler, yapılmışsa virüs tahlilleri",
+          "Karaciğer ve damarların ultrason, tomografi veya MR raporları, istendiğinde görüntü diskleri veya bağlantılarıyla",
+          "Varsa yemek borusu varisi endoskopi raporu ile karında sıvı, kanama veya hepatik ensefalopati kaydı",
+          "Güncel ilaç listesi ile kalp hastalığı, diyabet, tansiyon, alerji ve önceki ameliyatların özeti",
+          "Önerilen vericinin bilgileri ve akrabalık kanıtı belgeleri ile hukuki ehliyetini ve karşılıksız özgür rızasını gösterenler"
+        ]
+      },
+      {
+        "heading": "Karaciğer nakli sonrası refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Karaciğer naklinde genellikle hasta, verici ve ikisine yardım eden üçüncü bir kişi seyahat eder; çünkü vericinin kendisinin de ameliyat sonrası bakıma ihtiyacı vardır ve tek refakatçi olmaya uygun değildir. Rezervasyondan önce verici ve refakatçi vize kurallarını uyruk ve yaşa göre kontrol edin; hastanın muafiyeti yanındakilerin hepsinin muafiyeti anlamına kendiliğinden gelmez ve 6458 sayılı kanun kapsamında Türkiye'de ikamet edenin dosyası akrabalık olsa bile Etik Komisyonu incelemesine girebilir.",
+          "Kalış süresi sabit bir söz değildir; nakil merkezi değerlendirme sonrası, alıcı ile vericinin iyileşmesine ve ardışık tahlil sonuçlarına göre belirler. Dönüşten önce bağışıklık baskılayıcı ilaçlar, karaciğer fonksiyon ve ilaç düzeyi tahlil tarihleri için yazılı bir plan ile ateş, gözlerde sararma veya karın ağrısı hâlinde ülkenizde başvuracağınız yeri isteyin; bağışıklık baskılayıcı dozların değiştirilmesi yalnızca nakil ekibinin kararıdır."
+        ],
+        "bullets": [
+          "Randevuları, belgeleri ve hastane dışı konaklamayı takip edecek, vericiden bağımsız bir refakatçi",
+          "Ani tahlil veya kontrol istendiğinde merkeze hızlı dönüşe izin veren yakın konaklama",
+          "Ameliyat ve taburculuk raporlarının kopyaları ile yalnızca ticari adıyla değil etken adıyla ilaç listesi",
+          "Ülkenizdeki bir karaciğer hekimiyle takibi devralması ve gerektiğinde sonuçları merkeze göndermesi konusunda önceden anlaşma"
+        ]
+      }
+    ]
   },
   "kidney-transplantation": {
     "name": "Böbrek Nakli",
@@ -104,9 +163,68 @@
       {
         "q": "İlk iletişimde fiyat bilgisi veriliyor mu?",
         "a": "Maliyet bilgileri yalnızca sağlık kuruluşunun kendi incelemesi sonrasında paylaşılır. Nihai tedavi maliyetlerini yayınlamaz veya garanti etmeyiz."
+      },
+      {
+        "a": "Kalış süresi siz ve kız kardeşiniz değerlendirilmeden belirlenemez; uyum tetkiklerine, kalp durumunuza ve ameliyat sonrası iyileşmenize bağlıdır. Kız kardeş, dördüncü derece sınırı içinde ikinci derece akrabadır; ancak verici olarak kabulü merkezin tıbbi ve hukuki kararıdır, ekip planını yazana kadar seyahati değiştirilebilir rezervasyonla yapın.",
+        "q": "Yakınım yıllardır diyalize giriyor, kız kardeşi verici olmak istiyor, Türkiye'de ne kadar kalınır?"
+      },
+      {
+        "a": "Organın kendisinin bedeli yoktur ve 2238 sayılı kanun bağış karşılığında her türlü karşılığı yasaklar. Tekliflendirilen şey tetkikleriniz, iki ameliyatınız, yatış ve ilaçlardır; teklif, 9 Aralık 2022 tarihli yönetmelikte belirtilen evlilik süresi şartı kontrol edilerek iki dosya incelendikten sonra nakil merkezinden yazılı çıkar.",
+        "q": "Verici eşi ise böbrek nakli ne kadara mal olur, organın kendisinin bedeli var mı?"
+      },
+      {
+        "a": "Dosya sunulmadan duyurulacak garantili bir tarih yoktur; komisyon, 9 Aralık 2022 tarihli Organ Nakli Hizmetleri Yönetmeliğine göre kanunun belirlediği vakaları inceler ve dosyayı nakil merkezi toplar ve sunar. Kimlik, akrabalık veya ilişki belgelerinin ve vericinin özgür rızasının eksiksizliği ek talepleri önlemeye yardım eder; ret bağlayıcıdır, başka komisyon aranmaz.",
+        "q": "Verici akraba değilse Etik Komisyonu onayı ne kadar beklenir?"
+      },
+      {
+        "a": "Hekiminin belirlediği diyaliz programını sürdürsün ve seyahate hazırlık olsun diye kesmesin. Nakil merkezi, durumunuz ve tahlil sonuçlarınız değerlendirildikten sonra ameliyat öncesi son seansın zamanlamasını eşgüdümler; seans sayısında veya kuru ağırlıkta her değişiklik, durumunuzu bilen bir tıbbi ekip tarafından yapılmalıdır.",
+        "q": "Yakınım diyalize giriyor, seyahatten önce diyalizi bırakmalı mı, ameliyata kadar sürdürmeli mi?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de böbrek nakli maliyeti neye göre belirlenir, verici akraba ise nasıl değişir?",
+        "paragraphs": [
+          "Böbrek naklinin maliyeti organın kendisiyle ilgili değildir; bağış 2238 sayılı Türk kanunu uyarınca karşılıksızdır. Maliyet, hasta ve vericinin çevresindeki tıbbi çalışmayla ilgilidir. Teklif diyaliz yıllarına, kalp ve damar durumuna, hastanın ameliyat öncesi veya sonrası diyaliz seanslarına ihtiyaç duyup duymadığına ve merkezin yinelediği uyum tetkiklerinin sayısına göre değişir.",
+          "Nakil merkezi tahlillerinizi ve önerilen verici dosyasını görmeden nihai rakam kabul etmeyin. Ciddi teklif kuruluşun adını yazar, alıcıya ait olanı vericiye ait olandan ayırır, kapsanan yatışı ve yoğun bakım ya da ek diyaliz politikasını gösterir; çünkü tek bir kalemin gizlenmesi bütün seyahat hesabınızı değiştirebilir."
+        ],
+        "bullets": [
+          "Merkez laboratuvarının istediği uyum tetkikleri, kan grubu ve antikorlar",
+          "Hastanın kalp ve damar değerlendirmesi, özellikle uzun diyaliz süresi ya da diyabet ve tansiyon varsa",
+          "Vericinin ameliyatı, yatışı ve takibi, teklifte alıcının ameliyatından ayrı olarak",
+          "Ekip gerekli görürse nakil öncesi veya sonrası diyaliz seansları",
+          "Hastane içinde bağışıklık baskılayıcı ilaçlar ve taburculuk ilaçları, dahil mi değil mi"
+        ]
+      },
+      {
+        "heading": "Böbrek nakli değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Ekip, diyaliz ünitesinden tedavi süresini, seans sayısını, kuru ağırlığı ve damar yolu sorunlarını gösteren bir özet ile son kreatinin, üre, elektrolit, hemoglobin, kalsiyum, fosfor ve varsa paratiroid hormonu tahlillerini isteyebilir. Biliniyorsa böbrek yetmezliğinin nedenini ve önceki nakil, kan nakli veya gebelik kaydını ekleyin; çünkü bu ayrıntılar uyum sorularını etkiler.",
+          "Vericiye gelince kan grubunu, mevcut tahlilleri ve akrabalık belgelerini gönderin. Canlı bağış genellikle dördüncü dereceye kadar akrabadan ya da 2238 sayılı kanun ve 9 Aralık 2022 tarihli Organ Nakli Hizmetleri Yönetmeliğindeki evlilik şartlarıyla eşten olur; bunun dışında Etik Komisyonu onayı gerekir ve böbrek karşılığında hiçbir maddi karşılık kabul edilmez."
+        ],
+        "bullets": [
+          "İki böbrek ve mesane ultrason raporları ile yapılmışsa damar veya üreter görüntülemesi",
+          "EKG, kalp veya anjiyo raporları varsa ve tansiyon ile diyabet ilaç listesi",
+          "Yinelenen idrar yolu enfeksiyonları, taşlar veya önceki ürolojik ameliyatların kaydı",
+          "Güncel ve mevcutsa hasta ile önerilen verici için virüs tahlilleri ve kan grubu",
+          "Tarih belirlemeden önce verici vizesini kontrol etmek için akrabalık kanıtı belgeleri ve pasaportlar"
+        ]
+      },
+      {
+        "heading": "Böbrek nakli sonrası refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Böbrek nakli hastasının ilk günlerde vericiden başka bir refakatçiye ihtiyacı vardır; çünkü verici de kendi ameliyatından iyileşmektedir. Her yolcunun vizesini uyruğuna ve yaşına göre inceleyin; belirli yaş grubundaki Iraklı, Libyalı veya Cezayirli verici, hasta muaf olsa bile vizeye ihtiyaç duyabilir ve 6458 sayılı kanun kapsamında Türkiye'de ikamet edenin dosyası, verici akraba olsa bile Etik Komisyonuna sunulabilir.",
+          "Hasta, idrar miktarını, kreatinini ve bağışıklık baskılayıcı ilaç düzeyini takip etmek için ekibin ameliyat sonrası belirlediği süre boyunca merkezin yakınında kalır. Dönüşten önce taburculuk raporunu, dönemsel tahlil planını ve ekibin yazdığı sıvı ve tuz sınırlarını alın; ülkenizdeki bir böbrek hekimiyle sonuçları incelemesi ve merkeze göndermesi konusunda anlaşın, kendinizi iyi hissettiğinizde bağışıklık baskılayıcı ilacı değiştirmeyin."
+        ],
+        "bullets": [
+          "Verici ameliyatından sonra dinlenirken ilaçlara ve randevulara yardım eden refakatçi",
+          "Taburculuk sonrası birbirine yakın tahlil seansları için merkeze kolay ulaşılan konaklama",
+          "Etken adıyla bağışıklık baskılayıcı ilaç listesi ve açıkça yazılı doz saatleri",
+          "Dönüş sonrası idrar azalması, ateş veya nakil yerinde ağrı hâlinde ne yapacağınıza dair plan"
+        ]
+      }
+    ]
   },
   "parkinsons-disease": {
     "name": "Parkinson Hastalığı",
@@ -170,9 +288,68 @@
       {
         "q": "Fransızca konuşan bir aile başvurudan önce neleri toplamalı?",
         "a": "Nöroloji raporlarını, saatleriyle birlikte tedavi listesini ve belirtilerin son dönemdeki seyrini toplayın. Fransa'da 275.000 kişi Parkinson tedavisi görüyordu; kaynak 25 Mart 2025'te Ulusal Meclis'te yayımlanan yanıttır. HEALIX MEDICAL iletişimi koordine eder; her tıbbi karar bakım ekibine aittir."
+      },
+      {
+        "a": "Maliyet babanızın derin stimülasyona uygunluğu değerlendirilmeden belirlenemez; ekip ameliyatı önermeden önce ilaçlara yanıtını, bilişsel durumunu ve görüntülemeyi inceler. Saatleriyle ilaç kaydını ve nörolog raporlarını gönderin; değerlendirmeyi ameliyattan ve cihaz programlamasından ayıran yazılı bir teklif isteyin.",
+        "q": "Babamda Parkinson ve güçlü titreme var, Türkiye'de derin stimülasyon ameliyatı ne kadara mal olur?"
+      },
+      {
+        "a": "Derin stimülasyon, dikkatle seçilmiş bazı hastalarda belirli motor belirtileri hafifletmek için bir seçenektir; kesin iyileşme olarak sunulmaz ve ilaçların durdurulması anlamına zorunlu olarak gelmez. Hareket bozuklukları ve beyin cerrahisi ekipleri uygunluk testlerinden sonra durumunuza beklenen yararı ve riskleri açıklar; ilaç düzenlemenin daha uygun olduğuna da karar verebilirler.",
+        "q": "Derin beyin stimülasyonu Parkinsonu kesin iyileştirir ve ilaçları durdurur mu?"
+      },
+      {
+        "a": "Değerlendirme süresini ekip, gereken motor ve bilişsel tetkikler ile görüntülemeye göre belirler; refakatçi özellikle donma dönemlerini gözlemek ve seyahat sırasında doz saatlerini düzenlemek için önemlidir. Ekip ilaç planını ve kontrol tarihini yazana kadar rezervasyonları değiştirilebilir yapın.",
+        "q": "Parkinson değerlendirmesi ve ilaç düzenlemesi için Türkiye'de ne kadar kalınır, refakatçi şart mı?"
+      },
+      {
+        "a": "Hayır, kök hücre Parkinson için etkinliği kanıtlanmış tedavi olarak sunulmaz; garantili iyileşme sözü veren her teklif büyük dikkat ve kanıt, ruhsat ve riskler hakkında yazılı sorular gerektirir. Hareket bozuklukları ekibine ilaç düzenlemeden rehabilitasyona ve uygunsa derin stimülasyon değerlendirmesine kadar durumunuza onaylı seçenekleri sorun.",
+        "q": "Yakınım Parkinson için kök hücre enjeksiyonu duydu, bu garantili bir tedavi mi?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de Parkinson değerlendirmesi ve derin beyin stimülasyonu maliyeti neye göre belirlenir?",
+        "paragraphs": [
+          "Parkinson değerlendirmesi tek rakamla tekliflendirilmez; ilaç düzenleme için hareket bozuklukları hekimi görüşmesi, motor ve bilişsel testler, görüntüleme ve çok branşlı ekip içerebilecek derin beyin stimülasyonu uygunluk değerlendirmesinden farklıdır. Rehabilitasyon, konuşma ve yutma programı da hastalığın evresine ve hastanın günlük ihtiyacına göre değişir.",
+          "Değerlendirmeyi önerilen her işlemden ayıran ve kapsanan tetkikler ile kontrolleri gösteren yazılı bir teklif isteyin. İlaç kaydınız ve yanıtınız incelenmeden verilen nihai rakam eksik bir tekliftir; özellikle bedeli Parkinson için etkinliği kanıtlanmamış kök hücre tedavisine bağlayan, iyileşme veya garantili sonuç sözü veren her teklife karşı dikkatli olun."
+        ],
+        "bullets": [
+          "Değerlendirme türü: ilaç düzenleme, derin stimülasyon uygunluğu ya da rehabilitasyon, konuşma ve yutma programı",
+          "Hareket bozuklukları ekibinin isteyebileceği motor ve bilişsel tetkikler ile görüntüleme",
+          "İlaç düzenleme kontrolleri ya da takılırsa stimülasyon cihazı programlaması, dahil mi ayrı mı",
+          "Önerilen her programda kapsanan fizyoterapi, ergoterapi ve konuşma seansları",
+          "Refakatçi konaklaması, dönüş sonrası takip politikası ve teklifin kapsam dışı bıraktıkları"
+        ]
+      },
+      {
+        "heading": "Parkinson değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Hareket bozuklukları ekibi, Parkinson ilaçlarının dozları ve saatleriyle kesin kaydını, ailenin olağan bir günde gözlediği hâliyle iyi dönemlerin, donmanın ve istemsiz hareketlerin anlatımıyla birlikte isteyebilir. Yapılmışsa beyin MR'ını ve önceki nörolog raporlarını gönderin; varsa halüsinasyonu, uyku bozukluğunu, kabızlığı veya ayağa kalkınca tansiyon düşmesini belirtin.",
+          "Derin stimülasyon değerlendirmesinde ekip levodopa yanıt testi ile bilişsel ve psikolojik değerlendirme isteyebilir; çünkü uygunluk yalnızca titremenin şiddetine göre netleşmez. Parkinson için kök hücre ise etkinliği kanıtlanmış tedavi olarak sunulmaz; bu konudaki her sözün deneysel araştırma ile onaylı tedaviyi, iyileşme sözü vermeden açıkça ayırması gerekir."
+        ],
+        "bullets": [
+          "Doz ve saatleriyle Parkinson ilaç listesi ile eşlik eden uyku, tansiyon ve duygu durum ilaçları",
+          "İyi hareket dönemleri, donma ve olduysa düşmeler için kısa günlük not",
+          "Yapılmışsa beyin MR'ı, nörolog raporları ve bellek değerlendirmesi",
+          "Varsa yutma, konuşma ve önceki fizyoterapi raporları",
+          "Diyabet ve kalp gibi eşlik eden hastalıklar ile bilinen ilaç alerjisi"
+        ]
+      },
+      {
+        "heading": "Parkinsonda refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Parkinson hastasının refakatçisi ilaç saatlerini dakikasıyla bilir; çünkü levodopa dozunun gecikmesi seyahat ve bekleme sırasında hareketi ve yutmayı zorlaştırabilir. Kalış süresi kuruluşun değerlendirmesine bağlıdır; ilaç değerlendirmesi derin stimülasyon cerrahisinden ve cihazının programlanmasından farklıdır, konaklamayı yakın ve mümkün olduğunca basamaksız yapın.",
+          "Dönüşten sonra düzenlenen ilaç planını ve doz çizelgesini taşıyan ülkenizdeki bir nörologla takip edin; geçici iyileşmede ilaç saatini veya dozunu değiştirmeyin. Stimülasyon cihazı takılırsa seyahatten önce ayarlarının daha sonra nerede programlanacağını ve pilini kimin kontrol edeceğini sorun; cihaz kartını ve ekibin yönlendirmesine göre kaçınılması gerekenler talimatını alın."
+        ],
+        "bullets": [
+          "İlaç çizelgesini ve yedek kopyasını el bagajında taşıyan refakatçi",
+          "Yüksek eşikler olmadan hareket edilebilen ve kaymaya karşı güvenli banyosu olan konaklama",
+          "Değerlendirmede her değişiklikten sonra dozları ve saatleriyle yazılı ilaç planı",
+          "Hareket, duygu durum ve uykuyu takip etmek üzere anlaşılmış yerel nörolog"
+        ]
+      }
+    ]
   },
   "orthopedic-surgery": {
     "name": "Ortopedik Cerrahi",
@@ -222,9 +399,68 @@
       {
         "q": "Fizyoterapi bu hizmetin parçası mı?",
         "a": "Rehabilitasyon ayrı bir hizmet olarak listelenmiştir. Tıbbi ekip rehabilitasyonun planınızın parçası olup olmadığına karar verir."
+      },
+      {
+        "a": "Kalış süresine ameliyat sonrası cerrah ve rehabilitasyon ekibi, yaraya ve koltuk değneğiyle yürüme ve güvenle merdiven çıkma yeteneğinize göre karar verir. İlk değerlendirme için seyahatten önce ayakta güncel röntgen gönderin ve ekip uçuşa izin verene kadar dönüş rezervasyonunu değiştirilebilir yapın.",
+        "q": "Yakınımın dizi ağrıyor, protez gerektiği söylendi, ameliyat sonrası Türkiye'de ne kadar kalınır?"
+      },
+      {
+        "a": "Tutar röntgen görülmeden, protez türü, kemik durumu ve eşlik eden hastalıklar bilinmeden belirlenemez. Kuruluşun teklifinde hastane içinde ve taburculuk sonrası kapsanan rehabilitasyon seanslarını, yatış günlerini ve ilaçları yazmasını isteyin ki kapsamlı bir teklifi kalemleri eksik biriyle karşılaştırmayın.",
+        "q": "Kalça protezi maliyeti ne kadar, fizyoterapiyi kapsar mı?"
+      },
+      {
+        "a": "Rehabilitasyon taburculuk sonrası haftalarca sürer ve her hasta için tek çizelgeyle değil, ağrıya, kas gücüne ve diz bükme derecesine göre ilerler. Kuruluş ekibinden yazılı bir program alıp yerel bir fizyoterapistle ölçümleri takip etmesi ve gerileme hâlinde cerraha bildirmesi konusunda anlaşırsanız ülkenizde tamamlayabilirsiniz.",
+        "q": "Diz protezi sonrası rehabilitasyon ne kadar sürer, ülkenizde tamamlanabilir mi?"
+      },
+      {
+        "a": "Bu yalnızca kireçlenme anlatımıyla netleşmez; cerrah röntgeni, ağrının derecesini, yürüme sınırlarını ve denediyseniz koruyucu tedaviye ve enjeksiyonlara yanıtınızı değerlendirir. Ameliyatı ertelemeyi, kasları güçlendirmeyi ve yükü azaltmayı önerebilir ya da protezin durumunuza neden uygun gördüğünü açıklayabilir; karar doğrudan muayene sonrasındadır.",
+        "q": "Yakınımda diz kireçlenmesi var, protez şart mı yoksa alternatif var mı?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de diz protezi maliyeti neye göre belirlenir, kalça protezi nasıl değişir?",
+        "paragraphs": [
+          "Diz protezi ve kalça protezi tek tip bedelle tekliflendirilmez; çünkü protez türü, kemik ve kas durumu, önceki ameliyat veya eski enfeksiyon cerrahın planını değiştirir. Bir hasta ek görüntülemeye, enfeksiyon tahlillerine veya anestezi öncesi kalp değerlendirmesine ihtiyaç duyabilir; bu kalemlerin her biri teklife girer ya da dışında bırakılır.",
+          "Kuruluştan protezi ve tarafı adlandıran, yatış, hastane içi rehabilitasyon, ilaçlar ve ilk takipten neleri kapsadığını gösteren yazılı bir teklif isteyin. Güncel röntgen ve eklem hareket muayenesi görülmeden verilen nihai rakam eksik bir tekliftir; daha uzun yatış, kan nakli ve taburculuk sonrası fizyoterapi seansları politikasını sorun."
+        ],
+        "bullets": [
+          "Diz veya kalça için önerilen protez türü ve adıyla teklife dahil olup olmadığı",
+          "Yaş ve eşlik eden hastalıklara göre ameliyat öncesi tetkikler ile anestezi ve kalp değerlendirmesi",
+          "Kapsanan yatış günleri ve taburculuk öncesi hastane içi rehabilitasyon seansları",
+          "Koltuk değneği veya yürüteç, taburculuk ilaçları ve reçete edilirse kan sulandırıcılar, dahil mi ayrı mı",
+          "Komplikasyon ve yeniden yatış politikası ile teklifte kapsanan ameliyat sonrası kontroller"
+        ]
+      },
+      {
+        "heading": "Ortopedi ve eklem değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Ortopedi cerrahı diz veya kalça için ayakta çekilmiş güncel eklem röntgeni isteyebilir; çünkü bacak ekseni ve kıkırdak aşınması yük altında, yatarak çekilen görüntüden daha açık görünür. Önceki her MR veya tomografiyi diskleriyle, aynı ekleme yapılmış ameliyat, artroskopi veya enjeksiyon raporlarını da gönderin.",
+          "Hekiminizin kaydettiği hâliyle hareket sınırlarınızın pratik anlatımını yazın; yürüme mesafesi, baston kullanımı ve merdiven çıkma gibi, ayrıca diyabet, tansiyon ve kan sulandırıcı ilaç listesini ekleyin. Cerrahi ve anestezi ekibinin yazılı talimatı olmadan seyahatten önce kan sulandırıcıyı veya diyabet ilacını kesmeyin."
+        ],
+        "bullets": [
+          "Diz veya kalça güncel röntgeni, cerrah isterse tercihen ayakta",
+          "MR veya tomografi raporları ve görüntü diskleri, ekrandan çekilmiş telefon fotoğrafları değil",
+          "Aynı eklemde veya yakınında kırık, yaralanma ve önceki ameliyat kaydı",
+          "Güncel mevcutsa diyabet tahlilleri, kan sayımı ve böbrek fonksiyonları",
+          "Biliniyorsa metal veya antibiyotik alerjisi bildirimi ile kalp ve akciğer hastalıkları"
+        ]
+      },
+      {
+        "heading": "Protez sonrası refakatçi, ne kadar kalınır ve dönüş sonrası rehabilitasyon",
+        "paragraphs": [
+          "Protez sonrası hastanın, özellikle uygun olmayan konaklamada, kalkmasına, koltuk değneğiyle yürümesine ve ilaçlarını düzenlemesine yardım edecek bir refakatçiye ihtiyacı vardır. Kuruluşun yakınında kalış süresini cerrah ve rehabilitasyon ekibi yaraya, ağrıya, yürüme ve merdiven çıkma yeteneğine göre belirler; dönüşünüzü ameliyattan önce sabit bir tarihe bağlamayın.",
+          "Rehabilitasyon taburculukla bitmez; yazılı bir egzersiz programı ve cerrahın belirlediği bacağa yük verme sınırlarını alın, ülkenizdeki bir fizyoterapistle takip konusunda anlaşın. Acil başvuru gerektiren yara enfeksiyonu veya bacak pıhtısı işaretlerini ve dönüş sonrası dikiş alma ya da röntgen kontrol tarihini sorun."
+        ],
+        "bullets": [
+          "Çok basamağı olmayan ya da güvenilir asansörü olan konaklamada sizinle kalan refakatçi",
+          "Hastaneden taburculuk öncesi boyu ayarlanmış yürüteç veya koltuk değnekleri",
+          "Ev egzersizleri için resimlerle ya da açık anlatımla yazılı rehabilitasyon programı",
+          "Önümüzdeki yılların kontrolleri için saklanan ameliyat raporu ve takılan protez türü"
+        ]
+      }
+    ]
   },
   "neurosurgery": {
     "name": "Beyin ve Sinir Cerrahisi",
@@ -274,9 +510,68 @@
       {
         "q": "Cerrah benim dilimi konuşacak mı?",
         "a": "Dil desteği hastaneye göre değişir. Vakanız için hangi iletişim desteğinin mevcut olduğunu size dürüstçe bildiririz."
+      },
+      {
+        "a": "Maliyet MR diski görülmeden, fıtık seviyesi, sinir basısının derecesi ve durumunuzun sınırlı çıkarılma mı sabitleme mi gerektirdiği bilinmeden belirlenemez. MR'ı ve güç ile duyu muayene raporunu gönderin; kapsanan yatış ve rehabilitasyonu gösteren kuruluştan yazılı teklif isteyin.",
+        "q": "Yakınımda sinire basan bel fıtığı var, Türkiye'de ameliyat ne kadara mal olur?"
+      },
+      {
+        "a": "Diskin kendisi rapordan daha önemlidir; çünkü beyin cerrahı görüntü kesitlerini okur ve ameliyat ya da koruyucu tedavi önermeden önce klinik muayenenizle karşılaştırır. En güncel MR'ı eski incelemelerle gönderin, ekrandan telefonla çekilmiş görüntüye dayanmayın.",
+        "q": "İkinci görüş için MR raporu yeterli mi, diskin kendisi şart mı?"
+      },
+      {
+        "a": "Kalış süresine ve araç kullanma tarihine cerrah, ameliyat türüne, yaraya, bacak gücüne ve kullandığınız ağrı kesicilere göre karar verir. Dönüş rezervasyonundan önce oturma, ağırlık kaldırma ve yürüme hakkında yazılı talimat alın; durumunuzu başka bir hastanın kalış süresiyle ölçmeyin.",
+        "q": "Fıtık ameliyatı sonrası ne kadar kalınır, dönüşte araç kullanılabilir mi?"
+      },
+      {
+        "a": "Uyuşma tek başına aciliyeti belirlemez; cerrah el gücünü, yürümeyi, idrar kontrolünü ve MR görüntülerini birlikte değerlendirir. Artan güçsüzlük, elden eşya düşürme veya yürüme bozukluğu ise seyahat düzeni beklemek değil, en yakın acilde acil değerlendirme gerektirir.",
+        "q": "Yakınımda boyun fıtığı ve elinde uyuşma var, ameliyat acil mi?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de bel fıtığı ameliyatı maliyeti neye göre belirlenir?",
+        "paragraphs": [
+          "Bel fıtığı ameliyatı yalnızca fıtık sözüyle tekliflendirilmez; omur seviyesi, sinir basısı, bacakta güçsüzlük veya omurga kanal darlığı varlığı işlemi sınırlı fıtık çıkarılmasından omur sabitlemeye değiştirebilir. Beyin veya omurilik tümörü cerrahileri de değerlendirme, yatış ve yoğun bakım açısından tamamen farklıdır.",
+          "MR incelendikten sonra önerilen işlemi, kuruluşu ve kapsanan yatış ile yoğun bakım günlerini adlandıran yazılı bir teklif isteyin. MR görüntülerinin kendisi görülmeden verilen nihai rakam eksik bir tekliftir; ek görüntüleme, rehabilitasyon ya da ekip ameliyat sonrası gerekli görürse daha uzun yatış maliyetini sorun."
+        ],
+        "bullets": [
+          "Önerilen işlem türü: bel veya boyun fıtığı, omur sabitleme ya da beyin ve omurilik cerrahisi",
+          "Yinelenebilecek görüntüleme, örneğin güncel MR veya sabitleme planlaması için gerekirse tomografi",
+          "Kapsanan yoğun bakım ve yatış günleri, özellikle beyin cerrahilerinde",
+          "Sabitleme planının parçasıysa vidalar, kafesler veya implantlar, teklifte yazılı olarak",
+          "Ameliyat sonrası rehabilitasyon seansları ile komplikasyon ve yeniden yatış politikası"
+        ]
+      },
+      {
+        "heading": "Beyin ve sinir cerrahisi değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Beyin cerrahı yalnızca raporunu değil, MR diskinin tamamını isteyebilir; çünkü fıtığın sinire bası yönü görüntülerden kesit kesit okunur. Önceki her sinir ve kas testini veya tomografiyi gönderin; ağrının, uyuşmanın veya güçsüzlüğün ne zaman başladığını ve idrar veya dışkı kontrolünün değişip değişmediğini yazın, bunlar değerlendirmenin önceliğini değiştiren işaretlerdir.",
+          "İlaç listenizi, özellikle kan sulandırıcıları, epilepsi ve diyabet ilaçlarını, bel, boyun veya başta önceki ameliyat kaydını ekleyin. Beyin tümörlerinde örnek alındıysa patoloji raporlarını ve önceki ışın veya tedavi raporlarını gönderin; ani güçsüzlük veya bilinç bozukluğunda yurt dışından yanıt bekleyerek yerel acili geciktirmeyin."
+        ],
+        "bullets": [
+          "MR diski ve raporu, tercihen karşılaştırma için eski incelemelerle birlikte en güncel inceleme",
+          "Yapılmışsa sinir ve kas testi ile hekiminizdeki güç ve duyu muayene raporları",
+          "Varsa omur tomografisi, özellikle sabitleme veya eski kırık araştırılırken",
+          "Güncel kan, diyabet ve böbrek fonksiyon tahlilleri ile eksiksiz ilaç listesi",
+          "Beyin veya omurilik tümörü vakalarında önceki patoloji veya ışın raporları"
+        ]
+      },
+      {
+        "heading": "Beyin ve sinir cerrahisi sonrası refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Sinir cerrahisi hastasının refakatçisi gözlemde ortaktır; uyanıklığa, uzuv hareketine, yaraya ve ilaç saatlerine dikkat eder, taburculuk talimatlarının bir kopyasını saklar. Kalış süresi kuruluşun değerlendirmesine ve cerrahi türüne bağlıdır; sınırlı fıtık beyin cerrahisinden farklıdır, cerrahın izni ve yara kontrolünden önce dönüş uçuşu rezervasyonu yapmayın.",
+          "Dönüşten sonra ameliyat raporunu ve yapılmışsa sonrası görüntüleri taşıyan yerel bir nörolog veya beyin cerrahıyla takip edin. Seyahatten önce oturma, ağırlık kaldırma ve araç kullanma sınırlarını, güçsüzlük veya uyuşma kalırsa rehabilitasyon programını ve yaradan sıvı sızıntısı, ateş veya yeni güçsüzlük gibi acil işaretleri sorun."
+        ],
+        "bullets": [
+          "Taburculuk talimatlarını bilen ve bilinç veya harekette değişiklikte acil yardım isteyebilen refakatçi",
+          "Taburculuk sonrası ilk kontrol döneminde kuruluşa yakın konaklama",
+          "Omur seviyesinin veya cerrahi yerinin kesin belgelendiği ameliyat raporu",
+          "Cerrah önerirse yazılı rehabilitasyon planı ve belirlenmişse takip görüntüleme tarihi"
+        ]
+      }
+    ]
   },
   "urology-prostate": {
     "name": "Üroloji ve Prostat Sağlığı",
@@ -339,9 +634,68 @@
       {
         "q": "İyi huylu büyüme ile prostat kanseri aynı şey midir?",
         "a": "Hayır. İyi huylu büyüme Fransa'da yaklaşık 5 milyon erkeği etkiliyor; kaynak 2024 tarihli Fransa Yüksek Sağlık Otoritesidir. Prostat kanseri ise 2023 yılında tahmini 59.885 yeni vakaya ulaştı; kaynak Ulusal Kanser Enstitüsüdür. HEALIX MEDICAL iletişimi koordine eder; tanı ve tedavi seçimi üroloğa aittir."
+      },
+      {
+        "a": "Maliyet prostat büyüklüğü, PSA tahlilleri ve böbrek fonksiyonları bilinmeden, lazerin ürologun muayene sonrası önerdiği seçenek olup olmadığı anlaşılmadan belirlenemez. Ultrasonu ve kalan idrar ölçümünü gönderin; kapsanan yatışı, sondayı ve patolojiyi gösteren yazılı bir teklif isteyin.",
+        "q": "Yakınımda prostat büyümesi ve zor işeme var, Türkiye'de lazer ameliyatı ne kadara mal olur?"
+      },
+      {
+        "a": "Teklif biyopsi raporuna, tümör evresine, ameliyat öncesi gereken görüntülemeye ve önerilen çıkarma türüne bağlıdır. Kuruluşun teklifinde evreleme tetkiklerini ameliyattan, yatıştan ve patolojiden ayırmasını isteyin; dosyanız incelenmeden nihai rakam kabul etmeyin.",
+        "q": "Prostat kanseri çıkarılma maliyeti ne kadar, evreleme tetkiklerini kapsar mı?"
+      },
+      {
+        "a": "Sonda süresini cerrah ameliyat türüne, idrarın berraklığına ve kanamanın dengelenmesine göre belirler; onunla seyahat rezervasyon düzeni değil tıbbi karardır. Bakımı ve çıkarılma tarihi hakkında yazılı talimat alın, ekip dönüşe izin verene kadar kuruluşun yakınında kalın.",
+        "q": "Prostat ameliyatı sonrası sonda ne kadar kalır, onunla seyahat edilebilir mi?"
+      },
+      {
+        "a": "PSA yüksekliği tek başına kanseri teşhis etmez; iyi huylu büyüme, iltihap veya idrar yolu işlemleri sonrası yükselebilir. Ürolog değeri yaş, muayene, prostat büyüklüğü ve tahlilin yinelenmesiyle yorumlar; her sonuçtan önce MR veya biyopsi isteyebilir.",
+        "q": "Yakınımın PSA tahlili yüksek, bu kesin prostat kanseri demek mi?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de prostat ameliyatı maliyeti neye göre belirlenir?",
+        "paragraphs": [
+          "Prostat ameliyatı tek işlem değildir; iyi huylu büyümenin lazer veya endoskopla çıkarılması prostat kanserinin çıkarılmasından farklıdır, ikisi de taş kırma veya mesane cerrahisinden farklıdır. Teklif prostat büyüklüğüne, biyopsi sonuçlarına ve varsa tümör evresine, ekibin karar öncesi görüntüleme veya ek tahlillere ihtiyaç duyup duymadığına göre değişir.",
+          "İşlemi, kuruluşu ve kapsanan yatış günleri ile idrar sondasını adlandıran yazılı bir teklif isteyin. PSA tahlili ve biyopsi raporu veya ultrason görülmeden verilen nihai rakam eksik bir tekliftir; ameliyat sonrası patoloji, ilk takip ve taburculuk ilaçları maliyetini sorun."
+        ],
+        "bullets": [
+          "İşlem türü: iyi huylu büyüme için lazer veya endoskop, kökten çıkarma ya da taş ve mesane işlemi",
+          "Yinelenebilecek ameliyat öncesi tetkikler, örneğin kan ve idrar tahlilleri ile kalp değerlendirmesi",
+          "Kapsanan yatış günleri, sonda süresi ve çıkarılma kontrolü",
+          "Çıkarılan dokunun patoloji raporu teklife dahil mi",
+          "İdrar tıkanması, kanama veya daha uzun yatış politikası ile kapsanan taburculuk ilaçları"
+        ]
+      },
+      {
+        "heading": "Üroloji ve prostat değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Ürolog yalnızca son değeri değil, tarihleriyle PSA tahlilleri dizisini, ultrason raporu, prostat büyüklüğü ve ölçüldüyse işeme sonrası kalan idrar miktarıyla birlikte isteyebilir. Varsa idrar tahlili ve kültürünü, idrar tıkanması, sonda, yinelenen enfeksiyon veya idrarda kan kaydını gönderin.",
+          "Kanser kuşkunda prostat biyopsi raporunun tamamını ve yapılmışsa prostat MR'ını, kemik veya karın görüntüleme raporlarını gönderin. Prostat ilaçlarını, kan sulandırıcıları, diyabet ve tansiyon ilaçlarını yazın; tedavi ekibinin yazılı emri olmadan endoskop veya biyopsi öncesi kan sulandırıcıyı kesmeyin."
+        ],
+        "bullets": [
+          "Ardışık PSA tahlilleri ile yapılmışsa prostat biyopsi raporları ve MR'ı",
+          "Prostat, böbrekler ve mesane ultrasonu ile kalan idrar ölçümü",
+          "İdrar tahlili ve kültürü, böbrek fonksiyonları ve güncel kan sayımı tahlilleri",
+          "Varsa taş veya önceki üroloji ameliyat raporları ile tomografi görüntü diskleri",
+          "Özellikle prostat büyümesi ilaçları ve kan sulandırıcılar olmak üzere eksiksiz ilaç listesi"
+        ]
+      },
+      {
+        "heading": "Prostat cerrahisi sonrası refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Hastanın ilk günlerde idrar sondası ve toplama torbasıyla yardım edecek, ekibin yazdığı sıvı içme talimatlarını ve idrar rengini gözleme düzenini bilen bir refakatçiye ihtiyacı vardır. Kalış süresi kuruluşun değerlendirmesine, işlem türüne, kanamanın dengelenmesine ve sondanın çıkarılmasına bağlıdır; hekim kontrol tarihinizi belirlemeden dönüş rezervasyonu yapmayın.",
+          "Dönüşten sonra hekimin çizelgesine göre PSA tahlilini takip edin; patoloji ve ameliyat raporunu ülkenizdeki ürolog için saklayın. Seyahatten önce ağırlık kaldırma, cinsel ilişki ve araç kullanma sınırlarını, idrar tıkanması, ateş veya idrarda kan pıhtısı hâlinde ne yapacağınızı sorun; bunlar durumunuza yazılan talimatlardır, başka hastadan aktarılmaz."
+        ],
+        "bullets": [
+          "Sonda sizinle kalırsa taburculuk öncesi hemşireden sonda bakımını öğrenen refakatçi",
+          "Sonda çıkarılma tarihine ve ilk kontrole kadar kuruluşa yakın konaklama",
+          "Taburculuk ilaç listesiyle saklanan ameliyat ve patoloji raporu",
+          "İzlemenin kesilmemesi için seyahatten önce anlaşılmış yerel PSA takip tarihi"
+        ]
+      }
+    ]
   },
   "endocrinology": {
     "name": "Endokrinoloji",
@@ -404,9 +758,68 @@
       {
         "q": "Diyabeti olan Fransızca konuşan bir hasta hangi belgeleri hazırlamalı?",
         "a": "Son laboratuvar sonuçlarınızı, güncel HbA1c değerinizi ve kullandığınız tedavilerin listesini hazırlayın. Fransa'da 2024 yılında 4.471.900 kişi diyabet tedavisi gördü; kaynak Fransa Sağlık Sigortasıdır. HEALIX MEDICAL iletişimi koordine eder; sonuçların yorumlanması ve tedavi kararları tıbbi ekibe aittir."
+      },
+      {
+        "a": "Maliyet değerlendirmenizin ihtiyaç duyduğu tahliller ve görüntüleme bilinmeden belirlenemez; şeker düzenleme görüşmesi daha geniş bir hormon nedeni araştırmasından farklıdır. Ardışık HbA1c'yi, ölçüm kaydınızı ve ilaç listenizi gönderin; kapsanan tahlilleri ve sonuç incelemesini gösteren yazılı bir teklif isteyin.",
+        "q": "Yakınımda düzenlenemeyen diyabet var, Türkiye'de endokrin hekimi görüşmesi ne kadara mal olur?"
+      },
+      {
+        "a": "Doz düzenlemesi ardışık ölçümlere ve tahlil sonuçlarına dayanır; ekip durumunuza göre günler sonra kontrol ziyareti ya da ülkenizden göndereceğiniz ölçümlerin takibini isteyebilir. Kalış süresini endokrin hekimi ölçüm kaydınızı ve ilaçlarınızı gördükten sonra belirler; planını yazmadan kesin dönüş rezervasyonu yapmayın.",
+        "q": "Şeker dozlarını düzenlemek için Türkiye'de ne kadar kalınır, tek ziyaret yeterli mi?"
+      },
+      {
+        "a": "HbA1c genellikle tedavi değişikliğinin etkisinin ortalama şekerde görünmesine yetecek bir süre sonra yinelenir; hekiminiz tarihi durumunuza ve günlük ölçümlerinize göre belirler. Şeker düşmesi veya şiddetli yükselmesi yinelenirse yalnızca HbA1c'yi beklemeyin, o durumda hekiminizle hemen iletişime geçin.",
+        "q": "Tedaviyi değiştirdikten sonra HbA1c ne zaman yinelenir?"
+      },
+      {
+        "a": "İnsülini kendiniz bırakmayın; azaltılması veya kesilmesi kararı diyabet türüne, pankreas işlevine, ölçümlerinize ve diğer ilaçlarınıza bağlıdır. Endokrin hekimi bunu tahliller ve ölçüm kaydıyla değerlendirir; durumunuz için güvenli görürse planı yakın gözetimle kademeli değiştirebilir.",
+        "q": "Yakınım insülini bırakmak istiyor, değerlendirme sonrası bu mümkün mü?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de diyabet ve endokrinoloji değerlendirmesi maliyeti neye göre belirlenir?",
+        "paragraphs": [
+          "Endokrinoloji değerlendirmesi tek rakamla tekliflendirilmez; diyabet düzenleme görüşmesi tiroid, hipofiz veya böbrek üstü bezi değerlendirmesinden farklıdır, ikisi de bez cerrahisiyle bitebilecek plandan farklıdır. Teklif hormon tahlillerinin ve gereken görüntülemenin sayısına, ekibin aşamalı yapılan uyarı veya baskılama testlerine ihtiyaç duyup duymadığına göre değişir.",
+          "Görüşmeyi, kapsanan tahlilleri ve görüntülemeyi, sonuçların incelenmesini gösteren yazılı bir teklif isteyin. Önceki tahlilleriniz ve ilaç listeniz görülmeden verilen nihai rakam eksik bir tekliftir; planın doz düzenleme takip ziyaretini kapsayıp kapsamadığını ya da ayrı hesaplandığını, sonuçların dönüşünüz sonrası size nasıl gönderileceğini sorun."
+        ],
+        "bullets": [
+          "Değerlendirme türü: diyabet, tiroid, hipofiz, böbrek üstü bezi veya başka hormon bozukluğu",
+          "Kapsanan hormon tahlilleri ve görüntüleme, hekim isterse uyarı testleri",
+          "Tahlil sonuçlarının incelenmesi ve ilaç düzenlemesi, teklife dahil mi ayrı ziyaret mi",
+          "Ekip önerirse şeker ölçüm cihazları veya sensörler, dahil mi ayrı mı alınır",
+          "Dönüş sonrası uzaktan veya yerel takip planı ile teklifin ilaçlardan kapsam dışı bıraktıkları"
+        ]
+      },
+      {
+        "heading": "Endokrin ve diyabet değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Endokrin hekimi ardışık HbA1c tahlillerini ve günlük şeker ölçüm kaydını, böbrek fonksiyonları, kan yağları, idrarda albümin tahlili ve yapılmışsa göz dibi muayene raporuyla isteyebilir. Dozları ve saatleriyle diyabet ilaçları ve insülin listesini, olduysa şeker düşmesi nöbetleri kaydını gönderin; seyahate hazırlık olsun diye doz değiştirmeyin.",
+          "Tiroid, hipofiz veya böbrek üstü bezi bozukluklarında tarihleriyle önceki hormon tahlillerini, varsa ultrason veya MR'ı, bez cerrahisi veya radyoaktif iyot tedavi raporlarını gönderin. Kilonuzu ve değişimini, kullandıysanız kortizon ilaçlarını yazın; çünkü bunlar birçok hormon tahlilinin yorumunu etkiler."
+        ],
+        "bullets": [
+          "Ardışık HbA1c ile kullandıysanız ev ölçüm veya şeker sensörü kaydı",
+          "Varsa böbrek fonksiyonları, kan yağları, idrar albümini, göz dibi ve diyabetik ayak muayenesi",
+          "Tarihe göre sıralanmış önceki tiroid, hipofiz veya böbrek üstü bezi hormon tahlilleri",
+          "Yapılmışsa tiroid ultrasonu veya hipofiz MR'ı ve görüntü diskleri",
+          "Varsa kortizon, takviyeler ve kilo verme ilaçlarını içeren eksiksiz ilaç listesi"
+        ]
+      },
+      {
+        "heading": "Endokrin değerlendirmesinde refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Birçok endokrin değerlendirmesi hastane yatışıyla değil aralıklı ziyaretlerle yapılır; ancak bazı hormon testleri sabah katılımı veya aşamalar gerektirir, ekip kalış sürenizi tahlillerinizi gördükten sonra belirler. Refakatçi, özellikle insülin ve yemek saatlerinin değişmesiyle, seyahat sırasında diyabet hastasına ilaç ve ölçüm saatlerini düzenlemekte yardım eder.",
+          "Dönüşten sonra ilaç planını ve tahlilleri yineleme tarihlerini taşıyan ülkenizdeki bir endokrin veya iç hastalıkları hekimiyle takip edin; çünkü şeker veya tiroid hormonu doz düzenlemesi tek ziyarete değil ardışık sonuçlara dayanır. Seyahatten önce iletişimi gerektiren şeker ölçüm sınırlarını ve uzaktan takipte anlaşılırsa ölçümlerinizi ekibe nasıl göndereceğinizi sorun."
+        ],
+        "bullets": [
+          "Seyahat ve yemek çizelgesi değiştiğinde insülin ve ilaç saatlerini bilen refakatçi",
+          "Kontrol edilen bagajda değil uçak kabininde ilaç ve şeker ölçüm çantası",
+          "Dönüş sonrası ilaç dozları ve tahlilleri yineleme tarihleriyle yazılı plan",
+          "Takip planını devralması ve dozları düzenlemesi için anlaşılmış yerel hekim"
+        ]
+      }
+    ]
   },
   "gastroenterology": {
     "name": "Gastroenteroloji",
@@ -456,9 +869,68 @@
       {
         "q": "Sevk belgesi gerekiyor mu?",
         "a": "Gereklilikler hastaneye göre değişir. Koordinasyon sırasında sağlık kuruluşunun ne istediğini netleştiririz."
+      },
+      {
+        "a": "Maliyet gastroenteroloji hekiminin gerçekten mide endoskopisi isteyip istemeyeceği, biyopsi, patoloji ve anesteziyi kapsayıp kapsamayacağı bilinmeden belirlenemez. Bakteri testlerini, önceki tedavilerinizi ve kan tahlillerini gönderin; işlemi sonuç incelemesinden ayıran yazılı bir teklif isteyin.",
+        "q": "Yakınımda mide yanması ve mide bakterisi var, Türkiye'de endoskopi ne kadara mal olur?"
+      },
+      {
+        "a": "Dışkıda kan, gastroenteroloji hekiminin yaşınız, kan sayımınız ve aile öykünüzle değerlendirdiği bir işarettir; yalnızca dışkı tahliliyle yetinmek yerine kaynağı bilmek için kolonoskopi isteyebilir. Bol kanama veya baş dönmesinde acil yerel değerlendirmeyi geciktirmeyin; bu seyahat düzeni değil acil durumdur.",
+        "q": "Dışkıda kan varsa kolonoskopi gerekir mi, tahlil yeterli mi?"
+      },
+      {
+        "a": "Kalış süresine ve seyahat uygunluğuna hekim, polibin büyüklüğüne, çıkarılma biçimine, kanama riskine ve kullandığınız kan sulandırıcı ilaçlara göre karar verir. Yemek, etkinlik ve kanama işaretleri hakkında yazılı talimat alın; ekip dönüşe izin verene kadar kuruluşun yakınında kalın.",
+        "q": "Kolonoskopi ve polip çıkarılması sonrası ne kadar kalınır, hemen seyahat edilebilir mi?"
+      },
+      {
+        "a": "Huzursuz bağırsak, belirtilere ve alarm işaretlerine göre organik nedenler dışlandıktan sonra teşhis edilir; tedavisi genellikle beslenme ve ilaç planı ile evinize yakın uzun takiptir. Tablo kilo kaybı, kan veya kansızlıkla karışırsa uzman görüşü yararlı olabilir; o durumda seyahat kararından önce önceki endoskopiler ve tahliller gönderilir.",
+        "q": "Yakınımda huzursuz bağırsak var, Türkiye'ye seyahat tedavide fark yaratır mı?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de endoskopi ve gastroenteroloji tedavisi maliyeti neye göre belirlenir?",
+        "paragraphs": [
+          "Mide endoskopisi kolonoskopi gibi tekliflendirilmez; biyopsi, polip çıkarılması veya varis bağlanması eklenmesi işlemi ve teklifi değiştirir. Karaciğer, pankreas veya iltihaplı bağırsak hastalığı değerlendirmesi de farklıdır; çünkü tahliller, görüntüleme ve ilaç takibi planın özü olabilir, yalnızca endoskopi değil.",
+          "İşlemi ve kuruluşu adlandıran, kapsanan anestezi, biyopsiler ve patolojiyi gösteren yazılı bir teklif isteyin. Önceki endoskopi raporları ve tahliller incelenmeden verilen nihai rakam eksik bir tekliftir; tedavi edici işlem sonrası ekip gerekli görürse bir gece yatış maliyetini ve patoloji çıktıktan sonra sonuç incelemesini sorun."
+        ],
+        "bullets": [
+          "İşlem türü: mide endoskopisi veya kolonoskopi, gerekirse biyopsi, polip çıkarılması veya varis bağlanması",
+          "Kapsanan anestezi veya sakinleştirme, kolonoskopi ise bağırsak hazırlığı ve ilaçları",
+          "İşlem öncesi yinelenebilecek kan ve dışkı tahlilleri ile görüntüleme",
+          "Biyopsilerin patoloji raporu ve sonuç incelemesi, dahil mi ayrı mı",
+          "Tedavi edici işlem sonrası yatış ile komplikasyon veya endoskopiyi yineleme politikası"
+        ]
+      },
+      {
+        "heading": "Gastroenteroloji değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Gastroenteroloji hekimi önceki endoskopi raporlarının tamamını görüntüleri ve biyopsi sonuçlarıyla isteyebilir, hafızanızdan bir özet değil. Kan sayımı, demir ve karaciğer fonksiyon tahlillerini, yapılmışsa mide bakterisi testlerini ve önceki tedavisini, hekiminizin belgelediği hâliyle kanama, kilo kaybı veya yutma güçlüğü kaydını gönderin.",
+          "Karaciğer hastalıklarında virüs tahlillerini, ultrasonu ve varsa karaciğer fibroz ölçümünü gönderin; iltihaplı bağırsak hastalığında endoskopi ve biyopsi raporlarını, önceki bağışıklık ilaçlarını gönderin. Kan sulandırıcıları ve diyabet ilaçlarını kesin yazın; çünkü endoskopi hazırlığı ve bazı ilaçları kesme zamanlaması tedavi ekibinin kararıdır."
+        ],
+        "bullets": [
+          "Önceki mide endoskopisi veya kolonoskopi raporları ile biyopsi ve patoloji sonuçları",
+          "Varsa güncel kan, demir, karaciğer ve pankreas fonksiyon tahlilleri",
+          "Mide bakterisi testleri, önceki tedavileri ve yapılmışsa yok edilmesinin teyidi",
+          "Varsa karın görüntülemesi, MR veya ultrason ile görüntü diskleri",
+          "Özellikle kan sulandırıcılar, mide asidi ve diyabet ilaçları olmak üzere eksiksiz ilaç listesi"
+        ]
+      },
+      {
+        "heading": "Gastroenteroloji endoskopisi sonrası refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Anestezili endoskopi sonrası hastanın konaklamaya eşlik edecek bir refakatçiye ihtiyacı vardır; çünkü araç kullanma ve önemli kararlar anestezi ekibinin talimatına göre ertelenir. Kalış süresi kuruluşun değerlendirmesine ve işlem türüne bağlıdır; tanısal işlem için bir gün yeterli olabilirken tedavi edici işlem veya kanama hekimin belirlediği daha uzun gözetim gerektirir.",
+          "Dönüşten sonra patoloji sonucunu ülkenizdeki bir gastroenteroloji hekimiyle takip edin; endoskopi raporunu, görüntülerini ve ilaç planını saklayın. Seyahatten önce önerilirse gözetim endoskopisini yineleme tarihini ve işlem sonrası kanlı kusma, siyah dışkı veya şiddetli karın ağrısı gibi acil gerektiren işaretleri sorun."
+        ],
+        "bullets": [
+          "Anestezi sonrası size eşlik etmek ve talimatları almak için endoskopi günü hazır refakatçi",
+          "Tedavi edici işlem sonrası ilk gece kuruluşa yakın konaklama",
+          "Yazılı ilaç planıyla saklanan endoskopi ve patoloji raporu",
+          "Sonuçları incelemek ve gerektiğinde tedaviyi değiştirmek için yerel takip tarihi"
+        ]
+      }
+    ]
   },
   "oncology": {
     "name": "Onkoloji",
@@ -508,9 +980,68 @@
       {
         "q": "Patoloji raporları nasıl paylaşılır?",
         "a": "Asla web sitesi formu üzerinden değil; yalnızca onayınız sonrasında ve kimlerin erişeceği açıklandıktan sonra ayrı bir güvenli kanal üzerinden paylaşılır."
+      },
+      {
+        "a": "Seanslar patoloji raporu, tümör evresi ve önerilen tedavi protokolü incelenmeden hesaplanamaz; çünkü ilaçlar, aşama sayısı ve eşlik eden tetkikler vakadan vakaya değişir. Kuruluşun her aşamanın neleri kapsadığını gösteren yazılı planını isteyin; dosyanız incelenmeden verilen nihai rakama dayanmayın.",
+        "q": "Yakınımda tümör var, kemoterapi gerektiği söylendi, Türkiye'de seanslar ne kadara mal olur?"
+      },
+      {
+        "a": "Eksiksiz rapor ve varsa boyama sonuçlarıyla başlayın; ekip planı onaylamadan önce yeniden okumak için örnek lamlarını veya bloğunu isteyebilir. Kuruluşun ambalaj ve teslim alacak yer hakkında yazılı talimatı olmadan kendiniz örnek göndermeyin ki önemli tanı malzemesi kaybolmasın.",
+        "q": "Tümör örneğinin kendisini Türkiye'ye göndermek gerekir mi, patoloji raporu yeterli mi?"
+      },
+      {
+        "a": "Aşamaların Türkiye ile ülkeniz arasında bölünmesi onkoloji ekibinin, protokole, ilaçların bulunmasına ve evinize yakın takibe göre kararıdır. Ekip seansların yerel tamamlanmasını onaylarsa dozlar ve her seans öncesi gereken tahlillerle yazılı bir protokol alın; ilk aşamaya başlamadan önce yerel hekiminizle anlaşın.",
+        "q": "Kemoterapiye Türkiye'de başlanırsa ne kadar kalınır, ülkenizde tamamlanabilir mi?"
+      },
+      {
+        "a": "Önceki tedavi kaydınızın tamamını dozları, tarihleri ve tedavi öncesi ve sonrası görüntüleme sonuçlarıyla gönderirseniz sıfırdan başlamaz. Ekip aldıklarınızı, tümörün yanıtını ve kan, kalp ve böbreklere etkilerini inceler; sonra kısa bir anlatıma değil dosyanıza dayanan sonraki adımı veya ikinci görüşü önerir.",
+        "q": "Yakınım daha önce kemoterapi aldı, Türkiye'deki ekip sıfırdan mı başlar?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de onkoloji tedavisi maliyeti neye göre belirlenir, tedavi planından önce ne belirler?",
+        "paragraphs": [
+          "Onkoloji tedavisinin maliyeti yalnızca tanı adından hesaplanmaz; tümörün evresi, doku türü ve moleküler test sonuçları planı cerrahi, kemoterapi, ışın tedavisi veya bunların birleşimi arasında değiştirebilir. Bu yüzden patoloji raporu ve görüntüleme incelenmeden ciddi bir teklif çıkmaz; ekip her protokolü adlandırmadan önce örneğin yeniden okunmasına veya ek tetkiklere ihtiyaç duyabilir.",
+          "Kuruluştan amacı, adımları ve teklifin seanslar, tetkikler ve yatıştan neleri kapsadığını, ilaçlar veya sonraki seanslardan neleri kapsamadığını gösteren yazılı bir tedavi planı isteyin. Patoloji ve örnek görülmeden sunulan her nihai rakam eksik bir tekliftir; plan yeni sonuçlardan sonra değişirse teklifin nasıl yeniden hesaplanacağını sorun."
+        ],
+        "bullets": [
+          "Önerilen tedavi türü ve aşama sayısı, cerrahi veya ışının teklife dahil mi ayrı mı olduğu",
+          "Yinelenebilecek evreleme tetkikleri, örneğin tomografi veya PET görüntülemesi ile kan tahlilleri",
+          "Ekip isterse patoloji lamlarının yeniden okunması ile moleküler veya bağışıklık testleri",
+          "Seanslar içindeki kemoterapi veya hedefli tedavi ilaçları ile varsa taburculuk sonrası ilaçlar",
+          "Konaklama, refakatçi ve tahlillere göre seans erteleme veya protokol değiştirme politikası"
+        ]
+      },
+      {
+        "heading": "Onkoloji değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Dosyanın kalbi, örneğin alındığı yer ve tarihle birlikte patoloji raporunun tamamıdır; ekip planı kurmadan önce laboratuvarında yeniden okumak için örnek lamlarını veya parafin bloğunu isteyebilir. Tomografi, MR veya PET görüntüleme raporlarını görüntü diskleriyle ekleyin; çünkü tümörün yazılı rapordaki anlatımı cerrah veya ışın hekimi için her zaman yeterli değildir.",
+          "Kemoterapi veya ışın seansları ya da ameliyatlar gibi önceki her tedavinin dozları ve tarihleriyle kaydını, son kan sayımını, karaciğer ve böbrek fonksiyonlarını ekleyin. Kilonuzu, boyunuzu, güncel ilaçlarınızı ve alerjinizi yazın; asıl raporların yerine hafızanızdan bir özet göndermeyin."
+        ],
+        "bullets": [
+          "Yapılmışsa bağışıklık boyama veya moleküler sonuçlarla patoloji ve örnek raporu",
+          "Tümörün değişimini takip etmek için eskiden yeniye sıralanmış görüntüleme diskleri ve raporları",
+          "Tarihleri ve dozlarıyla önceki ameliyat, kemoterapi ve ışın tedavisi özeti",
+          "Önceki tedavi etkilemişse güncel kan tahlilleri ile kalp raporları",
+          "Bazılarının onkoloji tedavisiyle etkileşmesi nedeniyle kullandığınız ilaç ve takviye listesi"
+        ]
+      },
+      {
+        "heading": "Onkoloji tedavisi sırasında refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Onkoloji tedavisi zorunlu olarak tek ziyaret değil aşamalar yolculuğudur; ekip bir aşamaya Türkiye'de başlayıp diğerini evinize yakın takip etmeye ya da tersine, protokole ve durumunuza göre karar verebilir. Refakatçi özellikle seans günlerinde ve cerrahi sonrasında önemlidir; kalış süresi kuruluşun değerlendirmesine ve her seans öncesi kan tahlili sonuçlarına bağlıdır, konaklama ve rezervasyonları uzatılabilir yapın.",
+          "Dönüşten önce seans, tahlil ve değerlendirme görüntüleme tarihleriyle yazılı bir plan ile ülkenizdeki onkoloji hekimine teslim etmek üzere ilaç adları ve dozlarıyla kemoterapi protokolünün bir kopyasını isteyin. İki ekip arasındaki eşgüdüm sizi tetkik yinelemesinden veya tedavi kesintisinden korur; kemoterapi sonrası bağışıklık düşüklüğünde her ateş, ekibin talimatına göre acil iletişim gerektirir."
+        ],
+        "bullets": [
+          "Seans tarihlerini bilen ve yazılı planın bir kopyasını saklayan refakatçi",
+          "Seanslar sonrası dinlenmeye izin veren ve acil ihtiyaçta kuruluşa yakın konaklama",
+          "Patolojiyi, görüntülemeyi, protokolü ve her aşamanın raporlarını toplayan tek dosya",
+          "Aşamalar arasında takibi devralması için önceden anlaşılmış yerel onkoloji hekimi"
+        ]
+      }
+    ]
   },
   "cardiology": {
     "name": "Kardiyoloji",
@@ -569,9 +1100,68 @@
       {
         "q": "Renal arter stenozunda stent her zaman gerekli midir?",
         "a": "Hayır. Birçok durum ilaç ve izlemle yönetilir; anjiyoplasti veya cerrahi kararı, tam değerlendirmenin ardından kardiyoloji ve nefroloji ekibinindir."
+      },
+      {
+        "a": "Evet, ikinci görüş anjiyo diskinin, ekokardiyografi raporunun ve ilaç listenizin gönderilmesiyle başlar ki kalp ekibi ve kalp cerrahı birlikte incelesin. Ekip koroner baypası destekleyebilir, stent veya ilaç tedavisi önerebilir; nihai karar durumunuz değerlendirildikten sonradır ve ilk hekiminizin görüşü yalnızca dosya göndermekle ortadan kalkmaz.",
+        "q": "Yakınıma anjiyo yapıldı, açık kalp ameliyatı gerektiği söylendi, Türkiye'de ikinci görüş alınabilir mi?"
+      },
+      {
+        "a": "Tutar anjiyo diski izlenmeden, stent sayısı ve yerleri ile kalp kası durumu bilinmeden belirlenemez. Kuruluşun teklifinde yinelenirse tanısal anjiyoyu kapsayıp kapsamadığını, kapsanan stent sayısını, yatış ve yoğun bakım günlerini yazmasını isteyin; çünkü tek kalem farkı bir teklifle diğeri arasındaki karşılaştırmayı değiştirir.",
+        "q": "Kalp stentleri maliyeti ne kadar, bedel tanısal anjiyoyu kapsar mı?"
+      },
+      {
+        "a": "Kalış süresine ve uçuş uygunluğuna kalp cerrahisi ekibi ameliyat sonrası ritme, yaraya, solunuma, kan ve kan sulandırıcı tahlillerine göre karar verir. Başka hastanın deneyimine dayanmayın; dönüş rezervasyonundan önce yazılı seyahat izni ve ilaç planı isteyin.",
+        "q": "Kalp kapağı değişimi sonrası ne kadar kalınır, hemen uçağa binilebilir mi?"
+      },
+      {
+        "a": "Her hasta için tek yanıt yoktur; stentler ile koroner baypas arasındaki seçim damar sayısına, darlık yerlerine, kalp kası durumuna, diyabete ve böbrek fonksiyonlarına bağlıdır. Anjiyo diskini izleyen ve sizi klinik değerlendiren kalp ekibi, her seçeneğin yararlarını ve risklerini özellikle durumunuz için açıklar.",
+        "q": "Yakınımda damar darlığı var, stent mi daha iyi yoksa damar değişimi ameliyatı mı?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de açık kalp ve koroner baypas ameliyatı maliyeti neye göre belirlenir?",
+        "paragraphs": [
+          "Kalp maliyeti sorusu işlemin kendisi bilinmeden yanıtlanamaz; stentli tedavi edici anjiyo koroner baypas gibi değildir, kapak cerrahisi ritim bozukluğu değerlendirmesi gibi değildir. Teklif etkilenen damar sayısına, kalp kası ve kapak durumuna, ekibin karardan önce yeni tanısal anjiyoya veya ek görüntülemeye ihtiyaç duyup duymadığına göre değişir.",
+          "Önerilen işlemi ve kuruluşun adını adlandıran, ekip ücretlerini, yoğun bakımı, yatış günlerini ve planın parçasıysa stentleri veya kapağı ayıran yazılı bir teklif isteyin. Anjiyo diski ve ekokardiyografi raporu görülmeden verilen her nihai rakam eksik bir tekliftir; daha uzun yatış ya da değerlendirme sırasında ihtiyacı ortaya çıkarsa kalp pili maliyetini sorun."
+        ],
+        "bullets": [
+          "İşlem türü: anjiyo ve stentler, koroner baypas, kapaklar ya da kalp ekibinin belirlediği birleşim",
+          "Gerekirse yoğun bakım ve solunum cihazı günleri ile cerrahi sonrası kapsanan yatış süresi",
+          "İşlem içeriyorsa stent sayısı ve türü ya da kapak türü, teklifte yazılı olarak",
+          "Yinelenebilecek ameliyat öncesi tetkikler, örneğin ekokardiyografi, kan tahlilleri, akciğer ve böbrek değerlendirmesi",
+          "Komplikasyon ve yoğun bakıma yeniden yatış politikası ile teklifin taburculuk ilaçları ve takipten kapsam dışı bıraktıkları"
+        ]
+      },
+      {
+        "heading": "Kalp değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Damar vakalarında gönderilecek en önemli şey yalnızca kâğıt rapor değil, tanısal anjiyo diskinin kendisidir; çünkü kalp ekibi ve kalp cerrahı görüntüleri izlerken farklı bir ikinci görüş kurabilir. Ekip ayrıca kalp kası verimliliğini ve kapak durumunu ölçmek için ekokardiyografi raporunu, EKG'yi, son diyabet, böbrek, yağ ve kan sayımı tahlillerini isteyebilir.",
+          "İlaç listenizi kesin yazın, özellikle kan sulandırıcıları, tansiyon ve diyabet ilaçlarını; önceki her stenti, tarihini ve biliyorsanız takan hastanenin adını belirtin. Yazılı tıbbi emir olmadan seyahate veya anjiyoya hazırlık olsun diye kan sulandırıcıyı kesmeyin; çünkü kesme zamanlaması ilaca ve işleme göre değişir."
+        ],
+        "bullets": [
+          "Tanısal anjiyo diski ve raporu ile varsa önceki stent veya baypas raporları",
+          "Ekokardiyografi raporu, EKG ve ritim bozukluğu için yapılmışsa Holter cihazı",
+          "Kapak raporları ve ölçümleri ile her koroner damar tomografi görüntülemesi",
+          "Hekiminizin kaydettiği hâliyle göğüs ağrısı, nefes darlığı ve yürüme yeteneği özeti, abartmadan veya gizlemeden",
+          "Diyabet, böbrek yetmezliği ve astım gibi eşlik eden hastalıklar ile daha önce olduysa görüntüleme boyası alerjisi"
+        ]
+      },
+      {
+        "heading": "Kalp işlemleri sonrası refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Baypas veya kapak hastasının taburculuk sonrası yakınında kalacak, kademeli yürümeye, ilaçlara ve yara kontrolüne yardım edecek bir refakatçiye ihtiyacı vardır; anjiyo hastasının kalışı ise ekibin kararına göre daha kısa olabilir. İki durumda da süre kuruluşun değerlendirmesine, ritim ve tansiyon dengesine, tahlil sonuçlarına bağlıdır; ekip uçuşa izin vermeden kesin dönüş rezervasyonu yapmayın.",
+          "Dönüşten sonra ameliyat veya anjiyo raporunu ve ilaç listesini, özellikle kan sulandırıcıları, kolesterol ve tansiyon ilaçlarını taşıyan ülkenizdeki bir kalp hekimiyle takip edin. Seyahatten önce ekipte ağırlık kaldırma, araç kullanma ve işe dönüş sınırlarını, yeni göğüs ağrısı veya şiddetli nefes darlığı gibi hemen acil gerektiren işaretleri sorun."
+        ],
+        "bullets": [
+          "Yoğun bakım dönemi ve taburculuk sonrası ilk kontroller boyunca kalabilen refakatçi",
+          "Cerrahi sonrası merdiven çıkmak yorucuysa asansörlü, kuruluşa yakın konaklama",
+          "Stent yerlerinin veya cerrahi bağlantıların belgelendiği anjiyo veya ameliyat raporu",
+          "Dönüş sonrası ilaçların kesilmemesi için seyahatten önce düzenlenmiş yerel takip tarihi"
+        ]
+      }
+    ]
   },
   "rehabilitation-physiotherapy": {
     "name": "Rehabilitasyon ve Fizyoterapi",
@@ -626,9 +1216,68 @@
       {
         "q": "Rehabilitasyon bakımı Fransa'da da var mı?",
         "a": "Evet. 2024 yılında Fransa'da 1.793 sağlık kuruluşu tıbbi bakım ve rehabilitasyon faaliyeti bildirdi; kaynak DREES'tir. HEALIX MEDICAL, bu yolu seçen hastalar için Türkiye'deki anlaşmalı kuruluşlarla iletişimi koordine eder; rehabilitasyon programını tıbbi ekip ve fizyoterapistler belirler."
+      },
+      {
+        "a": "Maliyet güncel oturma, ayakta durma, yürüme, yutma ve konuşma yeteneği ile önerilen fizyoterapi, ergoterapi ve konuşma seansları sayısı değerlendirilmeden belirlenemez. Taburculuk raporunu, beyin görüntülemesini ve ilaç listesini gönderin; yürüme tarihi sözü değil hedefler ve ölçümlerle yazılı bir plan isteyin.",
+        "q": "Annem inme geçirdi, iyi yürüyemiyor, Türkiye'de rehabilitasyon programı ne kadara mal olur?"
+      },
+      {
+        "a": "Seans sayısına ve yoğunluğuna cerrah ve rehabilitasyon ekibi diz bükmeye, kas gücüne, ağrıya ve yürüme biçimine göre karar verir. Programı yazılı plan ve başlangıç ölçümleriyle ülkenizde tamamlayabilirsiniz; yerel terapistiniz hareket gerilemesinde veya yara şişmesinde ekip ile iletişime geçer.",
+        "q": "Diz protezi sonrası kaç fizyoterapi seansı gerekir, ülkenizde tamamlanabilir mi?"
+      },
+      {
+        "a": "Program süresi yaralanma seviyesi, aktarım ve oturma yeteneğiniz, deri ve mesane bakımı değerlendirildikten sonra, kalış sırasında yeniden ölçülen aşamalı hedeflerle belirlenir. Konaklama ve rezervasyonları uzatılabilir yapın; ekip ev planıyla dönüşe karar vermeden önce yeniden değerlendirme tarihi kararlaştırın.",
+        "q": "Omurilik yaralanması sonrası rehabilitasyon programı için Türkiye'de ne kadar kalınır?"
+      },
+      {
+        "a": "Bu ağrının nedeni, MR görüntüleri, bacak gücü ve duyusu muayene edilmeden netleşmez; bazı fıtık vakaları düzenli rehabilitasyon programına yanıt verir, bazıları beyin cerrahı görüşüne ihtiyaç duyar. Önceki raporlarınızı ve hareket ölçümlerinizi gönderin; ekibe programın hedefini ve cerrahiyi kaldırma sözü olmadan başarısının nasıl ölçüldüğünü sorun.",
+        "q": "Yakınımda kronik bel ağrısı var, Türkiye'de fizyoterapi ameliyatın yerini tutar mı?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de rehabilitasyon ve fizyoterapi programı maliyeti neye göre belirlenir, seanslara göre nasıl değişir?",
+        "paragraphs": [
+          "Rehabilitasyon programı yalnızca durum adından tekliflendirilmez; inme sonrası rehabilitasyon protez, omurilik yaralanması veya Parkinson rehabilitasyonundan farklıdır. Teklif seans sayısına ve yoğunluğuna, fizyoterapi, ergoterapi, konuşma ve yutma kapsayıp kapsamadığına, hastanın yardımcı cihazlara veya uygun konaklamaya ihtiyacına göre değişir.",
+          "Rehabilitasyon merkezinden program hedeflerini, seans sayısını ve kapsanan ilerleme değerlendirmelerini gösteren yazılı bir plan isteyin. Taburculuk raporları ve güncel hareket yeteneğiniz incelenmeden verilen nihai rakam eksik bir tekliftir; ekip ilerlemenize göre programı uzatmaya veya kısaltmaya ihtiyaç duyarsa teklifin nasıl yeniden hesaplanacağını sorun."
+        ],
+        "bullets": [
+          "Program türü: inme veya eklem cerrahisi sonrası, sinir yaralanması ya da kronik ağrı",
+          "Haftalık kapsanan fizyoterapi, ergoterapi, konuşma ve yutma seansları sayısı",
+          "Programın başında ve sonunda hareket, denge ve yutma değerlendirmeleri",
+          "Ekip önerirse yardımcı cihazlar veya ortezler, dahil mi ayrı mı",
+          "Refakatçi konaklaması ile ilerlemeye göre programı uzatma veya durdurma politikası"
+        ]
+      },
+      {
+        "heading": "Rehabilitasyon değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Rehabilitasyon ekibi inmeyi, cerrahiyi veya yaralanmayı tedavi eden hastanenin taburculuk raporunu, ilaç listesi ve cerrahın koyduğu yük verme veya hareket sınırlarıyla isteyebilir. Güncel yeteneğinizin pratik anlatımını gönderin: oturma, ayakta durma, yürüme, merdiven, el kullanımı, konuşma ve yutma, varsa yerel terapistinizin değerlendirdiği hâliyle.",
+          "İlgili beyin, omurga veya eklem görüntülemesini, varsa kas sertliği, sinir ağrısı veya yatak yarası raporlarını ekleyin. Şimdi kullandığınız yardımcı cihazları ve sizinleyse tekerlekli sandalye ölçülerini belirtin; çünkü konaklama ve ulaşımın hazırlanması sonraki ayrıntı değil rehabilitasyon planının parçasıdır."
+        ],
+        "bullets": [
+          "Taburculuk raporu, ameliyat veya inme raporu ile güncel ilaç listesi",
+          "Hareket ve yutma ölçümleriyle önceki fizyoterapi, ergoterapi veya konuşma değerlendirmesi",
+          "İlgiliyse beyin, omurilik veya eklem görüntülemesi ve raporları",
+          "Cerrahın yük verme veya eklem bükme sınırları, olduğu gibi yazılı",
+          "Deri durumu, yatak yaraları, sertlik ve ağrı ile şimdi kullandığınız yardımcı cihazlar"
+        ]
+      },
+      {
+        "heading": "Rehabilitasyon programında refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Rehabilitasyon hastasının refakatçisi ekipten güvenli aktarım yollarını ve ev egzersizlerini öğrenir; çünkü program yalnızca merkez seanslarıyla başarılı olmaz. Kalış süresi kuruluşun değerlendirmesine ve hareket ve bağımsızlıkla ölçülen gerçekçi hedeflere bağlıdır; seyahatten önce uzatmaya ya da ev planıyla dönüşe karar verilecek bir yeniden değerlendirme tarihini kararlaştırın.",
+          "Dönüşten sonra egzersizleri ekibin yazdığı gibi sürdürün; başlangıç ve bitiş ölçümlerini taşıyan ülkenizdeki bir fizyoterapistle takip edin. Evde ihtiyaç duyacağınız cihazları, banyo ve girişlerin hazırlanmasını, yinelenen düşme, yeni şiddetli ağrı veya yutma kötüleşmesi gibi başvuru gerektiren işaretleri sorun."
+        ],
+        "bullets": [
+          "Program bitmeden ekip ile aktarım ve egzersizler üzerine eğitim alan refakatçi",
+          "Basamaksız, güvenli banyolu ve rehabilitasyon merkezine yakın uygun konaklama",
+          "Genel talimatlar değil hedefler ve ölçümlerle yazılı ev egzersiz planı",
+          "Ölçümleri devralması ve programı tamamlaması için anlaşılmış yerel terapist"
+        ]
+      }
+    ]
   },
   "hematology": {
     "name": "Hematoloji",
@@ -678,8 +1327,67 @@
       {
         "q": "Yerel doktorum ekiple iletişim kurabilir mi?",
         "a": "Hekimler arası iletişim sağlık kuruluşu tarafından düzenlenir; bağlantının koordine edilmesine yardımcı olabiliriz."
+      },
+      {
+        "a": "Uyum testi genellikle doku uyumu işaretlerini karşılaştırmak için hasta ve kardeşlerden kan tahliliyle başlar; hematoloji merkezi kimin bağış tıbbi değerlendirmesini sürdüreceğine karar verir. Kardeş olmak zorunlu olarak uyumlu olmak demek değildir; bağış 2238 sayılı kanun uyarınca gönüllü ve karşılıksızdır, iki değerlendirme tamamlanmadan nakil tarihi belirlenmez.",
+        "q": "Kardeşim ilik vericim olabilir mi, uyum testi ve adımları nelerdir?"
+      },
+      {
+        "a": "Tutar tanınız, hastalığın evresi, nakil türü ve hücre kaynağı incelenmeden belirlenemez. Merkezin teklifinde verici uyum tetkiklerini veya aramasını, hazırlık ve izolasyon aşamalarını, kan ve trombosit naklini kapsayıp kapsamadığını yazmasını isteyin; çünkü tek kalemin dışarıda bırakılması bütün hesabı değiştirir.",
+        "q": "Vericiden kemik iliği nakli maliyeti ne kadar, verici aramasını kapsar mı?"
+      },
+      {
+        "a": "Kalış süresine ekip kanın geri kazanılmasına, bağışıklığınıza, enfeksiyon yokluğuna ve nakil vericiden ise bağışıklık baskılayıcı ilaç ihtiyacınıza göre karar verir. Takibin ülkenizde tamamlanması yalnızca yazılı plan, dosyanızı devralan yerel hematoloji hekimi ve dönüş rezervasyonundan önce açık tahlil çizelgesiyle mümkündür.",
+        "q": "Kemik iliği nakli sonrası Türkiye'de ne kadar kalınır, dönüşte takip ülkenizde tamamlanabilir mi?"
+      },
+      {
+        "a": "Şiddetli kansızlığın demir eksikliği veya kanamadan kemik iliği hastalıklarına birçok nedeni vardır; ilik nakline yalnızca kan sayımıyla karar verilmez. Hematoloji hekimi tahlilleri inceler, tanıyı adlandırmadan veya ileri tedavi önermeden önce ilik aspirasyonu ve özel testler isteyebilir.",
+        "q": "Yakınımda şiddetli kansızlık var, bu ilik nakline ihtiyacı olduğu anlamına mı gelir?"
       }
     ],
-    "cta": "Bu hizmet için koordinasyon talep edin"
+    "cta": "Bu hizmet için koordinasyon talep edin",
+    "extraSections": [
+      {
+        "heading": "Türkiye'de kemik iliği nakli maliyeti neye göre belirlenir, uyumlu vericiye ne kadar bağlıdır?",
+        "paragraphs": [
+          "Kemik iliği nakli tek tip bedelli tek işlem değildir; hastanın kendi hücrelerinden otolog nakil uyumlu vericiden nakilden farklıdır, hazırlık aşamaları, öncesi kemoterapi, izolasyon süresi ve sonrası takip farklıdır. Teklif tanıya, nakil sırasında hastalığın durumuna, ekibin verici aramasına veya ek uyum tetkiklerine ihtiyaç duyup duymadığına göre değişir.",
+          "Hematoloji merkezinden değerlendirme, hazırlık, nakil ve yatış aşamalarını, teklifin ilaçlar, kan ve trombosit naklinden neleri kapsadığını ayıran yazılı bir plan isteyin. Kemik iliği raporları, genetik testler ve verici dosyası incelenmeden verilen her nihai rakam eksik bir tekliftir; kararınızı garantili sonuç sözlerine dayandırmayın."
+        ],
+        "bullets": [
+          "Önerilen nakil türü: otolog mu, uyumlu akraba vericiden mi, merkezin aradığı kaynaktan mı",
+          "Nakil vericiden ise verici uyum tetkikleri ve tıbbi değerlendirmesi",
+          "Hazırlık tedavisi aşamaları ile teklifte kapsanan izolasyon ve yatış günleri",
+          "Hastane içinde kan ve trombosit nakli ile enfeksiyon karşıtı ilaçlar, dahil mi ihtiyaca göre mi",
+          "Taburculuk sonrası takip, dönemsel tahliller ve komplikasyonlarda daha uzun yatış politikası"
+        ]
+      },
+      {
+        "heading": "Hematoloji ve kemik iliği değerlendirmesi için seyahatten önce gönderilecek rapor ve tetkikler",
+        "paragraphs": [
+          "Hematoloji ekibi kemik iliği aspirasyonu ve biyopsi raporlarının tamamını, lösemi, lenfoma veya aplastik anemi türünü belirleyen genetik ve bağışıklık testleriyle isteyebilir. Ardışık kan sayımını, dozları ve tarihleriyle önceki her kemoterapi raporunu, hastalık lenfatikse görüntüleme sonuçlarını gönderin.",
+          "Verici naklinde kardeşler, kan grupları ve yapılmışsa uyum tetkikleri hakkında mevcut olanları gönderin; çünkü uyumlu verici araması genellikle kardeşlerden başlar, sonra merkezin kararına göre genişler. Hücre bağışı 2238 sayılı Türk kanunu uyarınca gönüllü ve karşılıksızdır; verici her işlemden önce bağımsız tıbbi değerlendirmeden geçer."
+        ],
+        "bullets": [
+          "Eksiksiz kemik iliği, patoloji, genetik ve bağışıklık test raporları",
+          "Ardışık kan sayımı ile yapılmışsa karaciğer, böbrek fonksiyonları ve virüs tahlilleri",
+          "Hekiminizin belgelediği hâliyle önceki kemoterapi veya hedefli tedavi ve yanıt kaydı",
+          "Tanının parçasıysa lenf bezleri veya dalak görüntüleme raporları",
+          "Varsa uyum adayı kardeşlerin bilgileri ve önceki tetkikleri"
+        ]
+      },
+      {
+        "heading": "Kemik iliği nakli sırasında refakatçi, ne kadar kalınır ve dönüş sonrası takip",
+        "paragraphs": [
+          "Kemik iliği nakli hastasının refakatçisi temizlik, beslenme ve ateş gözleme günlük ortaktır; iyileşme aşamasında bağışıklık zayıf olduğu için taburculuk sonrası merkeze yakın temiz konaklamaya ihtiyaç duyar. Kalış süresi kuruluşun değerlendirmesine, kemik iliğinin çalışmasını geri kazanmasına ve enfeksiyon yokluğuna bağlıdır; konaklama ve rezervasyonları uzatılabilir yapın, sabit dönüş tarihi sözü vermeyin.",
+          "Dönüşten önce nakil vericiden ise bağışıklık baskılayıcı ilaçlar için yazılı bir plan, kan sayımı ve takip tahlilleri çizelgesi, ekibin belirlediği yemek, temas ve aşı talimatlarını isteyin. Ülkenizdeki bir hematoloji hekimiyle dosyayı devralması konusunda anlaşın; bağışıklık zayıflığı aşamasında ateşin beklemek değil acil iletişim gerektirdiğini bilin."
+        ],
+        "bullets": [
+          "İzolasyon aşaması ve taburculuk sonrası birbirine yakın kontroller boyunca sizinle kalan refakatçi",
+          "Ateş yükseldiğinde merkeze kolay ulaşılan yakın ve temiz konaklama",
+          "İlik raporlarını, protokolü, taburculuk ilaçlarını ve tahlil çizelgesini toplayan dosya",
+          "Nakil aşamasına başlamadan önce takip için anlaşılmış yerel hematoloji hekimi"
+        ]
+      }
+    ]
   }
 }

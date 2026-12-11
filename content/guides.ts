@@ -44,10 +44,9 @@ export type GuideDefinition = {
   id: GuideId;
   slugs: Record<Locale, string>;
   /**
-   * Locales this guide is actually published in. Absent means all locales.
-   * Country guides written for one language audience (Iraq, Saudi/Gulf,
-   * Egypt, in Arabic) publish in that locale only: no fallback text, no
-   * hreflang to pages that do not exist.
+   * Locales this guide is actually published in. Absent means all locales:
+   * every guide ships in all five languages, each written for that
+   * language's readers, never fallback text.
    */
   locales?: readonly Locale[];
 };
@@ -273,35 +272,32 @@ export const guides: GuideDefinition[] = [
   },
   {
     id: "documents-iraqi-patients",
-    locales: ["ar"],
     slugs: {
       ar: "documents-iraqi-patients",
       en: "documents-iraqi-patients",
-      fr: "documents-iraqi-patients",
-      ru: "documents-iraqi-patients",
-      tr: "documents-iraqi-patients",
+      fr: "documents-patients-irakiens",
+      ru: "dokumenty-dlya-irakskikh-patsientov",
+      tr: "irakli-hastalar-icin-belgeler",
     },
   },
   {
     id: "documents-saudi-gulf-patients",
-    locales: ["ar"],
     slugs: {
       ar: "documents-saudi-gulf-patients",
       en: "documents-saudi-gulf-patients",
-      fr: "documents-saudi-gulf-patients",
-      ru: "documents-saudi-gulf-patients",
-      tr: "documents-saudi-gulf-patients",
+      fr: "documents-patients-saoudiens-golfe",
+      ru: "dokumenty-patsientov-saudovskoy-aravii-i-zaliva",
+      tr: "suudi-ve-korfez-hastalari-icin-belgeler",
     },
   },
   {
     id: "documents-egyptian-patients",
-    locales: ["ar"],
     slugs: {
       ar: "documents-egyptian-patients",
       en: "documents-egyptian-patients",
-      fr: "documents-egyptian-patients",
-      ru: "documents-egyptian-patients",
-      tr: "documents-egyptian-patients",
+      fr: "documents-patients-egyptiens",
+      ru: "dokumenty-dlya-egipetskikh-patsientov",
+      tr: "misirli-hastalar-icin-belgeler",
     },
   },
 ];

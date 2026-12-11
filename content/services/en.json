@@ -52,9 +52,68 @@
       {
         "q": "Why do French-speaking patients also prepare a request in Türkiye?",
         "a": "Because access to transplantation everywhere depends on medical evaluation and strict rules. In France, 1,439 liver transplants were performed in 2024 according to the Agence de la biomédecine. HEALIX MEDICAL only coordinates communication with licensed transplant centres in Türkiye; patient and donor eligibility is decided by the hospital team."
+      },
+      {
+        "q": "I have cirrhosis and my brother wants to donate to me. What is the first step before we travel?",
+        "a": "Start by sending your recent reports, your brother's details and the kinship documents so the transplant centre assesses both files together. A brother is a second-degree relative within the fourth-degree limit in Law No. 2238, but the donor's medical acceptance and free consent with no payment are independent conditions, and the team may request additional tests before any travel date."
+      },
+      {
+        "q": "How long does anti-rejection medication continue after a liver transplant, and do I stop it if my tests improve?",
+        "a": "Do not stop it or reduce its dose on your own however much the tests improve. The treatment duration and gradual reduction are decided by the transplant team according to liver function, the drug level in the blood and your general condition, and medication follow-up usually continues for a long period with regular reviews."
+      },
+      {
+        "q": "How long do the donor and I stay in Turkey, and can the donor return home before me?",
+        "a": "The period is not set before assessment and surgery, because each of your discharges depends on recovery and lab results. The team may allow the donor to return before the recipient in some cases, but the decision belongs to the centre after reviewing the wound, liver function and fitness to travel, so do not book a final return before the team writes that down."
+      },
+      {
+        "q": "Does the living donor have to be my relative, or can a friend donate?",
+        "a": "The practical route for a foreign patient is a living donor who is a relative up to the fourth degree, or a husband or wife under the law's conditions, and anyone outside that needs ethics commission approval under the regulation of 9 December 2022. Any payment in return for donation is banned under Law No. 2238, and a friend is not accepted merely by agreeing."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does a liver transplant in Turkey cost, and how does cirrhosis change it?",
+        "paragraphs": [
+          "There is no single figure that suits every liver patient, because cirrhosis in one person may come with ascites, oesophageal varices or a clotting disorder, while another person's liver fibrosis is relatively stable. The transplant centre therefore builds its estimate on assessing recipient and donor together, and on whether the team needs additional heart, lung and kidney tests before any decision.",
+          "Ask for the estimate to reach you in writing from the facility itself after it studies the reports, not as a short message with a final figure. Any offer that settles the amount before seeing liver function tests, imaging and the proposed donor's reports is an incomplete offer, and always ask about excluded items and how a longer stay or intensive care is handled if the team needs it."
+        ],
+        "bullets": [
+          "The type of recipient assessment required, and the living donor's tests and imaging of liver vessels and volume as the team decides",
+          "The stay period included for patient and donor separately, and intensive care days if they are within the estimate",
+          "Medication in hospital, especially anti-rejection medication in the first phase, and whether discharge medication is included or bought separately",
+          "What the estimate includes in lab tests, imaging and endoscopies, and what may be repeated in Turkey despite being sent from your country",
+          "The policy for complications, blood transfusion and additional stay, with the facility's name and the procedure written explicitly in the offer"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for a liver transplant assessment",
+        "paragraphs": [
+          "A good file shortens many questions, but it does not replace the transplant centre's assessment on arrival. The team may request recent reports arranged by date, with a clear translation of medication names and doses, and a statement of the cause of liver disease if known, such as viral hepatitis, autoimmune disease or fatty liver, without you trying to interpret the results yourself.",
+          "Also send whatever is available about the proposed donor, blood group and earlier tests, with the kinship documents, because the living donor pathway is governed by Turkish Law No. 2238 and the Organ Transplantation Services Regulation published on 9 December 2022. A relative up to the fourth degree, or a husband or wife under the marriage conditions set out in the law, usually follows the documented kinship route, and anyone outside that needs ethics commission approval before the transplant."
+        ],
+        "bullets": [
+          "Liver function, clotting, full blood count, kidney function and electrolytes, and virus tests if performed",
+          "Ultrasound, CT or MRI reports of the liver and vessels, with discs or image links when requested",
+          "Oesophageal varices endoscopy report if there is one, and records of ascites, bleeding or hepatic encephalopathy if they occurred",
+          "A list of current medication and a summary of heart disease, diabetes, blood pressure, allergies and previous operations",
+          "The proposed donor's details and kinship proof documents, and what establishes legal capacity and free consent with no payment"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay after a liver transplant, and follow-up after returning",
+        "paragraphs": [
+          "In liver transplantation the patient, the donor and a third person who helps both usually travel, because the donor also needs care after surgery and cannot be the only companion. Before booking, check the visa rules for donor and companion by nationality and age, since the patient's exemption does not automatically mean everyone with them is exempt, and someone residing in Turkey under Law No. 6458 may have their file reviewed by the ethics commission even where kinship exists.",
+          "Length of stay is not a fixed promise; the transplant centre sets it after assessment and according to recipient and donor recovery and successive lab results. Before returning, ask for a written plan for anti-rejection medication, dates for liver function and drug level tests, and who to contact in your country at fever, yellowing of the eyes or abdominal pain, because adjusting anti-rejection doses is the transplant team's decision alone."
+        ],
+        "bullets": [
+          "A companion independent of the donor to follow appointments, documents and accommodation outside hospital",
+          "Nearby accommodation that allows a quick return to the centre if a sudden test or review is requested",
+          "Copies of operation and discharge reports and the medication list by generic name, not brand name only",
+          "A prior agreement with a liver doctor in your country to take over follow-up and send results to the centre when needed"
+        ]
+      }
+    ]
   },
   "kidney-transplantation": {
     "name": "Kidney Transplantation",
@@ -104,9 +163,68 @@
       {
         "q": "Will I receive a price on the first contact?",
         "a": "Any cost information comes from the medical provider after its own review. We do not publish or guarantee final treatment costs."
+      },
+      {
+        "q": "I have been on dialysis for years and my sister wants to donate. How long do we need to stay in Turkey?",
+        "a": "Length of stay is not set before you and your sister are assessed, because it depends on compatibility tests, your heart condition and both recoveries after the operation. A sister is a second-degree relative within the fourth-degree limit, but accepting her as a donor is a medical and legal decision for the centre, so book changeable travel until the team writes its plan."
+      },
+      {
+        "q": "How much does a kidney transplant cost if the donor is my wife, and does the organ itself have a price?",
+        "a": "The organ itself has no price, and Law No. 2238 bans any payment in return for donation. What is estimated is your tests, both operations, the stay and medication, and the estimate is issued in writing by the transplant centre after it studies both files, with the marriage duration condition in the regulation of 9 December 2022 checked."
+      },
+      {
+        "q": "How long does ethics commission approval take if the donor is not my relative?",
+        "a": "No guaranteed date is announced before the file is submitted, because the commission reviews the cases the law specifies under the Organ Transplantation Services Regulation of 9 December 2022, and the transplant centre assembles and submits the file. Complete identity and kinship or relationship documents and the donor's free consent help avoid additional requests, and a refusal is binding, so another commission is not sought."
+      },
+      {
+        "q": "I am on dialysis. Do I stop sessions before travelling or continue until the operation?",
+        "a": "Continue the dialysis schedule your doctor set and do not stop it in preparation for travel. The transplant centre coordinates the timing of the last session before the operation after assessing your condition and lab results, and any change in session number or dry weight must come from a medical team that knows your case."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does a kidney transplant in Turkey cost, and how does a related donor change it?",
+        "paragraphs": [
+          "The cost of a kidney transplant is not about the organ itself, since donation is without payment under Turkish Law No. 2238, but about the medical work around patient and donor. The estimate differs with years on dialysis and the condition of the heart and vessels, whether the patient needs dialysis sessions before or after the operation, and how many compatibility tests the centre repeats.",
+          "Do not accept a final figure before the transplant centre sees your lab results and the proposed donor's file. A serious estimate writes the facility's name, separates what concerns the recipient from what concerns the donor, and shows the stay included and the policy for intensive care or additional dialysis, because hiding one item can change your whole trip calculation."
+        ],
+        "bullets": [
+          "Compatibility tests, blood group and antibodies as the centre's laboratory requests",
+          "Assessment of the patient's heart and vessels, especially with long dialysis duration or diabetes and hypertension",
+          "The donor's operation, stay and follow-up, separate in the estimate from the recipient's operation",
+          "Dialysis sessions before or after the transplant if the team decides they are needed",
+          "Anti-rejection medication in hospital and discharge medication, and whether they are included or not"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for a kidney transplant assessment",
+        "paragraphs": [
+          "The team may request a summary from the dialysis unit showing treatment duration, number of sessions, dry weight and vascular access problems, with the latest creatinine, urea, electrolytes, haemoglobin, calcium, phosphorus and parathyroid hormone results if available. Add the cause of kidney failure if known, and records of a previous transplant, blood transfusion or pregnancy, because these details affect the compatibility questions.",
+          "For the donor, send the blood group, available tests and kinship documents. Living donation is usually from a relative up to the fourth degree, or from a husband or wife under the marriage conditions in Law No. 2238 and the Organ Transplantation Services Regulation of 9 December 2022, and outside that ethics commission approval is required, with no payment accepted in return for the kidney."
+        ],
+        "bullets": [
+          "Ultrasound reports of both kidneys and the bladder, and any imaging of vessels or ureter if performed",
+          "ECG and heart or catheterisation reports if they exist, and a list of blood pressure and diabetes medication",
+          "Records of recurrent urinary infections, stones or previous urinary operations",
+          "Virus tests and blood group for patient and proposed donor if available and recent",
+          "Kinship proof documents and passports to check the donor's visa before setting a date"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay after a kidney transplant, and follow-up after returning",
+        "paragraphs": [
+          "A kidney transplant patient needs a companion other than the donor in the first days, because the donor is also recovering from his or her own operation. Check each traveller's visa by nationality and age, since an Iraqi, Libyan or Algerian donor in a certain age group may need a visa even if the patient is exempt, and someone residing in Turkey under Law No. 6458 may have their file put to the ethics commission even if the donor is a relative.",
+          "The patient stays near the centre for the period the team sets after the operation to follow urine output, creatinine and anti-rejection drug levels. Before returning, take the discharge report, the periodic lab test plan, and fluid and salt limits as the team wrote them, agree with a kidney doctor in your country to review results and send them to the centre, and do not adjust anti-rejection medication at any improvement you feel."
+        ],
+        "bullets": [
+          "A companion who helps with medication and appointments while the donor rests after the operation",
+          "Accommodation with easy access to the centre for close-spaced lab sessions after discharge",
+          "The anti-rejection medication list by generic name with dose times written clearly",
+          "A plan for what to do at low urine output, fever or pain at the transplant site after returning"
+        ]
+      }
+    ]
   },
   "parkinsons-disease": {
     "name": "Parkinson’s Disease",
@@ -170,9 +288,68 @@
       {
         "q": "What should a French-speaking family gather before the request?",
         "a": "Gather neurology reports, the list of treatments with their schedules, and recent symptom progression. In France, 275,000 people were treated for Parkinson's disease according to the reply published at the National Assembly on 25 March 2025. HEALIX MEDICAL coordinates communication; every medical decision belongs to the care team."
+      },
+      {
+        "q": "My father has Parkinson's with a strong tremor. How much does deep brain stimulation in Turkey cost?",
+        "a": "The cost is not set before your father's eligibility for deep brain stimulation is assessed, because the team reviews his medication response, cognitive condition and imaging before proposing surgery at all. Send the medication record with its times and the neurology reports, and ask for a written estimate separating the assessment from the operation and device programming."
+      },
+      {
+        "q": "Does deep brain stimulation cure Parkinson's completely and stop the medication?",
+        "a": "Deep brain stimulation is an option for some carefully selected patients to ease certain motor symptoms, and it is not offered as a complete cure or as necessarily stopping medication. The movement disorders and neurosurgery teams explain the expected benefit and risks for your case after eligibility tests, and may decide that medication adjustment suits you better."
+      },
+      {
+        "q": "How long do we stay in Turkey for a Parkinson's assessment and medication adjustment, and is a companion necessary?",
+        "a": "The team sets the assessment period according to the motor and cognitive tests and imaging required, and a companion matters especially for observing freezing periods and keeping dose times during travel. Make bookings changeable until the team writes the medication plan and review date."
+      },
+      {
+        "q": "I have heard about stem cell injections for Parkinson's. Is that a guaranteed treatment?",
+        "a": "No. Stem cells are not offered as a treatment of proven effectiveness for Parkinson's, and any offer promising guaranteed improvement deserves great caution and written questions about evidence, licensing and risks. Ask the movement disorders team about the approved options for your case, from medication adjustment to rehabilitation and deep brain stimulation assessment where suitable."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does a Parkinson's assessment and deep brain stimulation in Turkey cost?",
+        "paragraphs": [
+          "A Parkinson's assessment is not estimated with one figure, because a movement disorders consultation to adjust medication differs from assessing eligibility for deep brain stimulation, which may include motor and cognitive tests, imaging and a multidisciplinary team. A rehabilitation, speech and swallowing programme also differs with disease stage and the patient's daily needs.",
+          "Ask for a written estimate that separates the assessment from any proposed procedure and shows the tests and reviews included. A final figure before your medication record and response to it are reviewed is an incomplete offer, and beware any offer that promises you a cure or a guaranteed result, especially if it ties the price to stem cell treatment of unproven effectiveness for Parkinson's."
+        ],
+        "bullets": [
+          "The type of assessment: medication adjustment, deep brain stimulation eligibility, or a rehabilitation, speech and swallowing programme",
+          "Motor and cognitive tests and imaging the movement disorders team may request",
+          "Medication adjustment reviews or programming of a stimulation device if implanted, included or separate",
+          "Physiotherapy, occupational therapy and speech sessions included in any proposed programme",
+          "Companion accommodation, the follow-up policy after returning, and what the estimate excludes"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for a Parkinson's assessment",
+        "paragraphs": [
+          "The movement disorders team may request the Parkinson's medication record with doses and times precisely, with a description of good periods, freezing of gait and involuntary movements as the family observes them on an ordinary day. Send brain MRI if performed and previous neurology reports, and mention hallucinations, sleep disturbance, constipation or blood pressure drop on standing if present.",
+          "In deep brain stimulation assessment the team may request a levodopa response test and cognitive and psychological evaluation, because eligibility is not settled by tremor severity alone. Stem cells for Parkinson's are not offered as a treatment of proven effectiveness, and any discussion of them must clearly separate experimental research from approved treatment, with no promises of improvement."
+        ],
+        "bullets": [
+          "The Parkinson's medication list with dose and timing, and accompanying sleep, blood pressure and mood medication",
+          "A short daily diary of good movement periods, freezing and falls if they happened",
+          "Brain MRI, neurology reports and memory assessment if performed",
+          "Swallowing, speech and previous physiotherapy reports if available",
+          "Other conditions such as diabetes and heart disease, and known drug allergies"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay with Parkinson's, and follow-up after returning",
+        "paragraphs": [
+          "A Parkinson's patient's companion knows medication times to the minute, because delaying a levodopa dose can make movement and swallowing harder during travel and waiting. Length of stay depends on the facility's assessment, since a medication review differs from deep brain stimulation surgery and device programming, and make the accommodation nearby and step-free as far as possible.",
+          "After returning, follow up with a neurologist in your country who holds the adjusted medication plan and dose schedule, and do not change medication timing or dose at a temporary improvement. If a stimulation device is implanted, ask before travelling where its settings are programmed later and who reviews its battery, and take the device card and instructions on what to avoid as the team advises."
+        ],
+        "bullets": [
+          "A companion carrying the medication schedule and a spare supply in hand luggage",
+          "Accommodation that is easy to move in, without high thresholds and with a slip-safe bathroom",
+          "A written plan of medication doses and times after any change in the assessment",
+          "A local neurologist agreed with to follow movement, mood and sleep"
+        ]
+      }
+    ]
   },
   "orthopedic-surgery": {
     "name": "Orthopedic Surgery",
@@ -222,9 +399,68 @@
       {
         "q": "Is physiotherapy part of this service?",
         "a": "Rehabilitation is listed as a separate service. The medical team decides whether rehabilitation is part of your plan."
+      },
+      {
+        "q": "My knee is worn out and I was told I need a joint replacement. How long do I stay in Turkey after surgery?",
+        "a": "The surgeon and rehabilitation team decide the stay after the operation according to the wound and your ability to walk on crutches and climb stairs safely. Send recent standing imaging before travelling for a preliminary assessment, and make the return booking changeable until the team allows flying."
+      },
+      {
+        "q": "How much does a hip prosthesis cost, and does it include physiotherapy?",
+        "a": "The amount is not set before the imaging is seen and the prosthetic joint type, bone condition and other conditions are known. Ask the facility to write in its estimate the rehabilitation sessions included in hospital and after discharge, hospital days and medication, so you do not compare a complete offer with one missing items."
+      },
+      {
+        "q": "How long does rehabilitation after knee replacement take, and can I complete it at home?",
+        "a": "Rehabilitation extends for weeks after discharge and progresses according to pain, muscle strength and knee bending range, not by one schedule for every patient. You can complete it in your country if you take a written programme from the facility team and agree with a local physiotherapist to follow measurements and inform the surgeon of any setback."
+      },
+      {
+        "q": "I have knee osteoarthritis. Must I replace the joint, or is there an alternative?",
+        "a": "That is not settled by the osteoarthritis description alone, because the surgeon assesses imaging, pain level, walking limits and your response to conservative treatment and injections if you tried them. He or she may propose delaying surgery, strengthening muscles and reducing load, or explain why joint replacement suits your case, and the decision comes after an in-person examination."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does knee replacement in Turkey cost, and what about hip replacement?",
+        "paragraphs": [
+          "Knee replacement and hip replacement are not estimated at a uniform price, because the type of prosthetic joint, the condition of bone and muscle, and a previous operation or old infection change the surgeon's plan. A patient may need additional imaging, infection tests or a heart assessment before anaesthesia, and each of these items enters the estimate or is excluded from it.",
+          "Ask the facility for a written estimate naming the joint and side, showing what it includes in stay, in-hospital rehabilitation, medication and first follow-up. A final figure before seeing recent imaging and examining joint movement is an incomplete offer, and ask about the policy for a longer stay, blood transfusion and physiotherapy sessions after discharge."
+        ],
+        "bullets": [
+          "The type of prosthetic joint proposed for knee or hip, and whether it is included in the estimate by name",
+          "Pre-operative tests and anaesthesia and heart assessment according to age and other conditions",
+          "Hospital days included and rehabilitation sessions in hospital before discharge",
+          "Crutches or a walker, discharge medication and blood thinners if prescribed, included or separate",
+          "The policy for complications and readmission, and post-operative reviews included in the offer"
+        ]
+      },
+      {
+        "heading": "Reports and imaging to send before travelling for an orthopedic assessment",
+        "paragraphs": [
+          "The orthopedic surgeon may request recent imaging of the joint in a standing position for knee or hip, because leg axis measurement and cartilage wear show under load more clearly than in a lying image. Also send any previous MRI or CT with its discs, and reports of operations, arthroscopies or injections performed on the same joint.",
+          "Write a practical description of your movement limits as your doctor recorded them, such as walking distance, cane use and stair climbing, and a list of diabetes, blood pressure and blood thinner medication. Do not stop a blood thinner or diabetes medicine before travelling except on written instructions from the surgery and anaesthesia team."
+        ],
+        "bullets": [
+          "Recent knee or hip imaging, preferably standing if the surgeon requests it",
+          "MRI or CT reports and image discs, not phone photographs taken of a screen",
+          "Records of fractures, injuries and previous operations in or near the same joint",
+          "Diabetes tests, full blood count and kidney function if recently available",
+          "Known allergy to metals or antibiotics if known, and heart and lung conditions"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay after joint replacement, and rehabilitation after returning",
+        "paragraphs": [
+          "After joint replacement the patient needs a companion who helps with standing, walking on crutches and organising medication, especially in accommodation that is not adapted. The period near the facility is set by the surgeon and rehabilitation team according to the wound, pain, ability to walk and stair climbing, so do not tie your return to a fixed date set before the operation.",
+          "Rehabilitation does not end at discharge, so take a written exercise programme and weight-bearing limits on the leg as the surgeon decides, and agree with a physiotherapist in your country on follow-up. Ask about signs of wound infection or leg clot that need urgent review, and about the date for stitch removal or imaging review after returning."
+        ],
+        "bullets": [
+          "A companion staying with you in accommodation without many stairs or with a reliable lift",
+          "A walker or crutches adjusted for height before leaving hospital",
+          "A written rehabilitation programme with pictures or a clear description of home exercises",
+          "The operation report and type of joint implanted kept for reviews in coming years"
+        ]
+      }
+    ]
   },
   "neurosurgery": {
     "name": "Neurosurgery",
@@ -274,9 +510,68 @@
       {
         "q": "Will the surgeon speak my language?",
         "a": "Language support depends on the hospital. We will tell you honestly what communication support is available for your case."
+      },
+      {
+        "q": "I have a disc pressing on the nerve. How much does the operation in Turkey cost?",
+        "a": "The cost is not set before the MRI disc is seen and the disc level, degree of nerve compression and whether your case needs limited removal or fusion are known. Send the MRI and the strength and sensation examination report, and ask the facility for a written estimate showing the stay and rehabilitation included."
+      },
+      {
+        "q": "Is the MRI report enough for a second opinion, or is the disc itself necessary?",
+        "a": "The disc itself matters more than the report alone, because the neurosurgeon reads the image slices and compares them with your clinical examination before proposing surgery or conservative treatment. Send the latest MRI with any older studies, and do not rely on a phone photograph of a screen."
+      },
+      {
+        "q": "How long do I stay after disc surgery, and can I drive after returning?",
+        "a": "The surgeon decides the stay period and driving date according to surgery type, the wound, leg strength and the painkillers you take. Take written instructions on sitting, lifting weights and walking before booking the return, and do not measure your case against another patient's stay."
+      },
+      {
+        "q": "I have a cervical disc and numbness in my hand. Is surgery urgent?",
+        "a": "Numbness alone does not set urgency, because the surgeon assesses hand strength, walking, bladder control and MRI images together. Increasing weakness, dropping objects from the hand or disturbed walking, however, needs urgent assessment at the nearest emergency department, not waiting to arrange travel."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does slipped disc surgery in Turkey cost?",
+        "paragraphs": [
+          "Disc surgery is not estimated from the words slipped disc alone, because the vertebral level, nerve compression, leg weakness or spinal canal narrowing may change the procedure between limited disc removal and spinal fusion. Brain or spinal cord tumour surgery also differs completely in assessment, stay and intensive care.",
+          "Ask for a written estimate after the MRI is reviewed, naming the proposed procedure, the facility, and the hospital and intensive care days included. A final figure before the MRI images themselves are seen is an incomplete offer, and ask about the cost of additional imaging, rehabilitation or a longer stay if the team needs it after surgery."
+        ],
+        "bullets": [
+          "The type of procedure proposed: lumbar or cervical disc, spinal fusion, or brain and spinal cord surgery",
+          "Imaging that may be repeated, such as a recent MRI or CT to plan fusion if needed",
+          "Intensive care and hospital days included, especially in brain surgery",
+          "Screws, cages or implants if they are within the fusion plan, written in the estimate",
+          "Rehabilitation sessions after the operation and the policy for complications and readmission"
+        ]
+      },
+      {
+        "heading": "Reports and scans to send before travelling for a neurosurgery assessment",
+        "paragraphs": [
+          "The neurosurgeon may request the complete MRI disc, not its report alone, because the direction of disc pressure on the nerve is read from the images slice by slice. Send any nerve and muscle conduction studies or previous CT, and write when pain, numbness or weakness began and whether bladder or bowel control changed, because these signs change assessment priority.",
+          "Add your medication list, especially blood thinners and epilepsy and diabetes medication, and records of previous operations on the back, neck or head. In brain tumours, send pathology reports if a sample was taken and records of any previous radiation or treatment, and do not delay local emergency care waiting for a reply from outside your country at sudden weakness or disturbed consciousness."
+        ],
+        "bullets": [
+          "The MRI disc and its report, preferably the latest study with older studies for comparison",
+          "Nerve and muscle conduction studies if performed, and strength and sensation examination reports from your doctor",
+          "CT of the spine if it exists, especially when fusion or an old fracture is being considered",
+          "Recent blood, diabetes and kidney function tests and a complete medication list",
+          "Previous pathology or radiation reports in brain or spinal cord tumour cases"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay after neurosurgery, and follow-up after returning",
+        "paragraphs": [
+          "A neurosurgery patient's companion is a partner in observation, watching alertness, limb movement, the wound and medication times, and keeping a copy of discharge instructions. Length of stay depends on the facility's assessment and surgery type, since a limited disc differs from brain surgery, and return flights are not booked before the surgeon's permission and wound review.",
+          "After returning, follow up with a neurologist or neurosurgeon locally who holds the operation report and post-operative imaging if performed. Ask before travelling about limits on sitting, lifting weights and driving, about a rehabilitation programme if weakness or numbness remains, and about urgent signs such as fluid leaking from the wound, fever or new weakness."
+        ],
+        "bullets": [
+          "A companion who knows the discharge instructions and can request urgent help if consciousness or movement changes",
+          "Accommodation near the facility during the first reviews after discharge",
+          "The operation report documenting the vertebral level or surgery site precisely",
+          "A written rehabilitation plan if the surgeon recommends one, and a follow-up imaging date if set"
+        ]
+      }
+    ]
   },
   "urology-prostate": {
     "name": "Urology and Prostate Care",
@@ -339,9 +634,68 @@
       {
         "q": "Are benign enlargement and prostate cancer the same thing?",
         "a": "No. Benign enlargement affects around 5 million men in France according to the Haute Autorité de santé in 2024, while prostate cancer accounted for 59,885 estimated new cases in 2023 according to the Institut national du cancer. HEALIX MEDICAL coordinates communication; diagnosis and treatment choice belong to the urologist."
+      },
+      {
+        "q": "I have prostate enlargement and urinate with difficulty. How much does laser surgery in Turkey cost?",
+        "a": "The cost is not set before prostate size, PSA tests and kidney function are known and whether laser is the option the urologist proposes after examination. Send the ultrasound and residual urine measurement, and ask for a written estimate showing the stay, catheter and pathology included."
+      },
+      {
+        "q": "How much does prostate cancer removal cost, and does it include staging tests?",
+        "a": "The estimate depends on the biopsy report, tumour stage, imaging required before surgery and the type of removal proposed. Ask the facility to separate staging tests from the operation, stay and pathology in its offer, and do not accept a final figure before your file is studied."
+      },
+      {
+        "q": "How long does the catheter stay after prostate surgery, and can I travel with it?",
+        "a": "The surgeon sets catheter duration according to surgery type, urine clarity and bleeding stability, and travelling with it is a medical decision, not a booking arrangement. Take written instructions on caring for it and its removal date, and stay near the facility until the team allows return."
+      },
+      {
+        "q": "My PSA test is high. Does that definitely mean prostate cancer?",
+        "a": "A high PSA alone does not diagnose cancer, because it can rise with benign enlargement, inflammation or after urinary procedures. The urologist interprets the value with age, examination, prostate size and repeat testing, and may request MRI or biopsy before any conclusion."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does prostate surgery in Turkey cost?",
+        "paragraphs": [
+          "Prostate surgery is not one procedure, because removing benign enlargement by laser or endoscope differs from removing prostate cancer, and both differ from stone fragmentation or bladder surgery. The estimate changes with prostate size, biopsy results and tumour stage if present, and whether the team needs imaging or additional tests before deciding.",
+          "Ask for a written estimate naming the procedure and facility and the hospital days and urinary catheter period included. A final figure before seeing the PSA test, biopsy report or ultrasound is an incomplete offer, and ask about the cost of pathology after surgery, first follow-up and discharge medication."
+        ],
+        "bullets": [
+          "The procedure type: laser or endoscope for benign enlargement, radical removal, or a stone and bladder procedure",
+          "Pre-operative tests that may be repeated, such as blood and urine tests and heart assessment",
+          "Hospital days, catheter duration included and its removal review",
+          "The pathology report for removed tissue if it is within the estimate",
+          "The policy for urinary retention, bleeding or a longer stay, and discharge medication included"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for a urology and prostate assessment",
+        "paragraphs": [
+          "The urologist may request the series of PSA tests with their dates, not the latest value alone, with the ultrasound report, prostate size and residual urine volume after urination if measured. Send urine analysis and culture if they exist, and records of urinary retention, catheter use, recurrent infections or blood in the urine.",
+          "Where cancer is suspected, send the complete prostate biopsy report and prostate MRI if performed, and any bone or abdominal imaging reports. Write down prostate medication, blood thinners and diabetes and blood pressure medication, and do not stop a blood thinner before an endoscopy or biopsy except on a written order from the treating team."
+        ],
+        "bullets": [
+          "Successive PSA tests and prostate biopsy and MRI reports if performed",
+          "Ultrasound of prostate, kidneys and bladder and residual urine measurement",
+          "Urine analysis and culture and recent kidney function and full blood count tests",
+          "Previous stone or urology operation reports and CT image discs if they exist",
+          "A complete medication list, especially benign prostate enlargement medication and blood thinners"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay after prostate surgery, and follow-up after returning",
+        "paragraphs": [
+          "The patient needs a companion who helps with the urinary catheter and collection bag in the first days and knows the fluid intake instructions and how to observe urine colour as the team wrote them. Length of stay depends on the facility's assessment, procedure type, bleeding stability and catheter removal, so do not book a return before the doctor sets your review date.",
+          "After returning, follow the PSA test according to the doctor's schedule and keep the pathology and operation reports for the urologist in your country. Ask before travelling about limits on lifting weights, intercourse and driving, and about what to do at urinary retention, fever or blood clots in the urine, because these instructions are written for your case and not copied from another patient."
+        ],
+        "bullets": [
+          "A companion who learns catheter care from the nursing team before discharge if it stays with you",
+          "Accommodation near the facility until catheter removal and the first review",
+          "Operation and pathology reports kept with the discharge medication list",
+          "A local PSA follow-up date agreed before travel so monitoring is not interrupted"
+        ]
+      }
+    ]
   },
   "endocrinology": {
     "name": "Endocrinology",
@@ -404,9 +758,68 @@
       {
         "q": "Which documents should a French-speaking patient with diabetes prepare?",
         "a": "Prepare your latest lab results, a recent HbA1c and your list of current treatments. In France, 4,471,900 people were treated for diabetes in 2024 according to Assurance Maladie. HEALIX MEDICAL coordinates communication; interpreting results and any treatment decision belong to the medical team."
+      },
+      {
+        "q": "I have diabetes that is not controlled. How much does an endocrinologist review in Turkey cost?",
+        "a": "The cost is not set before the tests and imaging your assessment needs are known, because a sugar adjustment review differs from investigating a wider hormone cause. Send successive HbA1c, your measurement record and medication list, and ask for a written estimate showing the tests and results review included."
+      },
+      {
+        "q": "How long do I need to stay in Turkey to adjust diabetes doses, and is one visit enough?",
+        "a": "Dose adjustment is built on successive measurements and test results, so the team may request a review visit after some days or follow-up of measurements you send from your country according to your case. The endocrinologist sets the stay period after seeing your measurement record and medication, so do not book a final return before he or she writes the plan."
+      },
+      {
+        "q": "When do I repeat the HbA1c test after changing treatment?",
+        "a": "HbA1c is usually repeated after a period long enough for the treatment change to show in average blood sugar, and your doctor sets the date according to your case and daily measurements. Do not wait for HbA1c alone if low or severely high blood sugar repeats, and contact your doctor directly then."
+      },
+      {
+        "q": "I have diabetes and want to stop insulin. Is that possible after assessment?",
+        "a": "Do not stop insulin on your own, because the decision to reduce or stop it depends on diabetes type, pancreatic function, your measurements and other medication. The endocrinologist assesses that with tests and the measurement record, and may adjust the plan gradually with close monitoring if he or she sees it as safe for your case."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does a diabetes and endocrinology assessment in Turkey cost?",
+        "paragraphs": [
+          "An endocrinology assessment is not estimated with one figure, because a diabetes adjustment consultation differs from assessing a thyroid, pituitary or adrenal gland, and differs from a plan that may end in gland surgery. The estimate changes with the number of hormone tests and imaging required, and whether the team needs stimulation or suppression tests performed in stages.",
+          "Ask for a written estimate showing the consultation, tests and imaging included and the results review. A final figure before seeing your previous tests and medication list is an incomplete offer, and ask whether the plan includes a follow-up visit to adjust doses or is calculated separately, and how results are sent to you after returning."
+        ],
+        "bullets": [
+          "The assessment type: diabetes, thyroid, pituitary, adrenal, or another hormone disorder",
+          "Hormone tests and imaging included, and stimulation tests if the doctor requests them",
+          "Test results review and medication adjustment, included in the estimate or a separate visit",
+          "Blood sugar meters or sensors if the team proposes them, included or bought separately",
+          "A remote or local follow-up plan after returning, and what the estimate excludes in medication"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for an endocrinology and diabetes assessment",
+        "paragraphs": [
+          "The endocrinologist may request successive HbA1c tests and the daily blood sugar measurement record, with kidney function, blood lipids, urine albumin analysis and a fundus examination report if performed. Send the diabetes medication and insulin list with doses and times, and records of low blood sugar episodes if they happened, without changing a dose in preparation for travel.",
+          "In thyroid, pituitary or adrenal disorders, send previous hormone tests with their dates and ultrasound or MRI if they exist, and reports of any gland surgery or radioactive iodine treatment. Write your weight and its change and cortisone medication if you took it, because they affect interpretation of many hormone tests."
+        ],
+        "bullets": [
+          "Successive HbA1c and a home measurement record or glucose sensor record if you used one",
+          "Kidney function, blood lipids, urine albumin, fundus and diabetic foot examinations if available",
+          "Previous thyroid, pituitary or adrenal hormone tests arranged by date",
+          "Thyroid ultrasound or pituitary MRI and image discs if performed",
+          "A complete medication list including cortisone, supplements and weight-loss medication if present"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay for an endocrinology assessment, and follow-up after returning",
+        "paragraphs": [
+          "Many endocrinology assessments happen through spaced visits rather than a hospital stay, but some hormone tests need morning attendance or stages, so the team sets your stay period after seeing your tests. A companion helps a diabetes patient keep medication and measurement times during travel, especially with insulin and changing meal times.",
+          "After returning, follow up with an endocrinologist or internist in your country who holds the medication plan and test repeat dates, because adjusting diabetes or thyroid hormone doses is built on successive results, not one visit. Ask before travelling about blood sugar limits that require contact, and how to send your measurements to the team if remote follow-up is agreed."
+        ],
+        "bullets": [
+          "A companion who knows insulin and medication times when the travel and meal schedule changes",
+          "A medication and blood sugar measurement bag in the aircraft cabin, not in checked luggage",
+          "A written plan of medication doses and test repeat dates after returning",
+          "A local doctor agreed with to receive the follow-up plan and adjust doses"
+        ]
+      }
+    ]
   },
   "gastroenterology": {
     "name": "Gastroenterology",
@@ -456,9 +869,68 @@
       {
         "q": "Do I need a referral?",
         "a": "Requirements differ by hospital. We will clarify what the medical provider asks for during coordination."
+      },
+      {
+        "q": "I have acidity and stomach bacteria. How much does an endoscopy in Turkey cost?",
+        "a": "The cost is not set before it is known whether the gastroenterologist will actually request gastroscopy, and whether it will include biopsies, pathology and anaesthesia. Send the bacteria tests, your previous treatments and blood tests, and ask for a written estimate separating the procedure from results review."
+      },
+      {
+        "q": "Do I need a colonoscopy if I have blood in the stool, or is a test enough?",
+        "a": "Blood in the stool is a sign the gastroenterologist assesses with your age, full blood count and family history, and he or she may request colonoscopy to find the source instead of settling for a stool test. Do not delay urgent local assessment at heavy bleeding or dizziness, because that is an emergency, not travel arrangement."
+      },
+      {
+        "q": "How long do I stay after colonoscopy and polyp removal, and can I travel straight away?",
+        "a": "The doctor decides the stay period and fitness to travel according to polyp size, removal method, bleeding risk and the blood thinners you take. Take written instructions on food, activity and bleeding signs, and stay near the facility until the team allows return."
+      },
+      {
+        "q": "I have irritable bowel syndrome. Will travelling to Turkey change the treatment?",
+        "a": "Irritable bowel syndrome is diagnosed after excluding organic causes according to symptoms and alarm signs, and its treatment is usually a dietary and medication plan with long follow-up near your home. A specialist opinion may help if the picture is mixed with weight loss, blood or anaemia, and then previous endoscopies and tests are sent before any travel decision."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much do endoscopies and gastroenterology treatment in Turkey cost?",
+        "paragraphs": [
+          "Gastroscopy is not estimated like colonoscopy, and adding biopsies, polyp removal or varices banding changes the procedure and the estimate. Assessing hepatitis, pancreas disease or inflammatory bowel disease also differs, because tests, imaging and medication follow-up may be the core of the plan, not the endoscopy alone.",
+          "Ask for a written estimate naming the procedure and facility and showing the anaesthesia, biopsies and pathology included. A final figure before previous endoscopy reports and tests are reviewed is an incomplete offer, and ask about the cost of a night's stay if the team needs it after a therapeutic procedure, and about results review after pathology is issued."
+        ],
+        "bullets": [
+          "The procedure type: gastroscopy or colonoscopy, and biopsies, polyp removal or varices banding if needed",
+          "Anaesthesia or sedation included, and bowel preparation and its medication if the endoscopy is colonic",
+          "Blood and stool tests and imaging that may be repeated before the procedure",
+          "The pathology report for biopsies and results review, included or separate",
+          "Stay after a therapeutic procedure and the policy for complications or repeat endoscopy"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for a gastroenterology assessment",
+        "paragraphs": [
+          "The gastroenterologist may request complete previous endoscopy reports with their images and biopsy results, not a summary from memory. Send full blood count, iron and liver function tests, stomach bacteria tests and their previous treatment if performed, and records of bleeding, weight loss or swallowing difficulty as your doctor documented them.",
+          "In liver disease, send virus tests, ultrasound and liver fibrosis measurement if available, and in inflammatory bowel disease send endoscopy and biopsy reports and previous immune medication. Write blood thinners and diabetes medication precisely, because endoscopy preparation and the timing of stopping some medication are the treating team's decision."
+        ],
+        "bullets": [
+          "Previous gastroscopy or colonoscopy reports and biopsy and pathology results",
+          "Recent blood, iron, liver and pancreas function tests if available",
+          "Stomach bacteria tests, their previous treatments and eradication confirmation if performed",
+          "Abdominal imaging, MRI or ultrasound and image discs if they exist",
+          "A complete medication list, especially blood thinners and acidity and diabetes medication"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay after endoscopies, and follow-up after returning",
+        "paragraphs": [
+          "After an endoscopy under anaesthesia the patient needs a companion to accompany them to the accommodation, because driving and important decisions are postponed according to the anaesthesia team's instructions. Length of stay depends on the facility's assessment and procedure type, since a day may suffice for a diagnostic procedure while a therapeutic procedure or bleeding needs longer observation the doctor decides.",
+          "After returning, follow the pathology result with a gastroenterologist in your country, and keep the endoscopy report, its images and the medication plan. Ask before travelling about the surveillance endoscopy repeat date if recommended, and about signs that need emergency care such as vomiting blood, black stool or severe abdominal pain after the procedure."
+        ],
+        "bullets": [
+          "A companion present on endoscopy day to accompany you after anaesthesia and receive instructions",
+          "Accommodation near the facility on the first night after a therapeutic procedure",
+          "Endoscopy and pathology reports kept with a written medication plan",
+          "A local follow-up appointment to review results and adjust treatment when needed"
+        ]
+      }
+    ]
   },
   "oncology": {
     "name": "Oncology",
@@ -508,9 +980,68 @@
       {
         "q": "How are pathology reports shared?",
         "a": "Only through a separate secure channel after your consent, with a clear explanation of who will access them. Never through the website form."
+      },
+      {
+        "q": "I have a tumour and was told I need chemotherapy. How much do the sessions in Turkey cost?",
+        "a": "Sessions are not calculated before the pathology report, tumour stage and proposed treatment protocol are reviewed, because medication, number of stages and accompanying tests differ from case to case. Ask the facility for a written plan showing what each stage includes, and do not rely on a final figure given before your file is studied."
+      },
+      {
+        "q": "Do I send the tumour sample itself to Turkey, or is the pathology report enough?",
+        "a": "Start with the complete report and staining results if present, and the team may request the sample slides or block for re-reading before approving the plan. Do not ship a sample on your own without written instructions from the facility on packaging and the receiving body, so important diagnostic material is not lost."
+      },
+      {
+        "q": "How long do I stay in Turkey if I start chemotherapy there, and can I continue at home?",
+        "a": "Dividing stages between Turkey and your country is the oncology team's decision according to the protocol, medication availability and follow-up near your home. If the team approves completing sessions locally, take a written protocol with doses and lab tests required before each session, and agree with your local doctor before the first stage starts."
+      },
+      {
+        "q": "I had chemotherapy before. Will the team in Turkey start from zero?",
+        "a": "It does not start from zero if you send your previous treatment record complete with doses, dates and imaging results before and after treatment. The team reviews what you took, tumour response and its effects on blood, heart and kidneys, then proposes a next step or a second opinion built on your file, not on a short description."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does cancer treatment in Turkey cost, and what sets it before the treatment plan?",
+        "paragraphs": [
+          "The cost of cancer treatment is not calculated from the diagnosis name alone, because tumour stage, histological type and molecular test results may change the plan between surgery, chemotherapy, radiotherapy or a combination of them. A serious estimate is therefore not issued before the pathology report and imaging are reviewed, and the team may need to re-read the sample or request additional tests before naming any protocol.",
+          "Ask for a written treatment plan from the facility showing the goal, the steps, and what the estimate includes in sessions, tests and stay, and what it excludes in later medication or sessions. Any final figure offered before the pathology and sample are seen is an incomplete offer, and ask how the estimate is recalculated if the plan changes after new results."
+        ],
+        "bullets": [
+          "The type of treatment proposed and number of its stages, and whether surgery or radiotherapy is within the estimate or separate",
+          "Staging tests that may be repeated, such as CT or PET imaging and blood tests",
+          "Re-reading of pathology slides and molecular or immune tests if the team requests them",
+          "Chemotherapy or targeted therapy medication within sessions, and post-discharge medication if present",
+          "Accommodation, companion, and the policy for postponing a session or changing a protocol according to lab results"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for an oncology assessment",
+        "paragraphs": [
+          "The heart of the file is the complete pathology report with the sample site and date, and the team may request the sample slides or wax block to re-read in its laboratory before building the plan. Attach CT, MRI or PET reports with image discs, because a tumour description in a written report is not always enough for the surgeon or radiation doctor.",
+          "Add records of any previous treatment with doses and dates, such as chemotherapy or radiotherapy sessions or operations, and the latest full blood count and liver and kidney function. Write your weight, height, current medication and allergies, and do not send a summary from memory instead of the original reports."
+        ],
+        "bullets": [
+          "Pathology and sample report and immune or molecular staining results if performed",
+          "Imaging discs and reports arranged from oldest to newest to follow tumour change",
+          "A summary of previous operations and chemotherapy and radiotherapy with dates and doses",
+          "Recent blood tests and heart reports if previous treatment may have affected it",
+          "A list of medication and supplements you take, because some interact with cancer treatment"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay during cancer treatment, and follow-up after returning",
+        "paragraphs": [
+          "Cancer treatment is a journey of stages, not necessarily one visit, because the team may decide to start a stage in Turkey and continue another near your home, or the reverse, according to the protocol and your condition. A companion matters especially on session days and after surgery, and length of stay depends on the facility's assessment and blood test results before each session, so make accommodation and bookings extendable.",
+          "Before returning, ask for a written plan of session dates, lab tests and assessment imaging, and a copy of the chemotherapy protocol with medication names and doses to hand to the oncologist in your country. Coordination between the two teams protects you from repeated tests or interrupted treatment, and any fever during low immunity after chemotherapy needs urgent contact as the team instructs."
+        ],
+        "bullets": [
+          "A companion who knows session dates and keeps a copy of the written plan",
+          "Accommodation that allows rest after sessions and is near the facility when urgent need arises",
+          "One file gathering pathology, imaging, the protocol and each stage's reports",
+          "A local oncologist agreed with in advance to take over follow-up between stages"
+        ]
+      }
+    ]
   },
   "cardiology": {
     "name": "Cardiology",
@@ -569,9 +1100,68 @@
       {
         "q": "Is a stent always necessary for renal artery stenosis?",
         "a": "No. Many situations are managed with medication and monitoring; the decision on angioplasty or surgery belongs to the cardiology and nephrology team after a complete assessment."
+      },
+      {
+        "q": "I had catheterisation and was told I need open heart surgery. Can I get a second opinion in Turkey?",
+        "a": "Yes, a second opinion starts by sending the catheterisation disc, echo report and your medication list for the cardiology team and heart surgeon to review together. The team may support coronary bypass or propose stents or medication treatment, the final decision comes after assessing your case, and your first doctor's opinion is not cancelled merely by sending the file."
+      },
+      {
+        "q": "How much does heart stent placement cost, and does it include diagnostic catheterisation?",
+        "a": "The amount is not set before the catheterisation disc is watched and the number and positions of stents and heart muscle condition are known. Ask the facility to write in its estimate whether it includes diagnostic catheterisation if repeated, the number of stents included, and hospital and intensive care days, because one differing item changes comparison between offers."
+      },
+      {
+        "q": "How long do I stay after heart valve replacement, and can I fly straight away?",
+        "a": "The heart surgery team decides the stay period and fitness to fly after the operation according to rhythm, the wound, breathing, blood tests and blood thinners. Do not rely on another patient's experience, and ask for written travel permission and a medication plan before booking the return."
+      },
+      {
+        "q": "I have narrowed arteries. Are stents better, or bypass surgery?",
+        "a": "There is no single answer for every patient, because choosing between stents and coronary bypass depends on the number of arteries, narrowing positions, heart muscle condition, diabetes and kidney function. The heart team that watches the catheterisation disc and assesses you clinically explains the advantages and risks of each option for your case specifically."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does open heart surgery and coronary bypass in Turkey cost?",
+        "paragraphs": [
+          "The heart cost question is not answered before the procedure itself is known, because therapeutic catheterisation with stents is not coronary bypass, and valve surgery is not a rhythm disorder assessment. The estimate changes with the number of affected arteries and the condition of heart muscle and valves, and whether the team needs a new diagnostic catheterisation or additional imaging before deciding.",
+          "Ask for a written estimate naming the proposed procedure and the facility, separating team fees, intensive care, hospital days and stents or the valve if they are within the plan. Any final figure given before the catheterisation disc and echo report are seen is an incomplete offer, and ask about the cost of a longer stay or a pacemaker if its need appears during assessment."
+        ],
+        "bullets": [
+          "The procedure type: catheterisation and stents, coronary bypass, valves, or a combination the heart team decides",
+          "Intensive care and ventilator days if needed, and the stay period included after surgery",
+          "Number and type of stents or valve type if the procedure includes them, written in the estimate",
+          "Pre-operative tests that may be repeated, such as echo, blood tests and lung and kidney assessment",
+          "The policy for complications and intensive care readmission, and what the estimate excludes in discharge medication and follow-up"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for a cardiology assessment",
+        "paragraphs": [
+          "The most important thing sent in artery cases is the diagnostic catheterisation disc itself, not the paper report alone, because the cardiology team and heart surgeon may build a different second opinion when watching the images. The team may also request the echo report to measure heart muscle efficiency and valve condition, the ECG, and the latest diabetes, kidney, lipid and full blood count tests.",
+          "Write your medication list precisely, especially blood thinners and blood pressure and diabetes medication, and mention any previous stents, their date and the hospital that placed them if you know it. Do not stop a blood thinner in preparation for travel or catheterisation except on a written medical order, because stopping timing differs by medication and procedure."
+        ],
+        "bullets": [
+          "The diagnostic catheterisation disc and its report, and previous stent or bypass reports if present",
+          "Echo report, ECG and Holter monitor if performed for rhythm disorder",
+          "Heart valve reports and measurements, and any CT imaging of the coronary arteries",
+          "A summary of chest pain, breathlessness and walking ability as your doctor recorded them, without exaggeration or hiding",
+          "Other conditions such as diabetes, kidney failure and asthma, and contrast dye allergy if it happened before"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay after heart procedures, and follow-up after returning",
+        "paragraphs": [
+          "A bypass or valve patient needs a companion staying nearby after discharge, helping with gradual walking, medication and wound review, while a catheterisation patient's stay may be shorter according to the team's decision. The period in both cases depends on the facility's assessment and stability of rhythm, blood pressure and lab results, so do not book a final return before the team allows flying.",
+          "After returning, follow up with a cardiologist in your country who holds the operation or catheterisation report and medication list, especially blood thinners and cholesterol and blood pressure medication. Ask the team before travelling about limits on lifting weights, driving and returning to work, and about signs that need immediate emergency care such as new chest pain or severe breathlessness."
+        ],
+        "bullets": [
+          "A companion able to stay through the intensive care period and first reviews after discharge",
+          "Accommodation near the facility with a lift if stair climbing is tiring after surgery",
+          "The catheterisation or operation report documenting stent positions or surgical grafts",
+          "A local follow-up appointment arranged before travel so medication is not interrupted after returning"
+        ]
+      }
+    ]
   },
   "rehabilitation-physiotherapy": {
     "name": "Rehabilitation and Physiotherapy",
@@ -626,9 +1216,68 @@
       {
         "q": "Does rehabilitation care also exist in France?",
         "a": "Yes. In 2024, 1,793 healthcare facilities reported medical and rehabilitation care activity in France, according to DREES. HEALIX MEDICAL coordinates communication with contracted facilities in Türkiye for patients who choose that pathway; the rehabilitation programme is defined by the medical team and physiotherapists."
+      },
+      {
+        "q": "My mother had a stroke and does not walk well. How much does a rehabilitation programme in Turkey cost?",
+        "a": "The cost is not set before her current ability in sitting, standing, walking, swallowing and speech is assessed, and the number of physiotherapy, occupational therapy and speech sessions proposed. Send the discharge report, brain imaging and medication list, and ask for a written plan with goals and measurements, not a promise of a walking date."
+      },
+      {
+        "q": "How many physiotherapy sessions do I need after knee replacement, and can I complete them at home?",
+        "a": "The surgeon and rehabilitation team decide session number and intensity according to knee bending, muscle strength, pain and walking pattern. You can complete the programme in your country with a written plan and starting measurements, provided your local therapist contacts the team at movement setback or wound swelling."
+      },
+      {
+        "q": "How long do I stay in Turkey for a rehabilitation programme after spinal cord injury?",
+        "a": "Programme duration is set after assessing injury level and your ability in transfers, sitting, skin care and bladder care, with staged goals remeasured during the stay. Make accommodation and bookings extendable, and agree on a reassessment date before the team decides return with a home plan."
+      },
+      {
+        "q": "I have chronic back pain. Will physiotherapy in Turkey replace surgery?",
+        "a": "That is not settled before the pain cause, MRI images, leg strength and sensation are examined, because some disc cases respond to an organised rehabilitation programme and some need a neurosurgeon's opinion. Send your previous reports and movement measurements, and ask the team about the programme goal and how its success is measured, with no promises of cancelling surgery."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does a rehabilitation and physiotherapy programme in Turkey cost, and how do sessions change it?",
+        "paragraphs": [
+          "A rehabilitation programme is not estimated from the condition name alone, because rehabilitation after a stroke differs from rehabilitation after joint replacement, spinal cord injury or Parkinson's. The estimate changes with the number and intensity of sessions, whether it includes physiotherapy, occupational therapy, speech and swallowing, and the patient's need for assistive devices or adapted accommodation.",
+          "Ask the rehabilitation centre for a written plan showing programme goals, session numbers and progress assessments included. A final figure before discharge reports and your current movement ability are reviewed is an incomplete offer, and ask how the estimate is recalculated if the team needs to extend or reduce the programme according to your progress."
+        ],
+        "bullets": [
+          "The programme type: after stroke or joint surgery, nerve injury, or chronic pain",
+          "Physiotherapy, occupational therapy, speech and swallowing sessions included weekly",
+          "Movement, balance and swallowing assessments at the programme's start and end",
+          "Assistive devices or splints if the team proposes them, included or separate",
+          "Companion accommodation and the policy for extending or stopping the programme according to progress"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for a rehabilitation assessment",
+        "paragraphs": [
+          "The rehabilitation team may request the discharge report from the hospital that treated the stroke, surgery or injury, with the medication list and weight-bearing or movement restrictions the surgeon set. Send a practical description of your current ability in sitting, standing, walking, stairs, hand use, speech and swallowing, as your local therapist assesses it if there is one.",
+          "Add relevant brain, spine or joint imaging and reports of muscle spasticity, nerve pain or pressure sores if present. Mention assistive devices you use now and wheelchair measurements if it travels with you, because preparing accommodation and transport is part of the rehabilitation plan, not a later detail."
+        ],
+        "bullets": [
+          "Discharge report, operation or stroke report and current medication list",
+          "Previous physiotherapy, occupational therapy or speech assessment with movement and swallowing measurements",
+          "Brain, spinal cord or joint imaging and its reports if relevant",
+          "The surgeon's restrictions on weight bearing or joint bending written as they are",
+          "Skin condition, pressure sores, spasticity and pain, and assistive devices you use now"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay in a rehabilitation programme, and follow-up after returning",
+        "paragraphs": [
+          "A rehabilitation patient's companion learns safe transfer methods and home exercises from the team, because the programme does not succeed with centre sessions alone. Length of stay depends on the facility's assessment and realistic goals measured by movement and independence, so agree before travelling on a reassessment date at which extension or return with a home plan is decided.",
+          "After returning, complete the exercises as the team wrote them and follow up with a physiotherapist in your country who holds the start and end measurements. Ask about devices you need at home and adapting the bathroom and entrances, and about signs that need review such as repeated falls, severe new pain or worsening swallowing."
+        ],
+        "bullets": [
+          "A companion who trains with the team on transfers and exercises before the programme ends",
+          "Adapted accommodation without stairs, with a safe bathroom, near the rehabilitation centre",
+          "A written home exercise plan with goals and measurements, not general instructions",
+          "A local therapist agreed with to receive the measurements and complete the programme"
+        ]
+      }
+    ]
   },
   "hematology": {
     "name": "Hematology",
@@ -678,8 +1327,67 @@
       {
         "q": "Can my local doctor communicate with the team?",
         "a": "Communication between doctors is arranged by the medical provider. We can help coordinate the contact."
+      },
+      {
+        "q": "My brother could be my marrow donor. What is the matching test and what are its steps?",
+        "a": "Compatibility testing usually starts with a blood test for the patient and siblings to compare tissue compatibility markers, and the hematology centre decides who completes the medical assessment for donation. Being a brother does not necessarily mean he is matched, donation is voluntary and without payment under Law No. 2238, and no transplant date is set before both assessments are complete."
+      },
+      {
+        "q": "How much does a bone marrow transplant from a donor cost, and does it include the donor search?",
+        "a": "The amount is not set before your diagnosis, disease stage, transplant type and cell source are reviewed. Ask the centre to write in its estimate whether it includes donor compatibility tests or searching for a donor, preparation and isolation stages, and blood and platelet transfusion, because excluding one item changes the whole calculation."
+      },
+      {
+        "q": "How long do I stay in Turkey after a bone marrow transplant, and can I return and complete follow-up at home?",
+        "a": "The team decides the stay period according to blood recovery, your immunity, absence of infection and your need for anti-rejection medication if the transplant is from a donor. Completing follow-up in your country is possible only with a written plan, a local hematologist receiving your file, and a clear lab test schedule before booking the return."
+      },
+      {
+        "q": "I have severe anaemia. Does that mean I need a bone marrow transplant?",
+        "a": "Severe anaemia has many causes, from iron deficiency or bleeding to bone marrow diseases, and a bone marrow transplant is not decided from a full blood count alone. The hematologist reviews the tests and may request marrow aspiration and special tests before naming the diagnosis or proposing any advanced treatment."
       }
     ],
-    "cta": "Enquire about coordination for this service"
+    "cta": "Enquire about coordination for this service",
+    "extraSections": [
+      {
+        "heading": "How much does a bone marrow transplant in Turkey cost, and how much does a matched donor affect it?",
+        "paragraphs": [
+          "A bone marrow transplant is not one procedure at a uniform price, because autologous transplantation from the patient's own cells differs from transplantation from a matched donor, and the preparation stages, chemotherapy before it, isolation period and follow-up after it differ. The estimate changes with the diagnosis and disease state at transplantation, and whether the team needs a donor search or additional compatibility tests.",
+          "Ask the hematology centre for a written plan separating assessment, preparation, transplantation and stay stages, and what the estimate includes in medication, blood and platelet transfusion. Any final figure before bone marrow reports, genetic tests and the donor file are reviewed is an incomplete offer, and do not build your decision on promises of guaranteed results."
+        ],
+        "bullets": [
+          "The transplant type proposed: autologous, from a matched related donor, or from a source the centre searches for",
+          "Donor compatibility tests and medical assessment if the transplant is from a donor",
+          "Preparation treatment stages and isolation and hospital days included in the estimate",
+          "Blood and platelet transfusion and anti-infection medication in hospital, included or as needed",
+          "Post-discharge follow-up, periodic lab tests and the policy for a longer stay at complications"
+        ]
+      },
+      {
+        "heading": "Reports and tests to send before travelling for a hematology and bone marrow assessment",
+        "paragraphs": [
+          "The hematology team may request complete bone marrow aspiration and biopsy reports, with the genetic and immune tests that defined the type of leukaemia, lymphoma or aplastic anaemia. Send successive full blood counts and records of any previous chemotherapy with doses and dates, and imaging results if the disease is lymphatic.",
+          "In donor transplantation, send whatever is available about brothers and sisters, their blood groups and compatibility tests if performed, because the search for a matched donor usually starts with siblings and then widens as the centre decides. Cell donation is voluntary and without payment under Turkish Law No. 2238, and the donor undergoes an independent medical assessment before any procedure."
+        ],
+        "bullets": [
+          "Complete bone marrow, pathology, genetic and immune test reports",
+          "Successive full blood counts and liver, kidney and virus tests if performed",
+          "Records of previous chemotherapy or targeted therapy and response as your doctor documented them",
+          "Lymph node or spleen imaging reports if they were within the diagnosis",
+          "Details of siblings nominated for compatibility and their previous tests if available"
+        ]
+      },
+      {
+        "heading": "Companion and length of stay during a bone marrow transplant, and follow-up after returning",
+        "paragraphs": [
+          "A bone marrow transplant patient's companion is a daily partner in hygiene, food and temperature observation, and needs clean accommodation near the centre after discharge because immunity is weak in the recovery phase. Length of stay depends on the facility's assessment, bone marrow recovery and absence of infection, so make the stay and bookings extendable and do not promise a fixed return date.",
+          "Before returning, ask for a written plan for anti-rejection medication if the transplant is from a donor, a schedule of full blood counts and follow-up tests, and instructions on food, mixing with people and vaccinations as the team decides. Agree with a hematologist in your country to receive the file, and know that fever in the low-immunity phase needs urgent contact, not waiting."
+        ],
+        "bullets": [
+          "A companion staying with you through the isolation phase and close-spaced reviews after discharge",
+          "Nearby, clean accommodation with easy access to the centre at raised temperature",
+          "A file gathering marrow reports, the protocol, discharge medication and the lab test schedule",
+          "A local hematologist agreed with on follow-up before the transplant stage begins"
+        ]
+      }
+    ]
   }
 }

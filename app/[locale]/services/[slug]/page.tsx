@@ -76,9 +76,9 @@ export default async function ServiceDetailPage({ params }: Props) {
   const relatedGuideIds = SERVICE_RELATED_GUIDES[svc.id].filter((id) =>
     guideInLocale(getGuideById(id), locale)
   );
-  /** Arabic service pages carry extra country-focused sections (cost
-      factors, reports to send, companion and stay) that other locales do
-      not have yet; render them only when present in the content. */
+  /** Every service page carries extra sections in all five languages
+      (cost factors, reports to send, companion and stay), each written
+      for that language's readers. */
   const extraSections =
     "extraSections" in content
       ? (content.extraSections as {

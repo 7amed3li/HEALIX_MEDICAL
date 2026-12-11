@@ -52,9 +52,68 @@
       {
         "q": "Pourquoi des patients francophones préparent-ils aussi une demande en Turquie ?",
         "a": "Parce que l'accès à la greffe dépend partout d'une évaluation médicale et de règles strictes. En France, 1 439 greffes de foie ont été réalisées en 2024 selon l'Agence de la biomédecine. HEALIX MEDICAL coordonne uniquement la communication avec des centres de transplantation agréés en Turquie ; l'éligibilité du patient et du donneur reste décidée par l'équipe hospitalière."
+      },
+      {
+        "q": "J'ai une cirrhose et mon frère veut me faire un don : quelle est la première étape avant de voyager ?",
+        "a": "Commencez par envoyer vos comptes rendus récents, les données de votre frère et les documents de parenté pour que le centre de transplantation évalue les deux dossiers ensemble. Le frère est un parent du deuxième degré, dans la limite du quatrième degré de la loi n° 2238, mais l'acceptation médicale du donneur et son consentement libre sans contrepartie sont deux conditions indépendantes, et l'équipe peut demander des examens supplémentaires avant toute date de voyage."
+      },
+      {
+        "q": "Combien de temps durent les médicaments antirejet après une greffe de foie, et puis-je les arrêter si mes analyses s'améliorent ?",
+        "a": "Ne les arrêtez pas et ne réduisez pas leur dose de vous-même, quelle que soit l'amélioration des analyses. La durée du traitement et sa diminution progressive sont décidées par l'équipe de transplantation selon la fonction hépatique, le taux du médicament dans le sang et votre état général, et le suivi médicamenteux se poursuit habituellement longtemps avec des contrôles réguliers."
+      },
+      {
+        "q": "Combien de temps rester en Turquie, le donneur et moi, et peut-il rentrer avant moi ?",
+        "a": "La durée ne se détermine pas avant l'évaluation et l'intervention, car la sortie de chacun dépend de sa récupération et de ses analyses. L'équipe peut autoriser le retour du donneur avant celui du receveur dans certains cas, mais la décision appartient au centre après l'examen de la plaie, de la fonction hépatique et de l'aptitude au voyage : ne réservez pas un retour définitif avant que l'équipe l'ait écrit."
+      },
+      {
+        "q": "Je suis égyptien et j'ai une fibrose du foie : le donneur doit-il être mon parent, ou un ami convient-il ?",
+        "a": "La voie pratique pour le patient étranger est un donneur vivant parent jusqu'au quatrième degré ou un époux ou une épouse remplissant les conditions de la loi, et la personne en dehors de ce cadre a besoin de l'approbation de la commission d'éthique selon le règlement du 9 décembre 2022. Toute contrepartie financière pour le don est interdite par la loi n° 2238, et un ami n'est pas accepté sur son seul consentement."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte une greffe de foie en Turquie, et comment cela varie-t-il selon la cirrhose ?",
+        "paragraphs": [
+          "Il n'existe pas de chiffre unique adapté à chaque patient du foie, car la cirrhose chez une personne peut s'accompagner d'ascite, de varices œsophagiennes ou d'un trouble de la coagulation, pendant que la fibrose hépatique d'une autre reste relativement stable. Le centre de transplantation construit donc son estimation sur l'évaluation conjointe du receveur et du donneur, et sur la nécessité éventuelle d'examens supplémentaires du cœur, des poumons et des reins avant toute décision.",
+          "Demandez que l'estimation vous parvienne par écrit de l'établissement lui-même après l'étude des comptes rendus, et non comme un message bref avec un montant définitif. Toute proposition qui tranche le montant avant d'avoir vu les analyses de fonction hépatique, l'imagerie et les comptes rendus du donneur envisagé est incomplète : posez toujours la question des postes exclus et de la manière dont un séjour plus long ou des soins intensifs sont traités si l'équipe en a besoin."
+        ],
+        "bullets": [
+          "Le type d'évaluation demandé pour le receveur, les examens du donneur vivant et l'imagerie des vaisseaux et du volume du foie selon ce que l'équipe décide",
+          "La durée d'hospitalisation incluse pour le patient et pour le donneur séparément, et les jours de soins intensifs s'ils font partie de l'estimation",
+          "Les médicaments à l'hôpital, en particulier les antirejet dans la première phase, et si les médicaments de sortie sont inclus ou achetés séparément",
+          "Ce que l'estimation comprend en analyses, imagerie et endoscopies, et ce qui peut être refait en Turquie malgré son envoi depuis votre pays",
+          "La politique en cas de complications, de transfusion et de séjour supplémentaire, avec le nom de l'établissement et l'acte écrits explicitement dans la proposition"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation d'une greffe de foie",
+        "paragraphs": [
+          "Un bon dossier épargne beaucoup de questions, mais il ne remplace pas l'évaluation du centre de transplantation à l'arrivée. L'équipe peut demander des comptes rendus récents classés par date, avec une traduction claire des noms de médicaments et des doses, et l'indication de la cause de la maladie du foie si elle est connue, comme une hépatite virale, une maladie auto-immune ou une stéatose hépatique, sans que vous cherchiez à interpréter les résultats vous-même.",
+          "Envoyez aussi ce qui existe sur le donneur envisagé, groupe sanguin et analyses antérieures, avec les documents de parenté, car le parcours du donneur vivant est régi par la loi turque n° 2238 et le règlement des services de transplantation d'organes publié le 9 décembre 2022. Le parent jusqu'au quatrième degré ou l'époux ou l'épouse remplissant les conditions de mariage prévues suit habituellement la voie de la parenté documentée, et la personne en dehors de ce cadre a besoin de l'approbation de la commission d'éthique avant la greffe."
+        ],
+        "bullets": [
+          "Analyses de fonction hépatique et de coagulation, numération sanguine, fonction rénale et électrolytes, et sérologies virales si elles ont été faites",
+          "Comptes rendus d'échographie, de scanner ou d'IRM du foie et des vaisseaux, avec les disques ou les liens d'images lorsqu'ils sont demandés",
+          "Compte rendu d'endoscopie des varices œsophagiennes s'il existe, et historique d'ascite, d'hémorragie ou d'encéphalopathie hépatique si l'un est survenu",
+          "Liste des médicaments actuels et résumé des maladies du cœur, du diabète, de l'hypertension, des allergies et des interventions antérieures",
+          "Données du donneur envisagé et documents prouvant la parenté, et ce qui établit sa capacité légale et son consentement libre sans aucune contrepartie"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour après une greffe de foie et le suivi après le retour",
+        "paragraphs": [
+          "Pour une greffe de foie voyagent souvent le patient, le donneur et une troisième personne qui aide les deux, car le donneur lui-même a besoin de soins après la chirurgie et ne peut pas être le seul accompagnant. Vérifiez avant de réserver les règles de visa du donneur et de l'accompagnant selon la nationalité et l'âge, car l'exemption du patient ne signifie pas automatiquement celle de tous ceux qui l'accompagnent, et la personne qui réside en Turquie au titre de la loi n° 6458 peut voir son dossier examiné par la commission d'éthique même en présence d'une parenté.",
+          "La durée du séjour n'est pas une promesse fixe : le centre de transplantation la détermine après l'évaluation, selon la récupération du receveur et du donneur et les résultats des analyses successives. Avant le retour, demandez un plan écrit des médicaments antirejet, des dates d'analyses de fonction hépatique et de dosage du médicament, et le nom du service à consulter dans votre pays en cas de fièvre, de jaunissement des yeux ou de douleur abdominale, car l'ajustement des doses d'antirejet est la décision de la seule équipe de transplantation."
+        ],
+        "bullets": [
+          "Un accompagnant indépendant du donneur pour suivre les rendez-vous, les documents et l'hébergement hors de l'hôpital",
+          "Un hébergement proche permettant un retour rapide au centre si une analyse ou une consultation soudaine est demandée",
+          "Des copies des comptes rendus de l'intervention et de la sortie et la liste des médicaments sous leur nom générique, pas seulement commercial",
+          "Un accord préalable avec un hépatologue dans votre pays pour prendre le relais du suivi et envoyer les résultats au centre si nécessaire"
+        ]
+      }
+    ]
   },
   "kidney-transplantation": {
     "name": "Transplantation rénale",
@@ -104,9 +163,68 @@
       {
         "q": "Recevrai-je un tarif dès le premier contact ?",
         "a": "Les informations tarifaires proviennent uniquement de l’établissement médical après étude du dossier. Nous ne garantissons aucun coût final."
+      },
+      {
+        "q": "Je suis en dialyse depuis des années et ma sœur veut me faire un don : combien de temps rester en Turquie ?",
+        "a": "La durée du séjour ne se détermine pas avant votre évaluation et celle de votre sœur, car elle dépend des examens de compatibilité, de l'état de votre cœur et de votre récupération à tous les deux après l'intervention. La sœur est une parente du deuxième degré, dans la limite du quatrième degré, mais son acceptation comme donneuse est une décision médicale et juridique du centre : réservez un voyage modifiable jusqu'à ce que l'équipe écrive son plan."
+      },
+      {
+        "q": "Combien coûte une greffe de rein si la donneuse est mon épouse, et l'organe lui-même a-t-il un prix ?",
+        "a": "L'organe lui-même n'a pas de prix, et la loi n° 2238 interdit toute contrepartie pour le don. Ce qui est estimé, ce sont vos examens à tous les deux, vos deux interventions, l'hospitalisation et les médicaments, et l'estimation est émise par écrit par le centre de transplantation après l'étude des deux dossiers, avec la vérification de la condition de durée du mariage prévue par le règlement du 9 décembre 2022."
+      },
+      {
+        "q": "Combien de temps attendre l'approbation de la commission d'éthique si le donneur n'est pas mon parent ?",
+        "a": "Il n'existe pas de date garantie annoncée avant le dépôt du dossier : la commission examine les cas que la loi détermine selon le règlement des services de transplantation d'organes du 9 décembre 2022, et c'est le centre de transplantation qui constitue le dossier et le dépose. L'exhaustivité des documents d'identité, de parenté ou de relation et du consentement libre du donneur aide à éviter des demandes supplémentaires, et le refus est contraignant : on ne cherche pas une autre commission."
+      },
+      {
+        "q": "Je suis en dialyse en Égypte : dois-je arrêter la dialyse avant le voyage ou continuer jusqu'à l'intervention ?",
+        "a": "Continuez le calendrier de dialyse que votre médecin a fixé et ne l'arrêtez pas en vue du voyage. Le centre de transplantation coordonne le moment de la dernière séance avant l'intervention après l'évaluation de votre état et de vos résultats d'analyses, et tout changement du nombre de séances ou du poids sec doit émaner d'une équipe médicale qui connaît votre situation."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte une greffe de rein en Turquie, et en quoi cela diffère-t-il si le donneur est un parent ?",
+        "paragraphs": [
+          "Le coût d'une greffe de rein ne concerne pas l'organe lui-même, le don étant sans contrepartie selon la loi turque n° 2238, mais le travail médical autour du patient et du donneur. L'estimation diffère selon les années de dialyse, l'état du cœur et des vaisseaux, la nécessité éventuelle de séances de dialyse avant ou après l'intervention, et le nombre d'examens de compatibilité que le centre refait.",
+          "N'acceptez pas de montant définitif avant que le centre de transplantation ait vu vos analyses et le dossier du donneur envisagé. Une estimation sérieuse écrit le nom de l'établissement, sépare ce qui concerne le receveur de ce qui concerne le donneur, et indique l'hospitalisation incluse et la politique en matière de soins intensifs ou de dialyse supplémentaire, car l'omission d'un seul poste peut changer tout le calcul de votre voyage."
+        ],
+        "bullets": [
+          "Les examens de compatibilité, le groupe sanguin et les anticorps selon ce que le laboratoire du centre demande",
+          "L'évaluation du cœur et des vaisseaux du patient, surtout avec une longue durée de dialyse ou un diabète et une hypertension",
+          "L'intervention du donneur, son hospitalisation et son suivi, séparés dans l'estimation de l'intervention du receveur",
+          "Les séances de dialyse avant ou après la greffe si l'équipe décide qu'elles sont nécessaires",
+          "Les médicaments antirejet à l'hôpital et les médicaments de sortie, et s'ils sont inclus ou non"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation d'une greffe de rein",
+        "paragraphs": [
+          "L'équipe peut demander un résumé de l'unité de dialyse indiquant la durée du traitement, le nombre de séances, le poids sec et les problèmes d'abord vasculaire, avec les dernières analyses de créatinine, d'urée, d'électrolytes, d'hémoglobine, de calcium, de phosphore et d'hormone parathyroïdienne si elles existent. Ajoutez la cause de l'insuffisance rénale si elle est connue, et l'historique d'une greffe antérieure, d'une transfusion ou d'une grossesse, car ces détails influencent les questions de compatibilité.",
+          "Pour le donneur, envoyez le groupe sanguin, les analyses disponibles et les documents de parenté. Le don vivant vient habituellement d'un parent jusqu'au quatrième degré ou de l'époux ou de l'épouse remplissant les conditions de mariage de la loi n° 2238 et du règlement des services de transplantation d'organes du 9 décembre 2022, et en dehors de ce cadre l'approbation de la commission d'éthique est obligatoire, sans qu'aucune contrepartie financière pour le rein soit acceptée."
+        ],
+        "bullets": [
+          "Comptes rendus d'échographie des deux reins et de la vessie, et toute imagerie des vaisseaux ou de l'uretère si elle a été faite",
+          "Électrocardiogramme et comptes rendus cardiaques ou de coronarographie s'ils existent, et liste des médicaments de l'hypertension et du diabète",
+          "Historique des infections urinaires répétées, des calculs ou des interventions urinaires antérieures",
+          "Sérologies virales et groupe sanguin du patient et du donneur envisagé s'ils sont disponibles et récents",
+          "Documents prouvant la parenté et passeports, pour vérifier le visa du donneur avant de fixer une date"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour après une greffe de rein et le suivi après le retour",
+        "paragraphs": [
+          "Le patient greffé du rein a besoin d'un accompagnant autre que le donneur pendant les premiers jours, car le donneur récupère lui aussi de son intervention. Vérifiez le visa de chaque voyageur selon sa nationalité et son âge : un donneur irakien, libyen ou algérien dans une certaine tranche d'âge peut avoir besoin d'un visa même si le patient est exempté, et la personne qui réside en Turquie au titre de la loi n° 6458 peut voir son dossier présenté à la commission d'éthique même si le donneur est un parent.",
+          "Le patient reste près du centre pendant la durée que l'équipe détermine après l'intervention, pour surveiller la quantité d'urine, la créatinine et le taux des médicaments antirejet. Avant le retour, prenez le compte rendu de sortie, le plan des analyses périodiques et les limites de boisson et de sel telles que l'équipe les a écrites, convenez avec un néphrologue dans votre pays de l'examen des résultats et de leur envoi au centre, et ne modifiez aucun médicament antirejet à la moindre amélioration ressentie."
+        ],
+        "bullets": [
+          "Un accompagnant qui aide pour les médicaments et les rendez-vous pendant que le donneur se repose après son intervention",
+          "Un hébergement d'où l'on accède facilement au centre pour les analyses rapprochées après la sortie",
+          "La liste des médicaments antirejet sous leur nom générique et les horaires des doses écrits clairement",
+          "Un plan de ce qu'il faut faire en cas de diminution de l'urine, de fièvre ou de douleur au siège de la greffe après le retour"
+        ]
+      }
+    ]
   },
   "parkinsons-disease": {
     "name": "Maladie de Parkinson",
@@ -170,9 +288,68 @@
       {
         "q": "Quels éléments une famille francophone doit-elle rassembler avant la demande ?",
         "a": "Rassemblez les comptes rendus de neurologie, la liste des traitements et leurs horaires, et l'évolution récente des symptômes. En France, 275 000 personnes étaient traitées pour une maladie de Parkinson selon la réponse publiée à l'Assemblée nationale le 25 mars 2025. HEALIX MEDICAL coordonne la communication ; toute décision médicale appartient à l'équipe soignante."
+      },
+      {
+        "q": "Mon père a la maladie de Parkinson avec un tremblement fort : combien coûte l'intervention de stimulation profonde en Turquie ?",
+        "a": "Le coût ne se détermine pas avant l'évaluation de l'éligibilité de votre père à la stimulation profonde, car l'équipe examine sa réponse aux médicaments, son état cognitif et l'imagerie avant même de proposer la chirurgie. Envoyez l'historique des médicaments avec leurs horaires et les comptes rendus du neurologue, et demandez une estimation écrite séparant l'évaluation de l'intervention et de la programmation du dispositif."
+      },
+      {
+        "q": "La stimulation cérébrale profonde guérit-elle définitivement la maladie de Parkinson et arrête-t-elle les médicaments ?",
+        "a": "La stimulation profonde est une option pour certains patients soigneusement sélectionnés afin d'atténuer des symptômes moteurs précis ; elle n'est pas présentée comme une guérison définitive et ne signifie pas nécessairement l'arrêt des médicaments. L'équipe des troubles du mouvement et de neurochirurgie explique le bénéfice attendu et les risques pour votre cas après les tests d'éligibilité, et peut décider que l'ajustement des médicaments est plus adapté."
+      },
+      {
+        "q": "Combien de temps rester en Turquie pour l'évaluation de la maladie de Parkinson et l'ajustement du médicament, et un accompagnant est-il nécessaire ?",
+        "a": "La durée de l'évaluation est déterminée par l'équipe selon les examens moteurs et cognitifs et l'imagerie demandés, et l'accompagnant est important surtout pour observer les périodes de blocage et régler les horaires des doses pendant le voyage. Rendez les réservations modifiables jusqu'à ce que l'équipe écrive le plan de médicaments et la date de contrôle."
+      },
+      {
+        "q": "Je suis en Égypte et j'ai entendu parler d'injections de cellules souches pour la maladie de Parkinson : est-ce un traitement garanti ?",
+        "a": "Non, les cellules souches ne sont pas présentées comme un traitement d'efficacité établie dans la maladie de Parkinson, et toute proposition qui vous promet une amélioration garantie mérite une grande prudence et des questions écrites sur les preuves, l'autorisation et les risques. Demandez à l'équipe des troubles du mouvement les options approuvées pour votre cas, de l'ajustement des médicaments à la rééducation et à l'évaluation de la stimulation profonde lorsqu'elle convient."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte l'évaluation de la maladie de Parkinson et la stimulation cérébrale profonde en Turquie ?",
+        "paragraphs": [
+          "L'évaluation de la maladie de Parkinson ne s'estime pas par un seul chiffre : une consultation de neurologue spécialiste des troubles du mouvement pour ajuster les médicaments diffère de l'évaluation de l'éligibilité à la stimulation cérébrale profonde, qui peut comprendre des tests moteurs et cognitifs, une imagerie et une équipe pluridisciplinaire. Un programme de rééducation, d'orthophonie et de déglutition diffère aussi selon le stade de la maladie et les besoins quotidiens du patient.",
+          "Demandez une estimation écrite séparant l'évaluation de tout acte proposé, et indiquant les examens et consultations inclus. Le montant définitif avant l'examen de l'historique de vos médicaments et de votre réponse à ceux-ci est une proposition incomplète, et méfiez-vous de toute proposition qui vous promet une guérison ou un résultat garanti, surtout si elle lie le prix à un traitement par cellules souches d'efficacité non établie dans la maladie de Parkinson."
+        ],
+        "bullets": [
+          "Le type d'évaluation : ajustement des médicaments, éligibilité à la stimulation profonde, ou programme de rééducation, d'orthophonie et de déglutition",
+          "Les examens moteurs et cognitifs et l'imagerie que l'équipe des troubles du mouvement peut demander",
+          "Les consultations d'ajustement des médicaments ou de programmation du dispositif de stimulation s'il est implanté, incluses ou séparées",
+          "Les séances de kinésithérapie, d'ergothérapie et d'orthophonie incluses dans tout programme proposé",
+          "L'hébergement de l'accompagnant, la politique de suivi après le retour et ce que l'estimation ne comprend pas"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation de la maladie de Parkinson",
+        "paragraphs": [
+          "L'équipe des troubles du mouvement peut demander l'historique des médicaments de la maladie de Parkinson avec leurs doses et leurs horaires précis, et la description des périodes d'amélioration, de blocage moteur et de mouvements involontaires tels que la famille les observe un jour ordinaire. Envoyez l'IRM cérébrale si elle a été faite et les comptes rendus du neurologue précédent, et mentionnez les hallucinations, les troubles du sommeil, la constipation ou la chute de tension au lever s'ils existent.",
+          "Dans l'évaluation de la stimulation profonde, l'équipe peut demander un test de réponse à la lévodopa et une évaluation cognitive et psychologique, car l'éligibilité ne se tranche pas sur la seule intensité du tremblement. Quant aux cellules souches dans la maladie de Parkinson, elles ne sont pas présentées comme un traitement d'efficacité établie, et tout discours à leur sujet doit distinguer clairement la recherche expérimentale du traitement approuvé, sans promesses d'amélioration."
+        ],
+        "bullets": [
+          "La liste des médicaments de la maladie de Parkinson avec dose et horaire, et les médicaments associés du sommeil, de la tension et de l'humeur",
+          "Un bref journal quotidien des périodes de bonne motricité, de blocage et de chutes si elles sont survenues",
+          "L'IRM cérébrale, les comptes rendus du neurologue et l'évaluation de la mémoire s'ils ont été faits",
+          "Les comptes rendus de déglutition, d'orthophonie et de kinésithérapie antérieure s'ils existent",
+          "Les maladies associées comme le diabète et les maladies du cœur, et les allergies médicamenteuses connues"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour avec la maladie de Parkinson et le suivi après le retour",
+        "paragraphs": [
+          "L'accompagnant du patient parkinsonien connaît les horaires des médicaments à la minute, car le retard d'une dose de lévodopa peut rendre la marche et la déglutition difficiles pendant le voyage et l'attente. La durée du séjour dépend de l'évaluation de l'établissement : une évaluation des médicaments diffère d'une chirurgie de stimulation profonde et de la programmation de son dispositif, et choisissez un hébergement proche et, autant que possible, sans marches.",
+          "Après le retour, suivez avec un neurologue dans votre pays qui détient le plan de médicaments ajusté et le tableau des doses, et ne changez ni l'horaire ni la dose du médicament lors d'une amélioration temporaire. Si un dispositif de stimulation est implanté, demandez avant le voyage où ses réglages seront programmés plus tard et qui surveillera sa batterie, et prenez la carte du dispositif et les instructions sur ce qu'il faut éviter selon les indications de l'équipe."
+        ],
+        "bullets": [
+          "Un accompagnant qui porte le tableau des médicaments et une copie de secours de ceux-ci en bagage à main",
+          "Un hébergement où l'on se déplace facilement, sans seuils élevés et avec une salle de bain sûre contre les glissades",
+          "Un plan écrit des doses et horaires des médicaments après tout ajustement lors de l'évaluation",
+          "Un neurologue local convenu pour le suivi de la motricité, de l'humeur et du sommeil"
+        ]
+      }
+    ]
   },
   "orthopedic-surgery": {
     "name": "Chirurgie orthopédique",
@@ -222,9 +399,68 @@
       {
         "q": "La rééducation est-elle incluse ?",
         "a": "La rééducation figure comme un service distinct. L’équipe médicale détermine si elle fait partie de votre parcours."
+      },
+      {
+        "q": "Mon genou me fait souffrir et on m'a dit qu'il faut le remplacer : combien de temps rester en Turquie après l'intervention ?",
+        "a": "La durée du séjour est décidée par le chirurgien et l'équipe de rééducation après l'intervention, selon la plaie et votre capacité de marcher avec les béquilles et de monter les escaliers en sécurité. Envoyez une radiographie récente debout avant le voyage pour une première évaluation, et rendez la réservation du retour modifiable jusqu'à ce que l'équipe autorise le vol."
+      },
+      {
+        "q": "Combien coûte une prothèse de hanche, et la kinésithérapie est-elle incluse ?",
+        "a": "Le montant ne se détermine pas avant d'avoir vu la radiographie et de connaître le type de prothèse, l'état des os et les maladies associées. Demandez à l'établissement d'écrire dans son estimation les séances de rééducation incluses à l'hôpital et après la sortie, les jours d'hospitalisation et les médicaments, pour ne pas comparer une proposition complète à une autre aux postes incomplets."
+      },
+      {
+        "q": "Combien de temps dure la rééducation après une prothèse de genou, et peut-on la poursuivre en Tunisie ?",
+        "a": "La rééducation se prolonge des semaines après la sortie et progresse selon la douleur, la force des muscles et l'amplitude de flexion du genou, et non selon un calendrier unique pour chaque patient. Vous pouvez la poursuivre dans votre pays si vous prenez un programme écrit de l'équipe de l'établissement et convenez avec un kinésithérapeute local du suivi des mesures et de l'information du chirurgien en cas de recul."
+      },
+      {
+        "q": "Je suis en Égypte et j'ai une arthrose du genou : faut-il remplacer l'articulation ou existe-t-il une alternative ?",
+        "a": "Cela ne se tranche pas sur la seule description de l'arthrose : le chirurgien évalue la radiographie, l'intensité de la douleur, les limites de la marche et votre réponse au traitement conservateur et aux injections si vous les avez essayées. Il peut proposer de différer la chirurgie, de renforcer les muscles et de réduire la charge, ou expliquer pourquoi il voit le remplacement de l'articulation adapté à votre cas, et la décision vient après un examen direct."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte une prothèse de genou en Turquie, et une prothèse de hanche ?",
+        "paragraphs": [
+          "Le remplacement du genou et celui de la hanche ne s'estiment pas à un prix uniforme, car le type de prothèse articulaire, l'état des os et des muscles et l'existence d'une intervention antérieure ou d'une infection ancienne changent le plan du chirurgien. Un patient peut avoir besoin d'une imagerie supplémentaire, d'analyses d'infection ou d'une évaluation cardiaque avant l'anesthésie, et chacun de ces postes entre dans l'estimation ou en est exclu.",
+          "Demandez à l'établissement une estimation écrite nommant la prothèse et le côté, et indiquant ce qu'elle comprend en hospitalisation, rééducation à l'hôpital, médicaments et premier suivi. Le montant définitif avant d'avoir vu une radiographie récente et examiné la mobilité de l'articulation est une proposition incomplète : posez la question de la politique en cas de séjour plus long, de transfusion et de séances de kinésithérapie après la sortie."
+        ],
+        "bullets": [
+          "Le type de prothèse articulaire proposé pour le genou ou la hanche, et s'il est inclus dans l'estimation sous son nom",
+          "Les examens préopératoires et l'évaluation de l'anesthésie et du cœur selon l'âge et les maladies associées",
+          "Les jours d'hospitalisation inclus et les séances de rééducation à l'hôpital avant la sortie",
+          "Les béquilles ou le déambulateur, les médicaments de sortie et les anticoagulants s'ils sont prescrits, inclus ou séparés",
+          "La politique en cas de complications et de réadmission, et les consultations postopératoires incluses dans la proposition"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation des os et des articulations",
+        "paragraphs": [
+          "Le chirurgien orthopédiste peut demander une radiographie récente de l'articulation en position debout pour le genou ou la hanche, car la mesure de l'axe de la jambe et l'usure du cartilage apparaissent sous charge plus clairement que sur une image allongée. Envoyez aussi toute IRM ou scanner antérieur avec ses disques, et les comptes rendus des interventions, arthroscopies ou injections réalisées sur la même articulation.",
+          "Écrivez une description pratique des limites de votre mobilité telles que votre médecin les a consignées, comme la distance de marche, l'usage d'une canne et la montée des escaliers, et la liste des médicaments du diabète, de la tension et des anticoagulants. N'arrêtez ni anticoagulant ni médicament du diabète avant le voyage sans instructions écrites de l'équipe de chirurgie et d'anesthésie."
+        ],
+        "bullets": [
+          "Une radiographie récente du genou ou de la hanche, de préférence debout si le chirurgien la demande",
+          "Les comptes rendus d'IRM ou de scanner et les disques d'images, pas des photos de téléphone prises sur un écran",
+          "L'historique des fractures, traumatismes et interventions antérieures sur la même articulation ou à proximité",
+          "Les analyses du diabète, la numération sanguine et la fonction rénale si elles sont récentes",
+          "L'indication des allergies aux métaux ou aux antibiotiques si elles sont connues, et des maladies du cœur et des poumons"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour après le remplacement d'une articulation et la rééducation après le retour",
+        "paragraphs": [
+          "Après le remplacement d'une articulation, le patient a besoin d'un accompagnant qui l'aide à se lever, à marcher avec les béquilles et à organiser les médicaments, surtout dans un hébergement non adapté. La durée du séjour près de l'établissement est déterminée par le chirurgien et l'équipe de rééducation selon la plaie, la douleur, la capacité de marcher et de monter les escaliers : ne liez donc pas votre retour à une date fixe avant l'intervention.",
+          "La rééducation ne s'arrête pas à la sortie : prenez un programme d'exercices écrit et les limites d'appui du poids sur la jambe telles que le chirurgien les détermine, et convenez avec un kinésithérapeute dans votre pays de la poursuite. Demandez les signes d'infection de la plaie ou de thrombose de la jambe qui exigent une consultation urgente, et la date du retrait des fils ou du contrôle radiographique après le retour."
+        ],
+        "bullets": [
+          "Un accompagnant qui loge avec vous dans un hébergement sans beaucoup de marches ou avec un ascenseur fiable",
+          "Un déambulateur ou des béquilles réglés en longueur avant la sortie de l'hôpital",
+          "Un programme de rééducation écrit, avec images ou description claire des exercices à domicile",
+          "Le compte rendu de l'intervention et le type de prothèse implantée, conservés pour les consultations des années à venir"
+        ]
+      }
+    ]
   },
   "neurosurgery": {
     "name": "Neurochirurgie",
@@ -274,9 +510,68 @@
       {
         "q": "Comment se passe la communication linguistique avec le médecin ?",
         "a": "L’accompagnement linguistique dépend de l’établissement. Nous vous indiquons clairement ce qui est disponible pour votre dossier."
+      },
+      {
+        "q": "J'ai une hernie discale qui comprime le nerf : combien coûte l'opération en Turquie ?",
+        "a": "Le coût ne se détermine pas avant d'avoir vu le disque d'IRM et de connaître le niveau du disque, le degré de compression du nerf et si votre cas exige une ablation limitée ou une fixation. Envoyez l'IRM et le compte rendu d'examen de la force et de la sensibilité, et demandez une estimation écrite de l'établissement indiquant l'hospitalisation et la rééducation incluses."
+      },
+      {
+        "q": "Le compte rendu d'IRM suffit-il pour un deuxième avis, ou faut-il le disque lui-même ?",
+        "a": "Le disque lui-même compte plus que le seul compte rendu, car le neurochirurgien lit les coupes d'images et les compare à votre examen clinique avant de proposer une intervention ou un traitement conservateur. Envoyez l'IRM la plus récente avec toute étude plus ancienne, et ne comptez pas sur une photo prise au téléphone sur un écran."
+      },
+      {
+        "q": "Combien de temps rester après une opération de hernie discale, et peut-on conduire après le retour ?",
+        "a": "La durée du séjour et la date de reprise de la conduite sont décidées par le chirurgien selon le type d'intervention, la plaie, la force de la jambe et les antalgiques que vous prenez. Prenez des instructions écrites sur la position assise, le port de charges et la marche avant de réserver le retour, et ne mesurez pas votre cas à la durée de séjour d'un autre patient."
+      },
+      {
+        "q": "Je suis en Égypte, j'ai une hernie cervicale et un engourdissement à la main : l'opération est-elle urgente ?",
+        "a": "L'engourdissement seul ne détermine pas l'urgence : le chirurgien évalue ensemble la force de la main, la marche, le contrôle de l'urine et les images d'IRM. En revanche, une faiblesse croissante, la chute d'objets de la main ou un trouble de la marche exigent une évaluation urgente aux urgences les plus proches, et non l'attente de l'organisation d'un voyage."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte une opération de hernie discale en Turquie ?",
+        "paragraphs": [
+          "L'opération du disque ne s'estime pas sur le seul mot hernie discale : le niveau de la vertèbre, la compression du nerf et l'existence d'une faiblesse de la jambe ou d'un rétrécissement du canal rachidien peuvent faire varier l'acte entre une ablation limitée du disque et une fixation vertébrale. Les chirurgies des tumeurs du cerveau ou de la moelle épinière diffèrent aussi complètement en évaluation, hospitalisation et soins.",
+          "Demandez une estimation écrite après l'examen de l'IRM, nommant l'acte proposé, l'établissement et les jours d'hospitalisation et de soins inclus. Le montant définitif avant d'avoir vu les images d'IRM elles-mêmes est une proposition incomplète : posez la question du coût de l'imagerie supplémentaire, de la rééducation ou du séjour plus long si l'équipe en a besoin après la chirurgie."
+        ],
+        "bullets": [
+          "Le type d'acte proposé : disque lombaire ou cervical, fixation vertébrale, ou chirurgie du cerveau et de la moelle épinière",
+          "L'imagerie qui peut être refaite, comme une IRM récente ou un scanner pour planifier la fixation si nécessaire",
+          "Les jours de soins intensifs et d'hospitalisation inclus, surtout dans les chirurgies du cerveau",
+          "Les vis, cages ou implants s'ils font partie du plan de fixation, écrits dans l'estimation",
+          "Les séances de rééducation après l'intervention et la politique en cas de complications et de réadmission"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation du cerveau et des nerfs",
+        "paragraphs": [
+          "Le neurochirurgien peut demander le disque d'IRM complet et non son seul compte rendu, car la direction de la compression du disque sur le nerf se lit sur les images coupe par coupe. Envoyez tout électromyogramme ou scanner antérieur, et écrivez quand la douleur, l'engourdissement ou la faiblesse ont commencé, et si le contrôle de l'urine ou des selles a changé, car ces signes modifient la priorité de l'évaluation.",
+          "Ajoutez la liste de vos médicaments, en particulier les anticoagulants, les antiépileptiques et ceux du diabète, et l'historique des interventions antérieures au dos, au cou ou à la tête. Pour les tumeurs cérébrales, envoyez les comptes rendus d'anatomopathologie si une biopsie a été prélevée et ceux de toute radiothérapie ou traitement antérieur, et ne retardez pas des urgences locales en attendant une réponse de l'étranger en cas de faiblesse soudaine ou de trouble de la conscience."
+        ],
+        "bullets": [
+          "Le disque d'IRM et son compte rendu, de préférence l'étude la plus récente avec les plus anciennes pour comparaison",
+          "L'électromyogramme s'il a été fait, et les comptes rendus d'examen de la force et de la sensibilité chez votre médecin",
+          "Le scanner des vertèbres s'il existe, surtout lorsqu'une fixation ou une fracture ancienne est envisagée",
+          "Les analyses sanguines, du diabète et de la fonction rénale récentes et la liste complète des médicaments",
+          "Les comptes rendus d'anatomopathologie ou de radiothérapie antérieurs dans les cas de tumeurs du cerveau ou de la moelle épinière"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour après une neurochirurgie et le suivi après le retour",
+        "paragraphs": [
+          "L'accompagnant du patient de neurochirurgie est un partenaire d'observation : il veille à la vigilance, au mouvement des membres, à la plaie et aux horaires des médicaments, et conserve une copie des instructions de sortie. La durée du séjour dépend de l'évaluation de l'établissement et du type de chirurgie, car un disque limité n'est pas une chirurgie du cerveau, et le vol de retour ne se réserve pas avant l'autorisation du chirurgien et l'examen de la plaie.",
+          "Après le retour, suivez avec un neurologue ou un neurochirurgien local qui détient le compte rendu de l'intervention et les images postopératoires si elles ont été faites. Demandez avant le voyage les limites de la position assise, du port de charges et de la conduite, le programme de rééducation s'il reste une faiblesse ou un engourdissement, et les signes urgents comme un écoulement de liquide de la plaie, une fièvre ou une faiblesse nouvelle."
+        ],
+        "bullets": [
+          "Un accompagnant qui connaît les instructions de sortie et peut demander une aide urgente en cas de changement de conscience ou de motricité",
+          "Un hébergement proche de l'établissement pendant la période des premiers contrôles après la sortie",
+          "Le compte rendu de l'intervention documentant avec précision le niveau vertébral ou le siège de la chirurgie",
+          "Un plan de rééducation écrit si le chirurgien le recommande, et la date d'une imagerie de suivi si elle est fixée"
+        ]
+      }
+    ]
   },
   "urology-prostate": {
     "name": "Urologie et soins de la prostate",
@@ -339,9 +634,68 @@
       {
         "q": "Hypertrophie bénigne et cancer de la prostate, est-ce la même chose ?",
         "a": "Non. L'hypertrophie bénigne concerne environ 5 millions d'hommes en France selon la Haute Autorité de santé en 2024, tandis que le cancer de la prostate comptait 59 885 nouveaux cas estimés en 2023 selon l'Institut national du cancer. HEALIX MEDICAL coordonne la communication ; le diagnostic et le choix du traitement appartiennent à l'urologue."
+      },
+      {
+        "q": "J'ai une hypertrophie de la prostate et j'urine avec difficulté : combien coûte l'opération au laser en Turquie ?",
+        "a": "Le coût ne se détermine pas avant de connaître le volume de la prostate, les analyses de PSA et la fonction rénale, et si le laser est l'option que l'urologue propose après l'examen. Envoyez l'échographie et la mesure de l'urine résiduelle, et demandez une estimation écrite indiquant l'hospitalisation, la sonde et l'anatomopathologie incluses."
+      },
+      {
+        "q": "Combien coûte l'ablation d'un cancer de la prostate, et les examens de stade sont-ils inclus ?",
+        "a": "L'estimation dépend du compte rendu de biopsie, du stade de la tumeur, de l'imagerie demandée avant la chirurgie et du type d'ablation proposé. Demandez à l'établissement de séparer dans sa proposition les examens de détermination du stade de l'intervention, de l'hospitalisation et de l'anatomopathologie, et n'acceptez pas de montant définitif avant l'étude de votre dossier."
+      },
+      {
+        "q": "Combien de temps la sonde reste-t-elle après une opération de la prostate, et peut-on voyager avec ?",
+        "a": "La durée de la sonde est déterminée par le chirurgien selon le type d'intervention, la clarté de l'urine et la stabilisation de l'hémorragie, et voyager avec elle est une décision médicale et non une organisation de réservations. Prenez des instructions écrites sur ses soins et la date de son retrait, et restez près de l'établissement jusqu'à ce que l'équipe autorise le retour."
+      },
+      {
+        "q": "Je suis en Égypte et mon PSA est élevé : cela signifie-t-il forcément un cancer de la prostate ?",
+        "a": "Un PSA élevé seul ne diagnostique pas le cancer, car il peut augmenter avec l'hypertrophie bénigne, l'inflammation ou après des actes urinaires. L'urologue interprète la valeur avec l'âge, l'examen, le volume de la prostate et la répétition de l'analyse, et peut demander une IRM ou une biopsie avant toute conclusion."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte une opération de la prostate en Turquie, et le traitement de la prostate ?",
+        "paragraphs": [
+          "L'opération de la prostate n'est pas un acte unique : l'ablation d'une hypertrophie bénigne au laser ou par endoscopie diffère de l'ablation d'un cancer de la prostate, et toutes deux diffèrent du traitement des calculs ou de la chirurgie de la vessie. L'estimation varie selon le volume de la prostate, les résultats de la biopsie et le stade de la tumeur s'il y en a une, et selon la nécessité pour l'équipe d'une imagerie ou d'analyses supplémentaires avant la décision.",
+          "Demandez une estimation écrite nommant l'acte, l'établissement et les jours d'hospitalisation et de sonde urinaire inclus. Le montant définitif avant d'avoir vu l'analyse du PSA et le compte rendu de biopsie ou d'échographie est une proposition incomplète : posez la question du coût de l'anatomopathologie après la chirurgie, du premier suivi et des médicaments de sortie."
+        ],
+        "bullets": [
+          "Le type d'acte : laser ou endoscopie pour hypertrophie bénigne, ablation radicale, ou acte sur les calculs et la vessie",
+          "Les examens préopératoires qui peuvent être refaits, comme les analyses de sang et d'urine et l'évaluation cardiaque",
+          "Les jours d'hospitalisation, la durée de sonde incluse et la consultation de son retrait",
+          "Le compte rendu d'anatomopathologie des tissus retirés s'il fait partie de l'estimation",
+          "La politique en cas de rétention d'urine, d'hémorragie ou de séjour plus long, et les médicaments de sortie inclus"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation urologique et de la prostate",
+        "paragraphs": [
+          "L'urologue peut demander la série des analyses de PSA avec leurs dates et non la seule dernière valeur, avec le compte rendu d'échographie, le volume de la prostate et la quantité d'urine résiduelle après la miction si elle a été mesurée. Envoyez l'analyse d'urine et la culture si elles existent, et l'historique d'une rétention d'urine, d'une sonde, d'infections répétées ou de sang dans l'urine.",
+          "En cas de suspicion de cancer, envoyez le compte rendu complet de biopsie de la prostate et l'IRM prostatique si elle a été faite, et les comptes rendus de toute imagerie des os ou de l'abdomen. Écrivez les médicaments de la prostate, les anticoagulants et ceux du diabète et de la tension, et n'arrêtez aucun anticoagulant avant une endoscopie ou une biopsie sans ordre écrit de l'équipe soignante."
+        ],
+        "bullets": [
+          "Les analyses de PSA successives et les comptes rendus de biopsie et d'IRM de la prostate s'ils ont été faits",
+          "L'échographie de la prostate, des reins et de la vessie et la mesure de l'urine résiduelle",
+          "L'analyse d'urine, la culture et les analyses récentes de fonction rénale et de numération sanguine",
+          "Les comptes rendus de calculs ou d'interventions urologiques antérieures et les disques de scanner s'ils existent",
+          "La liste complète des médicaments, en particulier ceux de l'hypertrophie de la prostate et les anticoagulants"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour après une chirurgie de la prostate et le suivi après le retour",
+        "paragraphs": [
+          "Le patient a besoin d'un accompagnant qui l'aide avec la sonde urinaire et la poche de recueil pendant les premiers jours, et qui connaît les instructions de boisson et d'observation de la couleur de l'urine telles que l'équipe les a écrites. La durée du séjour dépend de l'évaluation de l'établissement, du type d'acte, de la stabilisation de l'hémorragie et du retrait de la sonde : ne réservez donc pas le retour avant que le médecin ait fixé la date de votre contrôle.",
+          "Après le retour, suivez l'analyse du PSA selon le calendrier du médecin, et conservez le compte rendu d'anatomopathologie et de l'intervention pour l'urologue de votre pays. Demandez avant le voyage les limites du port de charges, des rapports et de la conduite, et ce qu'il faut faire en cas de rétention d'urine, de fièvre ou de caillots de sang dans l'urine, car ces instructions s'écrivent pour votre cas et ne se reprennent pas d'un autre patient."
+        ],
+        "bullets": [
+          "Un accompagnant qui apprend des infirmiers les soins de la sonde avant la sortie si elle reste avec vous",
+          "Un hébergement proche de l'établissement jusqu'à la date de retrait de la sonde et du premier contrôle",
+          "Le compte rendu de l'intervention et de l'anatomopathologie conservés avec la liste des médicaments de sortie",
+          "Une date de suivi local du PSA convenue avant le voyage pour ne pas interrompre la surveillance"
+        ]
+      }
+    ]
   },
   "endocrinology": {
     "name": "Endocrinologie",
@@ -404,9 +758,68 @@
       {
         "q": "Quels documents un patient francophone diabétique doit-il préparer ?",
         "a": "Préparez vos derniers bilans biologiques, votre HbA1c récente et la liste de vos traitements. En France, 4 471 900 personnes étaient prises en charge pour un diabète en 2024 selon l'Assurance Maladie. HEALIX MEDICAL coordonne la communication ; l'interprétation des résultats et toute décision thérapeutique appartiennent à l'équipe médicale."
+      },
+      {
+        "q": "J'ai un diabète qui ne s'équilibre pas : combien coûte une consultation d'endocrinologue en Turquie ?",
+        "a": "Le coût ne se détermine pas avant de connaître les analyses et l'imagerie dont votre évaluation a besoin, car une consultation d'équilibre du sucre diffère d'une recherche hormonale plus large. Envoyez l'hémoglobine glyquée successive, le relevé de vos mesures et la liste de vos médicaments, et demandez une estimation écrite indiquant les analyses et l'examen des résultats inclus."
+      },
+      {
+        "q": "Combien de temps rester en Turquie pour ajuster les doses de sucre, et une seule consultation suffit-elle ?",
+        "a": "L'ajustement des doses se construit sur des mesures successives et des résultats d'analyses : l'équipe peut donc demander une consultation de contrôle après quelques jours ou un suivi des mesures que vous envoyez depuis votre pays selon votre cas. La durée du séjour est déterminée par l'endocrinologue après avoir vu le relevé de vos mesures et vos médicaments : ne réservez donc pas un retour définitif avant qu'il ait écrit son plan."
+      },
+      {
+        "q": "Quand refaire l'analyse d'hémoglobine glyquée après un changement de traitement ?",
+        "a": "L'hémoglobine glyquée se refait habituellement après une période suffisante pour que l'effet du changement de traitement apparaisse dans la moyenne du sucre, et votre médecin fixe la date selon votre cas et vos mesures quotidiennes. N'attendez pas la seule glyquée si les hypoglycémies ou les hyperglycémies sévères se répètent : contactez alors directement votre médecin."
+      },
+      {
+        "q": "Je suis en Égypte, j'ai un diabète et je veux arrêter l'insuline : est-ce possible après l'évaluation ?",
+        "a": "N'arrêtez pas l'insuline de vous-même : la décision de la réduire ou de l'arrêter dépend du type de diabète, de la fonction du pancréas, de vos mesures et de vos autres médicaments. L'endocrinologue évalue cela par les analyses et le relevé des mesures, et peut ajuster le plan progressivement avec une surveillance étroite s'il le juge sûr pour votre cas."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte l'évaluation du diabète et des glandes endocrines en Turquie, et le suivi du sucre ?",
+        "paragraphs": [
+          "L'évaluation endocrinienne ne s'estime pas par un seul chiffre : une consultation d'équilibre du diabète diffère de l'évaluation d'une glande thyroïde, hypophysaire ou surrénale, et diffère d'un plan qui peut se terminer par une chirurgie de glande. L'estimation varie selon le nombre d'analyses hormonales et l'imagerie demandés, et selon la nécessité pour l'équipe de tests de stimulation ou de freinage réalisés en plusieurs étapes.",
+          "Demandez une estimation écrite indiquant la consultation, les analyses et l'imagerie inclus et l'examen des résultats. Le montant définitif avant d'avoir vu vos analyses antérieures et la liste de vos médicaments est une proposition incomplète : demandez si le plan comprend une consultation de suivi pour ajuster les doses ou si elle est calculée séparément, et comment les résultats vous seront envoyés après votre retour."
+        ],
+        "bullets": [
+          "Le type d'évaluation : diabète, thyroïde, hypophyse, surrénales ou autre trouble hormonal",
+          "Les analyses hormonales et l'imagerie inclus, et les tests de stimulation si le médecin les demande",
+          "L'examen des résultats d'analyses et l'ajustement des médicaments, inclus dans l'estimation ou en consultation séparée",
+          "Les appareils de mesure du sucre ou les capteurs si l'équipe les propose, inclus ou achetés séparément",
+          "Le plan de suivi à distance ou local après le retour, et ce que l'estimation ne comprend pas en médicaments"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation des glandes et du diabète",
+        "paragraphs": [
+          "L'endocrinologue peut demander les analyses d'hémoglobine glyquée successives et le relevé des mesures quotidiennes du sucre, avec la fonction rénale, les lipides sanguins, l'analyse d'urine pour l'albumine et le compte rendu du fond d'œil s'il a été fait. Envoyez la liste des médicaments du diabète et de l'insuline avec leurs doses et horaires, et l'historique des épisodes d'hypoglycémie s'ils sont survenus, sans changer de dose en vue du voyage.",
+          "Pour les troubles de la thyroïde, de l'hypophyse ou des surrénales, envoyez les analyses hormonales antérieures avec leurs dates et l'échographie ou l'IRM s'ils existent, et les comptes rendus de toute chirurgie de glande ou traitement par iode radioactif. Écrivez votre poids et sa variation et les médicaments corticoïdes si vous en avez pris, car ils influencent l'interprétation de nombreuses analyses hormonales."
+        ],
+        "bullets": [
+          "L'hémoglobine glyquée successive et le relevé des mesures à domicile ou du capteur de sucre si vous l'utilisez",
+          "La fonction rénale, les lipides sanguins, l'albumine urinaire, le fond d'œil et le pied diabétique s'ils existent",
+          "Les analyses antérieures des hormones thyroïdiennes, hypophysaires ou surrénales classées par date",
+          "L'échographie thyroïdienne ou l'IRM hypophysaire et les disques d'images s'ils ont été faits",
+          "La liste complète des médicaments, y compris les corticoïdes, les compléments et les médicaments de perte de poids s'il y en a"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour pour l'évaluation des glandes et le suivi après le retour",
+        "paragraphs": [
+          "Beaucoup d'évaluations endocriniennes se font en consultations espacées et non en hospitalisation, mais certains tests hormonaux exigent une présence le matin ou en plusieurs étapes : l'équipe détermine donc la durée de votre séjour après avoir vu vos analyses. L'accompagnant aide le patient diabétique à régler les horaires des médicaments et des mesures pendant le voyage, surtout avec l'insuline et le changement des heures de repas.",
+          "Après le retour, suivez avec un endocrinologue ou un interniste dans votre pays qui détient le plan de médicaments et les dates de répétition des analyses, car l'équilibre des doses du sucre ou de l'hormone thyroïdienne se construit sur des résultats successifs et non sur une seule consultation. Demandez avant le voyage les limites de mesure du sucre qui exigent un contact, et comment envoyer vos mesures à l'équipe si un suivi à distance est convenu."
+        ],
+        "bullets": [
+          "Un accompagnant qui connaît les horaires de l'insuline et des médicaments lorsque le programme de voyage et de repas change",
+          "Le sac de médicaments et de mesure du sucre en cabine d'avion et non en bagage de soute",
+          "Un plan écrit des doses de médicaments et des dates de répétition des analyses après le retour",
+          "Un médecin local convenu pour prendre le relais du plan de suivi et de l'ajustement des doses"
+        ]
+      }
+    ]
   },
   "gastroenterology": {
     "name": "Gastro-entérologie",
@@ -456,9 +869,68 @@
       {
         "q": "Ai-je besoin d’un courrier d’adressage ?",
         "a": "Les exigences varient selon les hôpitaux ; nous vous préciserons ce que demande l’établissement lors de la coordination."
+      },
+      {
+        "q": "J'ai des brûlures d'estomac et la bactérie de l'estomac : combien coûte l'endoscopie en Turquie ?",
+        "a": "Le coût ne se détermine pas avant de savoir si le gastro-entérologue demandera réellement une gastroscopie, et si elle comprendra les biopsies, l'anatomopathologie et l'anesthésie. Envoyez les tests de la bactérie, vos traitements antérieurs et les analyses de sang, et demandez une estimation écrite séparant l'acte de l'examen des résultats."
+      },
+      {
+        "q": "Ai-je besoin d'une coloscopie si j'ai du sang dans les selles, ou une analyse suffit-elle ?",
+        "a": "Le sang dans les selles est un signe que le gastro-entérologue évalue avec votre âge, la numération sanguine et les antécédents familiaux, et il peut demander une coloscopie pour connaître la source au lieu de se contenter d'une analyse de selles. Ne retardez pas une évaluation locale urgente en cas d'hémorragie abondante ou de vertiges : c'est une urgence et non l'organisation d'un voyage."
+      },
+      {
+        "q": "Combien de temps rester après une coloscopie et l'ablation d'un polype, et peut-on voyager tout de suite ?",
+        "a": "La durée du séjour et l'aptitude au voyage sont décidées par le médecin selon la taille du polype, la manière de son ablation, le risque d'hémorragie et les anticoagulants que vous prenez. Prenez des instructions écrites sur l'alimentation, l'activité et les signes d'hémorragie, et restez près de l'établissement jusqu'à ce que l'équipe autorise le retour."
+      },
+      {
+        "q": "Je suis en Égypte et j'ai un côlon irritable : le voyage en Turquie changera-t-il le traitement ?",
+        "a": "Le côlon irritable se diagnostique après l'exclusion de causes organiques selon les symptômes et les signes d'alerte, et son traitement est habituellement un plan alimentaire et médicamenteux et un suivi long près de chez vous. Un avis spécialisé peut être utile si le tableau se mêle à une perte de poids, du sang ou une anémie, et dans ce cas les endoscopies et analyses antérieures s'envoient avant toute décision de voyage."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûtent les endoscopies et le traitement digestif en Turquie ?",
+        "paragraphs": [
+          "Une gastroscopie ne s'estime pas comme une coloscopie, et l'ajout de biopsies, de l'ablation d'un polype ou de la ligature de varices change l'acte et l'estimation. L'évaluation d'une hépatite, d'une maladie du pancréas ou d'une maladie inflammatoire de l'intestin diffère aussi, car les analyses, l'imagerie et le suivi médicamenteux peuvent être le cœur du plan et non la seule endoscopie.",
+          "Demandez une estimation écrite nommant l'acte et l'établissement, et indiquant l'anesthésie, les biopsies et l'anatomopathologie inclus. Le montant définitif avant l'examen des comptes rendus d'endoscopies antérieures et des analyses est une proposition incomplète : posez la question du coût d'une nuit d'hospitalisation si l'équipe en a besoin après un acte thérapeutique, et de l'examen des résultats après la sortie de l'anatomopathologie."
+        ],
+        "bullets": [
+          "Le type d'acte : gastroscopie ou coloscopie, et biopsies, ablation de polypes ou ligature de varices si nécessaire",
+          "L'anesthésie ou la sédation incluses, et la préparation colique et ses médicaments si l'endoscopie est colique",
+          "Les analyses de sang et de selles et l'imagerie qui peuvent être refaites avant l'acte",
+          "Le compte rendu d'anatomopathologie des biopsies et l'examen des résultats, inclus ou séparés",
+          "L'hospitalisation après l'acte thérapeutique et la politique en cas de complications ou de répétition de l'endoscopie"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation digestive",
+        "paragraphs": [
+          "Le gastro-entérologue peut demander les comptes rendus complets des endoscopies antérieures avec leurs images et les résultats de leurs biopsies, et non un résumé de mémoire. Envoyez les analyses de numération sanguine, de fer et de fonction hépatique, les tests de la bactérie Helicobacter pylori et son traitement antérieur s'ils ont été faits, et l'historique d'une hémorragie, d'une perte de poids ou d'une difficulté à avaler tel que votre médecin l'a documenté.",
+          "Pour les maladies du foie, envoyez les sérologies virales, l'échographie et la mesure de la fibrose hépatique si elle existe ; pour la maladie inflammatoire de l'intestin, envoyez les comptes rendus d'endoscopies et de biopsies et les médicaments immunomodulateurs antérieurs. Écrivez avec précision les anticoagulants et les médicaments du diabète, car la préparation de l'endoscopie et le moment d'arrêt de certains médicaments sont la décision de l'équipe soignante."
+        ],
+        "bullets": [
+          "Les comptes rendus de gastroscopie ou de coloscopie antérieures et les résultats des biopsies et de l'anatomopathologie",
+          "Les analyses récentes de sang, de fer et de fonction du foie et du pancréas si elles existent",
+          "Les tests de la bactérie de l'estomac, ses traitements antérieurs et la confirmation de son éradication si elle a été faite",
+          "L'imagerie de l'abdomen, l'IRM ou l'échographie et les disques d'images s'ils existent",
+          "La liste complète des médicaments, en particulier les anticoagulants et ceux de l'acidité et du diabète"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour après les endoscopies digestives et le suivi après le retour",
+        "paragraphs": [
+          "Après une endoscopie sous anesthésie, le patient a besoin d'un accompagnant qui le ramène à l'hébergement, car la conduite et les décisions importantes sont reportées selon les instructions de l'équipe d'anesthésie. La durée du séjour dépend de l'évaluation de l'établissement et du type d'acte : un jour peut suffire pour l'acte diagnostique, pendant qu'un acte thérapeutique ou une hémorragie exige une surveillance plus longue que le médecin détermine.",
+          "Après le retour, suivez le résultat de l'anatomopathologie avec un gastro-entérologue dans votre pays, et conservez le compte rendu d'endoscopie, ses images et le plan de médicaments. Demandez avant le voyage la date de répétition d'une endoscopie de surveillance si elle est recommandée, et les signes qui exigent les urgences comme un vomissement de sang, des selles noires ou une douleur abdominale sévère après l'acte."
+        ],
+        "bullets": [
+          "Un accompagnant présent le jour de l'endoscopie pour vous escorter après l'anesthésie et recevoir les instructions",
+          "Un hébergement proche de l'établissement la première nuit après un acte thérapeutique",
+          "Le compte rendu d'endoscopie et d'anatomopathologie conservés avec un plan de médicaments écrit",
+          "Une date de suivi local pour examiner les résultats et ajuster le traitement si nécessaire"
+        ]
+      }
+    ]
   },
   "oncology": {
     "name": "Oncologie",
@@ -508,9 +980,68 @@
       {
         "q": "Comment les comptes rendus de biopsie sont-ils transmis ?",
         "a": "Uniquement par un canal sécurisé distinct après votre consentement et information sur les personnes autorisées à y accéder."
+      },
+      {
+        "q": "J'ai une tumeur et on m'a dit qu'il me faut une chimiothérapie : combien coûtent les séances en Turquie ?",
+        "a": "Les séances ne se calculent pas avant l'examen du compte rendu d'anatomopathologie, du stade de la tumeur et du protocole de traitement proposé, car les médicaments, le nombre d'étapes et les examens associés diffèrent d'un cas à l'autre. Demandez un plan écrit de l'établissement indiquant ce que chaque étape comprend, et ne comptez pas sur un montant définitif donné avant l'étude de votre dossier."
+      },
+      {
+        "q": "Dois-je envoyer le prélèvement de la tumeur lui-même en Turquie, ou le compte rendu d'anatomopathologie suffit-il ?",
+        "a": "Commencez par le compte rendu complet et les résultats des colorations s'ils existent, et l'équipe peut demander les lames du prélèvement ou son bloc pour les relire avant d'approuver le plan. N'expédiez pas un prélèvement de vous-même sans instructions écrites de l'établissement sur l'emballage et le destinataire, pour ne pas perdre un matériel diagnostique important."
+      },
+      {
+        "q": "Combien de temps rester en Turquie si je commence la chimiothérapie là-bas, et peut-on la poursuivre en Libye ?",
+        "a": "La répartition des étapes entre la Turquie et votre pays est la décision de l'équipe d'oncologie selon le protocole, la disponibilité des médicaments et le suivi près de chez vous. Si l'équipe approuve la poursuite de séances localement, prenez un protocole écrit avec les doses et les analyses demandées avant chaque séance, et convenez-en avec votre médecin local avant de commencer la première étape."
+      },
+      {
+        "q": "Je suis en Égypte et j'ai déjà reçu une chimiothérapie : l'équipe en Turquie repartira-t-elle de zéro ?",
+        "a": "Elle ne repart pas de zéro si vous envoyez l'historique complet de votre traitement antérieur avec les doses, les dates et les résultats d'imagerie avant et après le traitement. L'équipe examine ce que vous avez reçu, la réponse de la tumeur et ses effets sur le sang, le cœur et les reins, puis propose une étape suivante ou un deuxième avis fondé sur votre dossier et non sur une description abrégée."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte le traitement des cancers en Turquie, et qu'est-ce qui le détermine avant le plan de traitement ?",
+        "paragraphs": [
+          "Le coût du traitement des cancers ne se calcule pas sur le seul nom du diagnostic : le stade de la tumeur, son type histologique et les résultats des examens moléculaires peuvent faire varier le plan entre chirurgie, chimiothérapie, radiothérapie ou une combinaison des trois. Aucune estimation sérieuse n'est donc émise avant l'examen du compte rendu d'anatomopathologie et de l'imagerie, et l'équipe peut avoir besoin de relire le prélèvement ou d'examens supplémentaires avant de nommer un protocole.",
+          "Demandez un plan de traitement écrit de l'établissement indiquant l'objectif, les étapes et ce que l'estimation comprend en séances, examens et hospitalisation, et ce qu'elle ne comprend pas en médicaments ou séances ultérieures. Tout montant définitif proposé avant d'avoir vu l'anatomopathologie et le prélèvement est une proposition incomplète : demandez comment l'estimation est recalculée si le plan change après de nouveaux résultats."
+        ],
+        "bullets": [
+          "Le type de traitement proposé et le nombre de ses étapes, et si la chirurgie ou la radiothérapie font partie de l'estimation ou sont séparées",
+          "Les examens de détermination du stade qui peuvent être refaits, comme le scanner, la tomographie par émission de positons et les analyses de sang",
+          "La relecture des lames d'anatomopathologie et les examens moléculaires ou immunologiques si l'équipe les demande",
+          "Les médicaments de chimiothérapie ou de thérapie ciblée pendant les séances, et ceux d'après la sortie s'il y en a",
+          "L'hébergement, l'accompagnant et la politique en cas de report d'une séance ou de changement de protocole selon les analyses"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation des cancers",
+        "paragraphs": [
+          "Le cœur du dossier est le compte rendu complet d'anatomopathologie avec le lieu et la date du prélèvement, et l'équipe peut demander les lames du prélèvement ou le bloc de paraffine pour les relire dans son laboratoire avant de construire le plan. Joignez les comptes rendus de scanner, d'IRM ou de tomographie par émission de positons avec les disques d'images, car la description de la tumeur dans un compte rendu écrit ne suffit pas toujours au chirurgien ou au radiothérapeute.",
+          "Ajoutez l'historique de tout traitement antérieur avec ses doses et dates, comme les séances de chimiothérapie ou de radiothérapie ou les interventions, et la dernière numération sanguine et fonction du foie et des reins. Écrivez votre poids, votre taille, vos médicaments actuels et vos allergies, et n'envoyez pas un résumé de mémoire à la place des comptes rendus d'origine."
+        ],
+        "bullets": [
+          "Le compte rendu d'anatomopathologie et du prélèvement et les résultats des colorations immunologiques ou moléculaires s'ils ont été faits",
+          "Les disques d'imagerie et leurs comptes rendus classés du plus ancien au plus récent pour suivre l'évolution de la tumeur",
+          "Le résumé des interventions et des traitements de chimiothérapie et de radiothérapie antérieurs avec dates et doses",
+          "Les analyses de sang récentes et les comptes rendus cardiaques si un traitement antérieur a pu affecter le cœur",
+          "La liste des médicaments et compléments que vous prenez, car certains interagissent avec le traitement des cancers"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour pendant le traitement des cancers et le suivi après le retour",
+        "paragraphs": [
+          "Le traitement des cancers est un parcours en étapes et non nécessairement une seule visite : l'équipe peut décider de commencer une étape en Turquie et d'en poursuivre une autre près de chez vous, ou l'inverse, selon le protocole et votre état. L'accompagnant compte surtout les jours de séances et après la chirurgie, et la durée du séjour dépend de l'évaluation de l'établissement et des résultats des analyses de sang avant chaque séance : rendez donc l'hébergement et les réservations prolongeables.",
+          "Avant le retour, demandez un plan écrit des dates de séances, d'analyses et d'imagerie d'évaluation, et une copie du protocole de chimiothérapie avec les noms et doses des médicaments à remettre à l'oncologue de votre pays. La coordination entre les deux équipes vous protège de la répétition d'examens ou de l'interruption du traitement, et toute fièvre pendant la baisse d'immunité après la chimiothérapie exige un contact urgent selon les instructions de l'équipe."
+        ],
+        "bullets": [
+          "Un accompagnant qui connaît les dates des séances et conserve une copie du plan écrit",
+          "Un hébergement permettant le repos après les séances et proche de l'établissement en cas de besoin urgent",
+          "Un seul dossier rassemblant l'anatomopathologie, l'imagerie, le protocole et les comptes rendus de chaque étape",
+          "Un oncologue local convenu à l'avance pour prendre le relais du suivi entre les étapes"
+        ]
+      }
+    ]
   },
   "cardiology": {
     "name": "Cardiologie",
@@ -569,9 +1100,68 @@
       {
         "q": "Un stent est-il toujours nécessaire en cas de sténose de l’artère rénale ?",
         "a": "Non. Beaucoup de situations sont gérées par les médicaments et la surveillance ; la décision d’une angioplastie ou d’une chirurgie appartient à l’équipe de cardiologie et de néphrologie après bilan complet."
+      },
+      {
+        "q": "J'ai fait une coronarographie en Irak et on m'a dit qu'il me faut une opération à cœur ouvert : puis-je obtenir un deuxième avis en Turquie ?",
+        "a": "Oui, le deuxième avis commence par l'envoi du disque de coronarographie, du compte rendu d'échographie et de la liste de vos médicaments pour que l'équipe de cardiologie et le chirurgien cardiaque les examinent ensemble. L'équipe peut confirmer le pontage coronarien ou proposer des stents ou un traitement médicamenteux, et la décision finale vient après l'évaluation de votre cas, sans que l'avis de votre premier médecin soit annulé par le seul envoi du dossier."
+      },
+      {
+        "q": "Combien coûte la pose de stents cardiaques, et le prix comprend-il la coronarographie diagnostique ?",
+        "a": "Le montant ne se détermine pas avant d'avoir vu le disque de coronarographie et de connaître le nombre et les emplacements des stents et l'état du muscle cardiaque. Demandez à l'établissement d'écrire dans son estimation si elle comprend la coronarographie diagnostique si elle est refaite, le nombre de stents inclus et les jours d'hospitalisation et de soins, car la différence d'un seul poste change la comparaison entre deux propositions."
+      },
+      {
+        "q": "Combien de temps rester après le remplacement d'une valve cardiaque, et peut-on prendre l'avion tout de suite ?",
+        "a": "La durée du séjour et l'aptitude au vol sont décidées par l'équipe de chirurgie cardiaque après l'intervention, selon le rythme, la plaie, la respiration, les analyses de sang et ses anticoagulants. Ne comptez pas sur l'expérience d'un autre patient, et demandez une autorisation de voyage écrite et un plan de médicaments avant de réserver le retour."
+      },
+      {
+        "q": "Je suis en Égypte et j'ai un rétrécissement des artères : le stent est-il meilleur ou l'opération de pontage ?",
+        "a": "Il n'existe pas de réponse unique pour chaque patient : le choix entre stents et pontage coronarien dépend du nombre d'artères, des emplacements du rétrécissement, de l'état du muscle cardiaque, du diabète et de la fonction rénale. L'équipe de cardiologie qui voit le disque de coronarographie et vous évalue cliniquement est celle qui explique les avantages et les risques de chaque option pour votre cas précisément."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte une opération à cœur ouvert et un pontage coronarien en Turquie ?",
+        "paragraphs": [
+          "La question du coût cardiaque ne se répond pas avant de connaître l'acte lui-même : une coronarographie thérapeutique avec stents n'est pas un pontage coronarien, et la chirurgie des valves n'est pas l'évaluation d'un trouble du rythme. L'estimation varie selon le nombre d'artères atteintes, l'état du muscle cardiaque et des valves, et selon la nécessité pour l'équipe d'une nouvelle coronarographie diagnostique ou d'une imagerie supplémentaire avant la décision.",
+          "Demandez une estimation écrite nommant l'acte proposé et le nom de l'établissement, et séparant les honoraires de l'équipe, les soins intensifs, les jours d'hospitalisation et les stents ou la valve s'ils font partie du plan. Tout montant définitif donné avant d'avoir vu le disque de coronarographie et le compte rendu d'échographie est une proposition incomplète : posez la question du coût d'un séjour plus long ou d'un stimulateur cardiaque si son besoin apparaît pendant l'évaluation."
+        ],
+        "bullets": [
+          "Le type d'acte : coronarographie et stents, pontage coronarien, valves, ou combinaison décidée par l'équipe de cardiologie",
+          "Les jours de soins intensifs et de ventilation si nécessaire, et la durée d'hospitalisation incluse après la chirurgie",
+          "Le nombre et le type de stents ou le type de valve si l'acte les comprend, écrits dans l'estimation",
+          "Les examens préopératoires qui peuvent être refaits, comme l'échographie, les analyses de sang et l'évaluation des poumons et des reins",
+          "La politique en cas de complications et de réadmission en soins intensifs, et ce que l'estimation ne comprend pas en médicaments de sortie et suivi"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation du cœur",
+        "paragraphs": [
+          "Le plus important à envoyer dans les cas d'artères est le disque de coronarographie diagnostique lui-même et non le seul compte rendu papier, car l'équipe de cardiologie et le chirurgien cardiaque peuvent construire un deuxième avis différent en voyant les images. L'équipe peut aussi demander le compte rendu d'échographie pour mesurer l'efficacité du muscle cardiaque et l'état des valves, l'électrocardiogramme, et les dernières analyses du diabète, des reins, des lipides et la numération sanguine.",
+          "Écrivez la liste de vos médicaments avec précision, en particulier les anticoagulants et ceux de la tension et du diabète, et mentionnez tout stent antérieur, sa date et le nom de l'hôpital qui l'a posé si vous le connaissez. N'arrêtez aucun anticoagulant en vue du voyage ou de la coronarographie sans ordre médical écrit, car le moment de l'arrêt diffère selon le médicament et l'acte."
+        ],
+        "bullets": [
+          "Le disque de coronarographie diagnostique et son compte rendu, et les comptes rendus de stents ou de pontage antérieurs s'ils existent",
+          "Le compte rendu d'échographie, l'électrocardiogramme et le Holter s'il a été fait pour un trouble du rythme",
+          "Les comptes rendus des valves cardiaques et de leurs mesures, et tout scanner des artères coronaires",
+          "Le résumé de la douleur thoracique, de l'essoufflement et de la capacité de marche tel que votre médecin l'a consigné, sans exagération ni omission",
+          "Les maladies associées comme le diabète, l'insuffisance rénale et l'asthme, et l'allergie au produit de contraste si elle est survenue auparavant"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour après les actes cardiaques et le suivi après le retour",
+        "paragraphs": [
+          "Le patient de pontage ou de valves a besoin d'un accompagnant qui loge près de lui après la sortie et l'aide dans la marche progressive, les médicaments et l'examen de la plaie, pendant que le séjour du patient de coronarographie peut être plus court selon la décision de l'équipe. Dans les deux cas, la durée dépend de l'évaluation de l'établissement, de la stabilité du rythme et de la tension et des résultats des analyses : ne réservez donc pas un retour définitif avant que l'équipe autorise le vol.",
+          "Après le retour, suivez avec un cardiologue dans votre pays qui détient le compte rendu de l'intervention ou de la coronarographie et la liste des médicaments, surtout les anticoagulants et ceux du cholestérol et de la tension. Demandez à l'équipe avant le voyage les limites du port de charges, de la conduite et du retour au travail, et les signes qui exigent des urgences immédiates comme une nouvelle douleur thoracique ou un essoufflement sévère."
+        ],
+        "bullets": [
+          "Un accompagnant capable de rester pendant toute la période des soins intensifs et des premiers contrôles après la sortie",
+          "Un hébergement proche de l'établissement avec ascenseur si la montée des escaliers est fatigante après la chirurgie",
+          "Le compte rendu de coronarographie ou de l'intervention documentant les emplacements des stents ou des pontages",
+          "Une date de suivi local organisée avant le voyage pour ne pas interrompre les médicaments après le retour"
+        ]
+      }
+    ]
   },
   "rehabilitation-physiotherapy": {
     "name": "Rééducation et physiothérapie",
@@ -626,9 +1216,68 @@
       {
         "q": "La rééducation existe-t-elle aussi en France ?",
         "a": "Oui. En 2024, 1 793 établissements de santé déclaraient une activité de soins médicaux et de réadaptation en France, selon la DREES. HEALIX MEDICAL coordonne la communication avec des établissements conventionnés en Türkiye pour les patients qui choisissent ce parcours ; le programme de rééducation est défini par l'équipe médicale et les kinésithérapeutes."
+      },
+      {
+        "q": "Ma mère a eu un accident vasculaire cérébral et marche mal : combien coûte un programme de rééducation en Turquie ?",
+        "a": "Le coût ne se détermine pas avant l'évaluation de sa capacité actuelle à s'asseoir, se tenir debout, marcher, avaler et parler, et du nombre de séances de kinésithérapie, d'ergothérapie et d'orthophonie proposé. Envoyez le compte rendu de sortie, l'imagerie cérébrale et la liste des médicaments, et demandez un plan écrit avec objectifs et mesures, et non une promesse de date de marche."
+      },
+      {
+        "q": "Combien de séances de kinésithérapie faut-il après une prothèse de genou, et peut-on poursuivre dans mon pays ?",
+        "a": "Le nombre et l'intensité des séances sont décidés par le chirurgien et l'équipe de rééducation selon la flexion du genou, la force des muscles, la douleur et la manière de marcher. Vous pouvez poursuivre le programme dans votre pays avec un plan écrit et des mesures de départ, à condition que votre thérapeute local communique avec l'équipe en cas de recul de la mobilité ou de gonflement de la plaie."
+      },
+      {
+        "q": "Combien de temps rester en Turquie pour un programme de rééducation après une lésion de la moelle épinière ?",
+        "a": "La durée du programme se détermine après l'évaluation du niveau de la lésion et de votre capacité de transfert, de position assise, de soins de la peau et de la vessie, avec des objectifs par étapes remesurés pendant le séjour. Rendez l'hébergement et les réservations prolongeables, et convenez d'une date de réévaluation avant que l'équipe décide du retour avec un plan à domicile."
+      },
+      {
+        "q": "Je suis en Égypte et j'ai une douleur de dos chronique : la kinésithérapie en Turquie remplacera-t-elle l'opération ?",
+        "a": "Cela ne se tranche pas avant l'examen de la cause de la douleur, des images d'IRM et de la force et de la sensibilité de la jambe : certains cas de hernie discale répondent à un programme de rééducation organisé et d'autres exigent l'avis d'un neurochirurgien. Envoyez vos comptes rendus antérieurs et les mesures de votre mobilité, et demandez à l'équipe l'objectif du programme et comment son succès se mesure, sans promesses d'annulation d'une chirurgie."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte un programme de rééducation et de kinésithérapie en Turquie, et comment cela varie-t-il selon les séances ?",
+        "paragraphs": [
+          "Un programme de rééducation ne s'estime pas sur le seul nom de l'affection : la rééducation après un accident vasculaire cérébral diffère de celle du remplacement d'une articulation, d'une lésion de la moelle épinière ou de la maladie de Parkinson. L'estimation varie selon le nombre et l'intensité des séances, selon qu'elle comprend kinésithérapie, ergothérapie, orthophonie et déglutition, et selon le besoin du patient d'aides techniques ou d'un hébergement adapté.",
+          "Demandez un plan écrit du centre de rééducation indiquant les objectifs du programme, le nombre de séances et les évaluations de progrès incluses. Le montant définitif avant l'examen des comptes rendus de sortie et de votre capacité actuelle de mouvement est une proposition incomplète : demandez comment l'estimation est recalculée si l'équipe doit prolonger ou réduire le programme selon vos progrès."
+        ],
+        "bullets": [
+          "Le type de programme : après accident vasculaire cérébral, chirurgie articulaire, lésion nerveuse ou douleur chronique",
+          "Le nombre de séances hebdomadaires de kinésithérapie, d'ergothérapie, d'orthophonie et de déglutition incluses",
+          "Les évaluations de la mobilité, de l'équilibre et de la déglutition au début et à la fin du programme",
+          "Les aides techniques ou attelles si l'équipe les propose, incluses ou séparées",
+          "L'hébergement de l'accompagnant et la politique de prolongation ou d'arrêt du programme selon les progrès"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation de la rééducation",
+        "paragraphs": [
+          "L'équipe de rééducation peut demander le compte rendu de sortie de l'hôpital qui a traité l'accident vasculaire, la chirurgie ou le traumatisme, avec la liste des médicaments et les limites d'appui du poids ou de mouvement que le chirurgien a fixées. Envoyez une description pratique de votre capacité actuelle : s'asseoir, se tenir debout, marcher, les escaliers, l'usage de la main, la parole et la déglutition, telles que votre thérapeute local les évalue s'il existe.",
+          "Ajoutez l'imagerie du cerveau, de la colonne vertébrale ou de l'articulation en rapport avec le cas, et les comptes rendus de spasticité musculaire, de douleur nerveuse ou d'escarres s'ils existent. Mentionnez les aides techniques que vous utilisez maintenant et les dimensions d'un fauteuil roulant si vous en avez un, car l'adaptation de l'hébergement et des déplacements fait partie du plan de rééducation et n'est pas un détail ultérieur."
+        ],
+        "bullets": [
+          "Le compte rendu de sortie, celui de l'intervention ou de l'accident vasculaire et la liste des médicaments actuels",
+          "Une évaluation antérieure de kinésithérapie, d'ergothérapie ou d'orthophonie avec les mesures de mobilité et de déglutition",
+          "L'imagerie du cerveau, de la moelle épinière ou de l'articulation et ses comptes rendus si elle est en rapport avec le cas",
+          "Les limites du chirurgien sur l'appui du poids ou la flexion de l'articulation, écrites telles quelles",
+          "L'état de la peau, les escarres, la spasticité et la douleur, et les aides techniques que vous utilisez maintenant"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour dans un programme de rééducation et le suivi après le retour",
+        "paragraphs": [
+          "L'accompagnant du patient en rééducation apprend de l'équipe les manières sûres de transfert et les exercices à domicile, car le programme ne réussit pas par les seules séances du centre. La durée du séjour dépend de l'évaluation de l'établissement et d'objectifs réalistes mesurés par la mobilité et l'autonomie : convenez donc avant le voyage d'une date de réévaluation à laquelle la prolongation ou le retour avec un plan à domicile sera décidé.",
+          "Après le retour, poursuivez les exercices tels que l'équipe les a écrits, et suivez avec un kinésithérapeute dans votre pays qui détient les mesures de début et de fin. Demandez les équipements dont vous avez besoin à la maison, l'adaptation de la salle de bain et des entrées, et les signes qui exigent une consultation comme des chutes répétées, une nouvelle douleur sévère ou une détérioration de la déglutition."
+        ],
+        "bullets": [
+          "Un accompagnant qui s'entraîne avec l'équipe aux transferts et aux exercices avant la fin du programme",
+          "Un hébergement adapté sans marches, avec une salle de bain sûre et proche du centre de rééducation",
+          "Un plan d'exercices à domicile écrit avec objectifs et mesures, et non des instructions générales",
+          "Un thérapeute local convenu pour recevoir les mesures et poursuivre le programme"
+        ]
+      }
+    ]
   },
   "hematology": {
     "name": "Hématologie",
@@ -678,8 +1327,67 @@
       {
         "q": "Mon médecin local peut-il échanger avec l’équipe ?",
         "a": "Les échanges entre médecins sont organisés par l’établissement médical ; nous pouvons aider à coordonner la mise en relation."
+      },
+      {
+        "q": "Mon frère peut-il être donneur de moelle pour moi : quel est l'examen de compatibilité et quelles sont ses étapes ?",
+        "a": "L'examen de compatibilité commence habituellement par une analyse de sang du patient et des frères et sœurs pour comparer les marqueurs de compatibilité tissulaire, et le centre d'hématologie décide qui poursuit l'évaluation médicale du don. Être frère ne signifie pas nécessairement être compatible, le don est volontaire et sans contrepartie selon la loi n° 2238, et aucune date de greffe ne se fixe avant l'achèvement des deux évaluations."
+      },
+      {
+        "q": "Combien coûte une greffe de moelle osseuse à partir d'un donneur, et la recherche du donneur est-elle incluse ?",
+        "a": "Le montant ne se détermine pas avant l'examen de votre diagnostic, du stade de la maladie, du type de greffe et de la source des cellules. Demandez au centre d'écrire dans son estimation si elle comprend les examens de compatibilité du donneur ou sa recherche, les étapes de préparation et d'isolement et les transfusions de sang et de plaquettes, car l'exclusion d'un seul poste change tout le calcul."
+      },
+      {
+        "q": "Combien de temps rester en Turquie après une greffe de moelle, et peut-on rentrer poursuivre le suivi en Libye ?",
+        "a": "La durée du séjour est décidée par l'équipe selon la reprise du sang, votre immunité, l'absence d'infection et votre besoin de médicaments antirejet si la greffe vient d'un donneur. La poursuite du suivi dans votre pays n'est possible qu'avec un plan écrit, un hématologue local qui reçoit votre dossier et un calendrier d'analyses clair avant de réserver le retour."
+      },
+      {
+        "q": "Je suis en Égypte et j'ai une anémie sévère : cela signifie-t-il que j'ai besoin d'une greffe de moelle ?",
+        "a": "L'anémie sévère a beaucoup de causes, de la carence en fer ou de l'hémorragie aux maladies de la moelle osseuse, et la greffe de moelle ne se décide pas sur une seule numération sanguine. L'hématologue examine les analyses et peut demander une ponction de moelle et des examens spéciaux avant de nommer le diagnostic ou de proposer tout traitement avancé."
       }
     ],
-    "cta": "Demander une coordination pour ce service"
+    "cta": "Demander une coordination pour ce service",
+    "extraSections": [
+      {
+        "heading": "Combien coûte une greffe de moelle osseuse en Turquie, et comment cela dépend-il du donneur compatible ?",
+        "paragraphs": [
+          "La greffe de moelle osseuse n'est pas un acte unique à prix uniforme : la greffe autologue à partir des cellules du patient lui-même diffère de la greffe à partir d'un donneur compatible, et les étapes de préparation, la chimiothérapie qui la précède, la durée d'isolement et le suivi qui la suit diffèrent. L'estimation varie selon le diagnostic et l'état de la maladie au moment de la greffe, et selon la nécessité pour l'équipe d'une recherche de donneur ou d'examens de compatibilité supplémentaires.",
+          "Demandez un plan écrit du centre d'hématologie séparant les étapes d'évaluation, de préparation, de greffe et d'hospitalisation, et ce que l'estimation comprend en médicaments, transfusions de sang et de plaquettes. Tout montant définitif avant l'examen des comptes rendus de moelle osseuse, des examens génétiques et du dossier du donneur est une proposition incomplète, et ne construisez pas votre décision sur des promesses de résultats garantis."
+        ],
+        "bullets": [
+          "Le type de greffe proposé : autologue, à partir d'un donneur apparenté compatible, ou d'une source que le centre recherche",
+          "Les examens de compatibilité du donneur et son évaluation médicale si la greffe vient d'un donneur",
+          "Les étapes du traitement préparatoire et les jours d'isolement et d'hospitalisation inclus dans l'estimation",
+          "Les transfusions de sang et de plaquettes et les médicaments anti-infectieux à l'hôpital, inclus ou selon le besoin",
+          "Le suivi après la sortie, les analyses périodiques et la politique en cas de séjour plus long lors de complications"
+        ]
+      },
+      {
+        "heading": "Comptes rendus et examens à envoyer avant le voyage pour l'évaluation des maladies du sang et de la moelle osseuse",
+        "paragraphs": [
+          "L'équipe d'hématologie peut demander les comptes rendus complets de ponction de moelle osseuse et de biopsie, avec les examens génétiques et immunologiques qui ont déterminé le type de leucémie, de lymphome ou d'aplasie médullaire. Envoyez les numérations sanguines successives, les comptes rendus de toute chimiothérapie antérieure avec ses doses et dates, et les résultats d'imagerie si la maladie est lymphatique.",
+          "Pour la greffe de donneur, envoyez ce qui existe sur les frères et sœurs, leurs groupes sanguins et les examens de compatibilité s'ils ont été faits, car la recherche d'un donneur compatible commence habituellement par les frères et sœurs puis s'élargit selon la décision du centre. Le don de cellules est volontaire et sans contrepartie selon la loi turque n° 2238, et le donneur subit une évaluation médicale indépendante avant tout acte."
+        ],
+        "bullets": [
+          "Les comptes rendus de moelle osseuse, d'anatomopathologie et d'examens génétiques et immunologiques complets",
+          "Les numérations sanguines successives et les analyses de fonction du foie et des reins et sérologies virales si elles ont été faites",
+          "L'historique de la chimiothérapie ou de la thérapie ciblée antérieure et la réponse telle que votre médecin l'a documentée",
+          "Les comptes rendus d'imagerie des ganglions lymphatiques ou de la rate s'ils font partie du diagnostic",
+          "Les données des frères et sœurs candidats à la compatibilité et leurs examens antérieurs s'ils existent"
+        ]
+      },
+      {
+        "heading": "L'accompagnant, la durée de séjour pendant une greffe de moelle et le suivi après le retour",
+        "paragraphs": [
+          "L'accompagnant du patient greffé de moelle est un partenaire quotidien dans l'hygiène, l'alimentation et l'observation de la température, et il a besoin d'un hébergement propre et proche du centre après la sortie car l'immunité est faible pendant la phase de récupération. La durée du séjour dépend de l'évaluation de l'établissement, de la reprise du travail de la moelle osseuse et de l'absence d'infection : rendez donc l'hébergement et les réservations prolongeables et ne promettez pas de date de retour fixe.",
+          "Avant le retour, demandez un plan écrit des médicaments antirejet si la greffe vient d'un donneur, le calendrier des numérations sanguines et analyses de suivi, et les instructions sur l'alimentation, les contacts et les vaccins telles que l'équipe les détermine. Convenez avec un hématologue dans votre pays de la réception du dossier, et sachez que la fièvre pendant la phase de faible immunité exige un contact urgent et non l'attente."
+        ],
+        "bullets": [
+          "Un accompagnant qui loge avec vous pendant toute la phase d'isolement et des contrôles rapprochés après la sortie",
+          "Un hébergement proche et propre d'où l'on accède facilement au centre en cas d'élévation de la température",
+          "Un dossier rassemblant les comptes rendus de moelle, le protocole, les médicaments de sortie et le calendrier des analyses",
+          "Un hématologue local convenu pour le suivi avant de commencer l'étape de la greffe"
+        ]
+      }
+    ]
   }
 }

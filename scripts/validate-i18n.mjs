@@ -145,40 +145,31 @@ for (const loc of LOCALES) {
 
   for (const [k, t] of enLocalePaths.entries()) {
     if (!locPaths.has(k)) fail(`${locFile}: missing key "${k}"`);
-    else if (locPaths.get(k) !== t && !(loc === "ar" && t.startsWith("array:"))) {
+    else if (locPaths.get(k) !== t) {
       fail(`${locFile}: type/length mismatch at "${k}" (expected ${t}, got ${locPaths.get(k)})`);
     }
   }
   for (const k of locPaths.keys()) {
-    // Arabic carries country guides and sections other locales do not
-    // publish yet; extra Arabic keys are intentional, not drift.
-    if (loc === "ar") continue;
     if (!enLocalePaths.has(k)) fail(`${locFile}: extra key "${k}" not in en.json`);
   }
 
   for (const [k, t] of enServicePaths.entries()) {
     if (!srvPaths.has(k)) fail(`${srvFile}: missing key "${k}"`);
-    else if (srvPaths.get(k) !== t && !(loc === "ar" && t.startsWith("array:"))) {
+    else if (srvPaths.get(k) !== t) {
       fail(`${srvFile}: type/length mismatch at "${k}" (expected ${t}, got ${srvPaths.get(k)})`);
     }
   }
   for (const k of srvPaths.keys()) {
-    // Arabic carries country guides and sections other locales do not
-    // publish yet; extra Arabic keys are intentional, not drift.
-    if (loc === "ar") continue;
     if (!enServicePaths.has(k)) fail(`${srvFile}: extra key "${k}" not in en.json`);
   }
 
   for (const [k, t] of enGuidePaths.entries()) {
     if (!guidePaths.has(k)) fail(`${guideFile}: missing key "${k}"`);
-    else if (guidePaths.get(k) !== t && !(loc === "ar" && t.startsWith("array:"))) {
+    else if (guidePaths.get(k) !== t) {
       fail(`${guideFile}: type/length mismatch at "${k}" (expected ${t}, got ${guidePaths.get(k)})`);
     }
   }
   for (const k of guidePaths.keys()) {
-    // Arabic carries country guides and sections other locales do not
-    // publish yet; extra Arabic keys are intentional, not drift.
-    if (loc === "ar") continue;
     if (!enGuidePaths.has(k)) fail(`${guideFile}: extra key "${k}" not in en.json`);
   }
 
