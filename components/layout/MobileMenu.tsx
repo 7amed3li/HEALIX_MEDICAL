@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { localeConfig, locales, type Locale } from "@/lib/i18n/config";
-import { LocaleFlag, resolveLocalePath } from "./LocaleSwitcher";
+import { LocaleFlag, useLocaleHref } from "./LocaleSwitcher";
 import type { NavItem } from "./NavLinks";
 import { TactileButton } from "@/components/ui/TactileButton";
 
@@ -33,6 +33,7 @@ export function MobileMenu({
 }: Props) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname() || `/${currentLocale}`;
+  const localeHref = useLocaleHref(pathname);
 
   useEffect(() => {
     if (!open) return;
@@ -102,7 +103,7 @@ export function MobileMenu({
                 return (
                   <Link
                     key={loc}
-                    href={resolveLocalePath(pathname, loc)}
+                    href={localeHref(loc)}
                     lang={cfg.htmlLang}
                     dir="ltr"
                     aria-current={active ? "page" : undefined}

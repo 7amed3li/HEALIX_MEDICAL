@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { Phone, Mail, MessageCircle } from "lucide-react";
 import { InstagramIcon, FacebookIcon } from "@/components/ui/SocialIcons";
-import { formatNumber, localeConfig, locales, type Locale } from "@/lib/i18n/config";
+import { formatNumber, type Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
 import { pagePath } from "@/lib/i18n/routes";
 import { siteConfig, isValidWhatsAppUrl, formatPhoneDisplay } from "@/lib/config/site";
 import { BrandLogo } from "@/components/ui/BrandLogo";
+import { FooterLanguages } from "./FooterLanguages";
 import { BdiText } from "@/components/ui/BdiText";
 
 type Props = {
@@ -165,24 +166,7 @@ export function Footer({ locale, dict }: Props) {
               <h2 className="text-xs font-semibold uppercase tracking-wider text-ice-soft">
                 {dict.footer.languages}
               </h2>
-              <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2.5 text-sm text-white/80 sm:block sm:space-y-2.5">
-                {locales.map((loc) => {
-                  const cfg = localeConfig[loc];
-                  return (
-                    <li key={loc}>
-                      <Link
-                        href={`/${loc}`}
-                        lang={cfg.htmlLang}
-                        dir={cfg.dir}
-                        className={`transition-colors duration-300 hover:text-ice-soft ${loc === locale ? "font-semibold text-white" : ""
-                          }`}
-                      >
-                        {cfg.nativeName}
-                      </Link>
-                    </li>
-                  );
-                })}
-              </ul>
+              <FooterLanguages locale={locale} />
             </div>
           </div>
         </div>

@@ -99,8 +99,42 @@ export function resolveLocalePath(pathname: string, targetLocale: Locale): strin
   return rest ? `/${targetLocale}/${rest}` : `/${targetLocale}`;
 }
 
+
+/**
+ * Alternate-language URLs for the current page, read from the hreflang
+ * links the server rendered into <head> for this exact page. That is the
+ * single source of truth: a newly added page works in the switcher and
+ * footer immediately, with no slug registry baked into the JS bundle
+ * (a stale bundle used to miss new guide slugs and fall back to the
+ * guides index). Falls back to the registry resolver only when the page
+ * carries no hreflang alternates.
+ */
+export function useLocaleHref(pathname: string): (target: Locale) => string {
+  const [alternates, setAlternates] = useState<Partial<Record<Locale, string>>>({});
+
+  useEffect(() => {
+    const found: Partial<Record<Locale, string>> = {};
+    document
+      .querySelectorAll<HTMLLinkElement>('link[rel="alternate"][hreflang]')
+      .forEach((link) => {
+        const lang = link.getAttribute("hreflang");
+        const loc = locales.find((l) => localeConfig[l].htmlLang === lang);
+        if (!loc || !link.href) return;
+        try {
+          found[loc] = new URL(link.href).pathname;
+        } catch {
+          found[loc] = link.getAttribute("href") ?? undefined;
+        }
+      });
+    setAlternates(found);
+  }, [pathname]);
+
+  return (target: Locale) => alternates[target] ?? resolveLocalePath(pathname, target);
+}
+
 export function LocaleSwitcher({ currentLocale, label }: Props) {
   const pathname = usePathname() || `/${currentLocale}`;
+  const localeHref = useLocaleHref(pathname);
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -160,7 +194,7 @@ export function LocaleSwitcher({ currentLocale, label }: Props) {
               return (
                 <li key={loc}>
                   <Link
-                    href={resolveLocalePath(pathname, loc)}
+                    href={localeHref(loc)}
                     hrefLang={cfg.htmlLang}
                     lang={cfg.htmlLang}
                     dir="ltr"
