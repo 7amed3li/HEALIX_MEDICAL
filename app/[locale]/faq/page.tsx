@@ -27,8 +27,6 @@ export default async function FaqPage({ params }: Props) {
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
 
-  const generalQuestions = dict.faqPage.items.slice(0, 5);
-  const travelAndPrivacyQuestions = dict.faqPage.items.slice(5);
   const jsonLd = faqPageJsonLd(dict.faqPage.items);
 
   return (
@@ -52,9 +50,8 @@ export default async function FaqPage({ params }: Props) {
 
       <section className="bg-white py-20 sm:py-24">
         <div className="container-page">
-          <div className="max-w-4xl space-y-8">
-            <FaqAccordion items={generalQuestions} defaultOpenIndex={0} />
-            <FaqAccordion items={travelAndPrivacyQuestions} defaultOpenIndex={-1} />
+          <div className="max-w-4xl">
+            <FaqAccordion items={dict.faqPage.items} defaultOpenIndex={0} />
           </div>
         </div>
       </section>
