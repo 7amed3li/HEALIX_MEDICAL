@@ -35,6 +35,11 @@ export function Footer({ locale, dict }: Props) {
 
   const hasWhatsApp = isValidWhatsAppUrl(siteConfig.contact.whatsapp);
 
+  const portfolioHref =
+    locale === "tr" || locale === "en" || locale === "ar"
+      ? `https://www.hamedmohamed.dev/${locale}`
+      : "https://www.hamedmohamed.dev/en";
+
   return (
     <footer className="on-dark surface-dark grain footer-scene relative overflow-hidden text-white">
       <div className="container-page pb-8 pt-12 sm:pb-10 sm:pt-20">
@@ -217,14 +222,21 @@ export function Footer({ locale, dict }: Props) {
                 </>
               )}
             </p>
-            <p className="text-[11px] font-medium uppercase tracking-wider text-white/60">
-              <span>{dict.nav.caseStudy} </span>
+            <p className="text-[11px] text-white/55">
               <Link
                 href={pagePath(locale, "caseStudy")}
-                className="font-bold text-gold-soft underline decoration-gold/60 underline-offset-4 transition-colors hover:text-white"
+                className="underline-offset-4 transition-colors hover:text-white hover:underline"
               >
-                {locale === "ar" ? "حامد محمد" : "HAMED MOHAMED"}
-              </Link>
+                {dict.footer.credit}
+              </Link>{" "}
+              <a
+                href={portfolioHref}
+                target="_blank"
+                rel="noopener"
+                className="underline underline-offset-4 transition-colors hover:text-white"
+              >
+                {locale === "ar" ? "حامد محمد" : "Hamed Mohamed"}
+              </a>
             </p>
           </div>
         </div>
