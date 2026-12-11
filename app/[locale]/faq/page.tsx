@@ -6,6 +6,8 @@ import { buildMetadata, samePathForAllLocales } from "@/lib/seo/metadata";
 import { faqPageJsonLd } from "@/lib/seo/jsonld";
 import { ContactCta } from "@/components/home/ContactCta";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
+import { CountryPicker } from "@/components/home/CountryPicker";
+import type { Locale } from "@/lib/i18n/config";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -56,6 +58,7 @@ export default async function FaqPage({ params }: Props) {
         </div>
       </section>
 
+      <CountryPicker locale={locale as Locale} />
       <ContactCta locale={locale} dict={dict} />
     </>
   );

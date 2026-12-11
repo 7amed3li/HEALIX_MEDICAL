@@ -33,6 +33,9 @@ export const GUIDE_IDS = [
   "gastroenterology-treatment-turkey",
   "parkinsons-disease-treatment-turkey",
   "rehabilitation-physiotherapy-turkey",
+  "documents-iraqi-patients",
+  "documents-saudi-gulf-patients",
+  "documents-egyptian-patients",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -40,7 +43,22 @@ export type GuideId = (typeof GUIDE_IDS)[number];
 export type GuideDefinition = {
   id: GuideId;
   slugs: Record<Locale, string>;
+  /**
+   * Locales this guide is actually published in. Absent means all locales.
+   * Country guides written for one language audience (Iraq, Saudi/Gulf,
+   * Egypt, in Arabic) publish in that locale only: no fallback text, no
+   * hreflang to pages that do not exist.
+   */
+  locales?: readonly Locale[];
 };
+
+export function guideLocales(guide: GuideDefinition): readonly Locale[] {
+  return guide.locales ?? ["ar", "en", "fr", "ru", "tr"];
+}
+
+export function guideInLocale(guide: GuideDefinition, locale: Locale): boolean {
+  return guideLocales(guide).includes(locale);
+}
 
 export const guides: GuideDefinition[] = [
   {
@@ -253,10 +271,43 @@ export const guides: GuideDefinition[] = [
       tr: "turkiyede-rehabilitasyon-ve-fizyoterapi",
     },
   },
+  {
+    id: "documents-iraqi-patients",
+    locales: ["ar"],
+    slugs: {
+      ar: "documents-iraqi-patients",
+      en: "documents-iraqi-patients",
+      fr: "documents-iraqi-patients",
+      ru: "documents-iraqi-patients",
+      tr: "documents-iraqi-patients",
+    },
+  },
+  {
+    id: "documents-saudi-gulf-patients",
+    locales: ["ar"],
+    slugs: {
+      ar: "documents-saudi-gulf-patients",
+      en: "documents-saudi-gulf-patients",
+      fr: "documents-saudi-gulf-patients",
+      ru: "documents-saudi-gulf-patients",
+      tr: "documents-saudi-gulf-patients",
+    },
+  },
+  {
+    id: "documents-egyptian-patients",
+    locales: ["ar"],
+    slugs: {
+      ar: "documents-egyptian-patients",
+      en: "documents-egyptian-patients",
+      fr: "documents-egyptian-patients",
+      ru: "documents-egyptian-patients",
+      tr: "documents-egyptian-patients",
+    },
+  },
 ];
 
 export function getGuideBySlug(locale: Locale, slug: string) {
-  return guides.find((g) => g.slugs[locale] === slug);
+  return guides.find((g) => g.slugs[locale] === slug && guideInLocale(g, locale));
 }
 
 export function getGuideById(id: GuideId) {

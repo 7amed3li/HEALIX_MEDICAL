@@ -7,7 +7,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { Check, ChevronDown } from "lucide-react";
 import { localeConfig, locales, type Locale } from "@/lib/i18n/config";
 import { findServiceByAnySlug } from "@/content/services";
-import { findGuideByAnySlug } from "@/content/guides";
+import { findGuideByAnySlug, guideInLocale } from "@/content/guides";
 
 type Props = {
   currentLocale: Locale;
@@ -89,7 +89,7 @@ export function resolveLocalePath(pathname: string, targetLocale: Locale): strin
 
   if (segments[1] === "guides" && segments[2]) {
     const guide = findGuideByAnySlug(segments[2]);
-    if (guide) {
+    if (guide && guideInLocale(guide, targetLocale)) {
       return `/${targetLocale}/guides/${guide.slugs[targetLocale]}`;
     }
     return `/${targetLocale}/guides`;

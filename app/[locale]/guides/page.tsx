@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { isLocale } from "@/lib/i18n/config";
 import { getDictionary, getGuideDictionary } from "@/lib/i18n/dictionaries";
 import { buildMetadata, samePathForAllLocales } from "@/lib/seo/metadata";
-import { guides } from "@/content/guides";
+import { guideInLocale, guides } from "@/content/guides";
 import { GuideCard } from "@/components/guides/GuideCard";
 import { ContactCta } from "@/components/home/ContactCta";
 
@@ -49,7 +49,7 @@ export default async function GuidesDirectoryPage({ params }: Props) {
       <section className="bg-white py-20 sm:py-24">
         <div className="container-page">
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {guides.map((guide) => (
+            {guides.filter((guide) => guideInLocale(guide, locale)).map((guide) => (
               <GuideCard
                 key={guide.id}
                 locale={locale}

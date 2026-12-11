@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { Locale } from "@/lib/i18n/config";
 import type { GuideDictionary } from "@/lib/i18n/dictionaries";
-import type { GuideId } from "@/content/guides";
+import { getGuideById, guideInLocale, type GuideId } from "@/content/guides";
 import { guidePath, pagePath } from "@/lib/i18n/routes";
 import { GuideIcon } from "./GuideIcon";
 
@@ -29,7 +29,10 @@ export function RelatedGuidesStrip({
   title,
   allGuidesLabel,
 }: Props) {
-  if (guideIds.length === 0) return null;
+  const visibleIds = guideIds.filter(
+    (id) => guideInLocale(getGuideById(id), locale) && guideDict[id]
+  );
+  if (visibleIds.length === 0) return null;
 
   return (
     <div className="border-t border-line-soft pt-12">
@@ -48,7 +51,7 @@ export function RelatedGuidesStrip({
         </Link>
       </div>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        {guideIds.map((id) => (
+        {visibleIds.map((id) => (
           <Link
             key={id}
             href={guidePath(locale, id)}

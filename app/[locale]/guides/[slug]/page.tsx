@@ -11,7 +11,7 @@ import {
 } from "@/lib/i18n/dictionaries";
 import { buildMetadata, absoluteUrl, type LocalizedPaths } from "@/lib/seo/metadata";
 import { guideJsonLd } from "@/lib/seo/jsonld";
-import { getGuideBySlug, guides, type GuideId } from "@/content/guides";
+import { getGuideBySlug, guideInLocale, guideLocales, guides, type GuideId } from "@/content/guides";
 import { guidePath, pagePath, servicePath } from "@/lib/i18n/routes";
 import { BrandPageLink } from "@/components/home/BrandPageLink";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
@@ -23,8 +23,8 @@ type Props = { params: Promise<{ locale: string; slug: string }> };
 
 export function generateStaticParams() {
   const params: { locale: string; slug: string }[] = [];
-  for (const locale of locales) {
-    for (const guide of guides) {
+  for (const guide of guides) {
+    for (const locale of guideLocales(guide)) {
       params.push({ locale, slug: guide.slugs[locale] });
     }
   }
@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const content = guideDict[guide.id];
 
   const paths = Object.fromEntries(
-    locales.map((l) => [l, `/${l}/guides/${guide.slugs[l]}`])
+    guideLocales(guide).map((l) => [l, `/${l}/guides/${guide.slugs[l]}`])
   ) as LocalizedPaths;
 
   return buildMetadata({
@@ -80,7 +80,7 @@ export default async function GuideDetailPage({ params }: Props) {
     guidesLabel: dict.nav.guides,
     faqs: content.faqs,
   });
-  const otherGuides = guides.filter((g) => g.id !== guide.id);
+  const otherGuides = guides.filter((g) => g.id !== guide.id && guideInLocale(g, locale));
   /** Downloadable PDF checklists exist for the four country document guides and the comparison. */
   const CHECKLIST_COUNTRIES: Partial<Record<GuideId, string[]>> = {
     "documents-algerian-patients": ["algeria"],

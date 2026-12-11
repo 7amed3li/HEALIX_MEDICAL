@@ -9,6 +9,7 @@ import { buildMetadata, absoluteUrl, type LocalizedPaths } from "@/lib/seo/metad
 import { faqPageJsonLd, serviceJsonLd } from "@/lib/seo/jsonld";
 import { getServiceBySlug, services } from "@/content/services";
 import { SERVICE_RELATED_GUIDES } from "@/lib/service-guides";
+import { getGuideById, guideInLocale } from "@/content/guides";
 import { guidePath, pagePath, servicePath } from "@/lib/i18n/routes";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { RelatedGuidesStrip } from "@/components/guides/RelatedGuidesStrip";
@@ -72,7 +73,20 @@ export default async function ServiceDetailPage({ params }: Props) {
   const isTransplant =
     svc.id === "liver-transplantation" || svc.id === "kidney-transplantation";
   const related = services.filter((s) => s.id !== svc.id).slice(0, 4);
-  const relatedGuideIds = SERVICE_RELATED_GUIDES[svc.id];
+  const relatedGuideIds = SERVICE_RELATED_GUIDES[svc.id].filter((id) =>
+    guideInLocale(getGuideById(id), locale)
+  );
+  /** Arabic service pages carry extra country-focused sections (cost
+      factors, reports to send, companion and stay) that other locales do
+      not have yet; render them only when present in the content. */
+  const extraSections =
+    "extraSections" in content
+      ? (content.extraSections as {
+          heading: string;
+          paragraphs: string[];
+          bullets: string[];
+        }[])
+      : [];
   const jsonLd = [
     ...serviceJsonLd({
       locale,
@@ -254,6 +268,50 @@ export default async function ServiceDetailPage({ params }: Props) {
               ))}
             </ol>
           </div>
+
+          {/* 3b. Extra country-focused sections (Arabic content) */}
+          {extraSections.map((section) => (
+            <div
+              key={section.heading}
+              className="grid items-start gap-8 border-t border-line-soft pt-14 lg:grid-cols-12"
+            >
+              <div className="lg:col-span-4">
+                <h2 className="text-2xl font-semibold text-navy sm:text-[1.7rem]">
+                  {section.heading}
+                </h2>
+              </div>
+              <div className="lg:col-span-8">
+                <div className="space-y-4">
+                  {section.paragraphs.map((paragraph) => (
+                    <p
+                      key={paragraph}
+                      className="text-[15px] leading-[1.85] text-slate-strong"
+                    >
+                      <BdiText text={paragraph} />
+                    </p>
+                  ))}
+                </div>
+                {section.bullets.length > 0 && (
+                  <ul className="mt-6 space-y-3 text-sm leading-relaxed text-navy">
+                    {section.bullets.map((item) => (
+                      <li
+                        key={item}
+                        className="flex items-start gap-3 rounded-xl border border-line-soft bg-mist-soft px-4 py-3"
+                      >
+                        <CheckCircle2
+                          className="mt-0.5 h-4 w-4 shrink-0 text-bright"
+                          aria-hidden="true"
+                        />
+                        <span>
+                          <BdiText text={item} />
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </div>
+          ))}
 
           {/* 4. Service-specific FAQ accordion */}
           <div className="grid items-start gap-8 border-t border-line-soft pt-14 lg:grid-cols-12">

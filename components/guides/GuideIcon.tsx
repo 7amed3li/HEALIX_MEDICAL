@@ -30,6 +30,9 @@ export function GuideIcon({ id, className = "h-6 w-6" }: Props) {
     case "documents-moroccan-patients":
     case "documents-libyan-patients":
     case "documents-comparison-maghreb":
+    case "documents-iraqi-patients":
+    case "documents-saudi-gulf-patients":
+    case "documents-egyptian-patients":
       return <FileText className={className} strokeWidth={1.75} aria-hidden="true" />;
     case "hematology-bone-marrow-transplant-turkey":
       return <Droplets className={className} strokeWidth={1.75} aria-hidden="true" />;

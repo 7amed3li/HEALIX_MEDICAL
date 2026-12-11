@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { defaultLocale, localeConfig, locales } from "@/lib/i18n/config";
 import { staticPages } from "@/lib/i18n/routes";
 import { services } from "@/content/services";
-import { guides } from "@/content/guides";
+import { guideLocales, guides } from "@/content/guides";
 import { facilities } from "@/content/facilities";
 import { siteConfig } from "@/lib/config/site";
 import { serviceImage } from "@/lib/service-images";
@@ -55,13 +55,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 3. All 3 guide detail pages across all 5 locales (15 localized guide URLs).
   //    The guides index itself is covered by the staticPages loop above.
   for (const guide of guides) {
+    const published = guideLocales(guide);
     const languages: Record<string, string> = {};
-    for (const loc of locales) {
+    for (const loc of published) {
       languages[localeConfig[loc].htmlLang] = `${siteConfig.url}/${loc}/guides/${guide.slugs[loc]}`;
     }
-    languages["x-default"] = `${siteConfig.url}/${defaultLocale}/guides/${guide.slugs[defaultLocale]}`;
+    const xDefault = published.includes(defaultLocale) ? defaultLocale : published[0];
+    languages["x-default"] = `${siteConfig.url}/${xDefault}/guides/${guide.slugs[xDefault]}`;
 
-    for (const loc of locales) {
+    for (const loc of published) {
       entries.push({
         url: `${siteConfig.url}/${loc}/guides/${guide.slugs[loc]}`,
         lastModified: now,

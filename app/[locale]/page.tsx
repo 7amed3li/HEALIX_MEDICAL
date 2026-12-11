@@ -8,6 +8,7 @@ import { FeaturedServices } from "@/components/home/FeaturedServices";
 import { JourneySteps } from "@/components/home/JourneySteps";
 import { HowHealixHelps } from "@/components/home/HowHealixHelps";
 import { GuidesBlock } from "@/components/home/GuidesBlock";
+import { CountryPicker } from "@/components/home/CountryPicker";
 import { HomeFaq } from "@/components/home/HomeFaq";
 import { ContactCta } from "@/components/home/ContactCta";
 import { ContractedFacilities } from "@/components/home/ContractedFacilities";
@@ -55,6 +56,7 @@ export default async function HomePage({ params }: Props) {
       <RevealOnScroll>
         <GuidesBlock locale={locale} dict={dict} guideDict={guideDict} />
       </RevealOnScroll>
+      <CountryPicker locale={locale} />
       <RevealOnScroll>
         <ContractedFacilities locale={locale} dict={dict} />
       </RevealOnScroll>

@@ -5,6 +5,7 @@ import { getDictionary } from "@/lib/i18n/dictionaries";
 import { buildMetadata, samePathForAllLocales } from "@/lib/seo/metadata";
 import { HowHealixHelps } from "@/components/home/HowHealixHelps";
 import { ContactCta } from "@/components/home/ContactCta";
+import { CountryPicker } from "@/components/home/CountryPicker";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -93,6 +94,7 @@ export default async function PatientJourneyPage({ params }: Props) {
         </div>
       </section>
 
+      <CountryPicker locale={locale as Locale} />
       <HowHealixHelps dict={dict} />
       <ContactCta locale={locale} dict={dict} />
     </>

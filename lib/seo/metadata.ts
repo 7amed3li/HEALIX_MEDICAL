@@ -17,7 +17,7 @@ type BuildArgs = {
   locale: Locale;
   title: string;
   description: string;
-  paths: LocalizedPaths;
+  paths: Partial<LocalizedPaths>;
   /** Use the full title without the brand template (home page). */
   absoluteTitle?: boolean;
   ogImageAlt: string;
@@ -32,10 +32,13 @@ export function buildMetadata({
   ogImageAlt,
 }: BuildArgs): Metadata {
   const languages: Record<string, string> = {};
-  for (const l of locales) languages[localeConfig[l].htmlLang] = absoluteUrl(paths[l]);
-  languages["x-default"] = absoluteUrl(paths[defaultLocale]);
+  for (const l of locales) {
+    const p = paths[l];
+    if (p) languages[localeConfig[l].htmlLang] = absoluteUrl(p);
+  }
+  languages["x-default"] = absoluteUrl(paths[defaultLocale] ?? paths[locale]!);
 
-  const url = absoluteUrl(paths[locale]);
+  const url = absoluteUrl(paths[locale]!);
 
   return {
     title: absoluteTitle ? { absolute: title } : title,
@@ -48,7 +51,7 @@ export function buildMetadata({
       description,
       url,
       locale: localeConfig[locale].ogLocale,
-      alternateLocale: locales.filter((l) => l !== locale).map((l) => localeConfig[l].ogLocale),
+      alternateLocale: locales.filter((l) => l !== locale && paths[l]).map((l) => localeConfig[l].ogLocale),
       images: [{ url: absoluteUrl("/images/og-healix.jpg"), width: 1200, height: 630, alt: ogImageAlt }],
     },
     twitter: { card: "summary_large_image", title, description },
