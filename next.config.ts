@@ -19,6 +19,10 @@ const nextConfig: NextConfig = {
   },
   experimental: {
     optimizePackageImports: ["lucide-react"],
+    // app/global-not-found.tsx: branded localized 404 for unmatched routes
+    // (the root layout is app/[locale]/layout.tsx, so there is no single
+    // layout to compose a global 404 from).
+    globalNotFound: true,
   },
   poweredByHeader: false,
   async redirects() {

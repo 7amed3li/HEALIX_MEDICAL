@@ -25,7 +25,13 @@ export function proxy(request: NextRequest) {
   const hasLocalePrefix = locales.some(
     (loc) => pathname === `/${loc}` || pathname.startsWith(`/${loc}/`)
   );
-  if (hasLocalePrefix) return;
+  if (hasLocalePrefix) {
+    // Lets app/global-not-found.tsx render in the URL's language on the
+    // server; that boundary receives no props and no pathname.
+    const requestHeaders = new Headers(request.headers);
+    requestHeaders.set("x-healix-pathname", pathname);
+    return NextResponse.next({ request: { headers: requestHeaders } });
+  }
 
   const userAgent = request.headers.get("user-agent") || "";
   const url = request.nextUrl.clone();
