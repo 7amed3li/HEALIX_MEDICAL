@@ -30,12 +30,23 @@ export const GUIDE_IDS = [
   "oncology-cancer-treatment-turkey",
   "orthopedic-surgery-turkey",
   "neurosurgery-turkey",
+  "neurology-treatment-turkey",
   "gastroenterology-treatment-turkey",
   "parkinsons-disease-treatment-turkey",
   "rehabilitation-physiotherapy-turkey",
   "documents-iraqi-patients",
   "documents-saudi-gulf-patients",
   "documents-egyptian-patients",
+  "documents-jordanian-patients",
+  "documents-syrian-patients",
+  "documents-yemeni-patients",
+  "documents-sudanese-patients",
+  "documents-palestinian-patients",
+  "documents-emirati-patients",
+  "documents-kuwaiti-patients",
+  "documents-before-treatment-turkey",
+  "medical-visa-turkey",
+  "patient-companion-approval-steps-turkey",
 ] as const;
 
 export type GuideId = (typeof GUIDE_IDS)[number];
@@ -241,6 +252,16 @@ export const guides: GuideDefinition[] = [
     },
   },
   {
+    id: "neurology-treatment-turkey",
+    slugs: {
+      ar: "neurology-treatment-turkey",
+      en: "neurology-treatment-turkey",
+      fr: "neurologie-traitement-turquie",
+      ru: "nevrologiya-i-lechenie-v-turtsii",
+      tr: "turkiyede-noroloji-tedavisi",
+    },
+  },
+  {
     id: "gastroenterology-treatment-turkey",
     slugs: {
       ar: "gastroenterology-treatment-turkey",
@@ -299,6 +320,88 @@ export const guides: GuideDefinition[] = [
       ru: "dokumenty-dlya-egipetskikh-patsientov",
       tr: "misirli-hastalar-icin-belgeler",
     },
+  },
+  {
+    id: "documents-jordanian-patients",
+    slugs: {
+      ar: "documents-jordanian-patients",
+      en: "documents-jordanian-patients",
+      fr: "documents-patients-jordaniens",
+      ru: "dokumenty-dlya-iordanskikh-patsientov",
+      tr: "urdunlu-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-syrian-patients",
+    slugs: {
+      ar: "documents-syrian-patients",
+      en: "documents-syrian-patients",
+      fr: "documents-patients-syriens",
+      ru: "dokumenty-dlya-siriyskikh-patsientov",
+      tr: "suriyeli-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-yemeni-patients",
+    slugs: {
+      ar: "documents-yemeni-patients",
+      en: "documents-yemeni-patients",
+      fr: "documents-patients-yemenites",
+      ru: "dokumenty-dlya-yemenskikh-patsientov",
+      tr: "yemenli-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-sudanese-patients",
+    slugs: {
+      ar: "documents-sudanese-patients",
+      en: "documents-sudanese-patients",
+      fr: "documents-patients-soudanais",
+      ru: "dokumenty-dlya-sudanskikh-patsientov",
+      tr: "sudanli-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-palestinian-patients",
+    slugs: {
+      ar: "documents-palestinian-patients",
+      en: "documents-palestinian-patients",
+      fr: "documents-patients-palestiniens",
+      ru: "dokumenty-dlya-palestinskikh-patsientov",
+      tr: "filistinli-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-emirati-patients",
+    slugs: {
+      ar: "documents-emirati-patients",
+      en: "documents-emirati-patients",
+      fr: "documents-patients-emiratis",
+      ru: "dokumenty-dlya-patsientov-oae",
+      tr: "bae-hastalari-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-kuwaiti-patients",
+    slugs: {
+      ar: "documents-kuwaiti-patients",
+      en: "documents-kuwaiti-patients",
+      fr: "documents-patients-koweitiens",
+      ru: "dokumenty-dlya-kuveytskikh-patsientov",
+      tr: "kuveytli-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-before-treatment-turkey",
+    slugs: { ar: "documents-before-treatment-turkey", en: "documents-before-treatment-turkey", fr: "documents-avant-soins-turquie", ru: "dokumenty-pered-lecheniem-v-turtsii", tr: "turkiyede-tedavi-oncesi-belgeler" },
+  },
+  {
+    id: "medical-visa-turkey",
+    slugs: { ar: "medical-visa-turkey", en: "medical-visa-turkey", fr: "visa-medical-turquie", ru: "meditsinskaya-viza-v-turtsiyu", tr: "turkiye-tibbi-vize" },
+  },
+  {
+    id: "patient-companion-approval-steps-turkey",
+    slugs: { ar: "patient-companion-approval-steps-turkey", en: "patient-companion-approval-steps-turkey", fr: "accompagnant-patient-etapes-approbation-turquie", ru: "soprovozhdayushchiy-patsienta-etapy-odobreniya-turtsiya", tr: "hasta-refakatcisi-ve-onay-adimlari-turkiye" },
   },
 ];
 

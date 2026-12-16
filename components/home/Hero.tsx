@@ -1,5 +1,7 @@
 import Image from "next/image";
-import { ArrowRight, Compass, Globe2, Languages, Shield, Stethoscope } from "lucide-react";
+import { ArrowRight, Compass, Globe2, Languages, MessageCircle, Shield, Stethoscope } from "lucide-react";
+import Link from "next/link";
+import { isValidWhatsAppUrl, siteConfig } from "@/lib/config/site";
 import { getDir, type Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
 import { pagePath } from "@/lib/i18n/routes";
@@ -82,21 +84,31 @@ export function Hero({ locale, dict }: Props) {
           </p>
 
           <div className="anim-hero-4 mt-6 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
+            {isValidWhatsAppUrl(siteConfig.contact.whatsapp) ? (
+              <a
+                href={siteConfig.contact.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-7 py-3 text-base font-semibold text-white shadow-[0_12px_30px_-6px_rgba(37,211,102,0.5)] transition-colors hover:bg-[#1fb857] sm:w-auto"
+              >
+                <MessageCircle className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
+                <span>{dict.common.ctaWhatsapp}</span>
+              </a>
+            ) : null}
             <TactileButton
               href={pagePath(locale, "contact")}
-              variant="primary"
-              className="min-h-12 w-full px-7 py-3 text-base sm:w-auto"
+              variant="ghost-dark"
+              className="min-h-11 w-full px-6 py-2.5 text-sm sm:min-h-12 sm:w-auto sm:py-3 sm:text-base"
             >
               <span>{dict.common.ctaPrimary}</span>
               <ArrowRight className="flip-rtl h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
             </TactileButton>
-            <TactileButton
+            <Link
               href={pagePath(locale, "journey")}
-              variant="ghost-dark"
-              className="min-h-11 w-full px-6 py-2.5 text-sm sm:min-h-12 sm:w-auto sm:py-3 sm:text-base"
+              className="inline-flex min-h-11 items-center justify-center px-2 py-2 text-sm font-medium text-white/85 underline-offset-4 transition-colors hover:text-white hover:underline"
             >
               {dict.common.ctaSecondary}
-            </TactileButton>
+            </Link>
           </div>
 
           <p className="anim-hero-4 mt-6 max-w-md border-s-2 border-ice/70 ps-3.5 text-xs leading-relaxed text-white/75 sm:mt-8 sm:ps-4 sm:text-[13px]">

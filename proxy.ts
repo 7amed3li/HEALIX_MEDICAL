@@ -1,5 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { defaultLocale, isLocale, locales, type Locale } from "@/lib/i18n/config";
+import { services } from "@/content/services";
+import { facilities } from "@/content/facilities";
 
 const CRAWLER_UA =
   /bot|crawl|spider|slurp|gpt|openai|chatgpt|claude|anthropic|perplexity|manus|applebot|yandex|bing|google|facebookexternalhit|twitterbot|whatsapp|telegram|curl|wget|python/i;
@@ -19,9 +21,50 @@ function detectLocale(request: NextRequest): Locale {
   return defaultLocale;
 }
 
+function slugify(value: string) {
+  return value
+    .toLocaleLowerCase("tr-TR")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/ı/g, "i")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+function legacyDestination(pathname: string): string | null {
+  const match = pathname.match(/^\/(?:(ar|en|fr|ru|tr)\/)?(treatments|hospitals)(?:\/([^/]+))?\/?$/);
+  if (!match) return null;
+  const locale = (match[1] || "en") as Locale;
+  const section = match[2];
+  const slug = match[3];
+  if (!slug) return `/${locale}/${section === "treatments" ? "services" : "facilities"}`;
+  if (section === "treatments" && slug === "istanbul-hospitals") return `/${locale}/facilities`;
+  if (section === "hospitals" && slug === "liv-hospital-istanbul") return `/${locale}/facilities/liv-ulus`;
+  if (section === "treatments") {
+    const service = services.find((item) => Object.values(item.slugs).includes(slug));
+    return service ? `/${locale}/services/${service.slugs[locale]}` : null;
+  }
+  const facility = facilities.find((item) => {
+    const nameSlug = slugify(item.name);
+    return item.id === slug || nameSlug === slug || nameSlug.replace(/-hastanesi$/, "") === slug;
+  });
+  return facility ? `/${locale}/facilities/${facility.id}` : null;
+}
+
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
+  const legacy = legacyDestination(pathname);
+  if (legacy) {
+    const url = request.nextUrl.clone();
+    url.pathname = legacy;
+    return NextResponse.redirect(url, 308);
+  }
 
+  if (pathname.length > 1 && pathname.endsWith("/")) {
+    const url = request.nextUrl.clone();
+    url.pathname = pathname.replace(/\/+$/, "");
+    return NextResponse.redirect(url, 308);
+  }
   const hasLocalePrefix = locales.some(
     (loc) => pathname === `/${loc}` || pathname.startsWith(`/${loc}/`)
   );

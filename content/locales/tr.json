@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "HEALIX MEDICAL",
-    "defaultTitle": "HEALIX MEDICAL – Türkiye’de Uluslararası Hasta Koordinasyonu",
-    "defaultDescription": "HEALIX MEDICAL, Türkiye’de sağlık hizmetlerini araştıran uluslararası hastaların sürecini ve iletişimini koordine eder. Tıbbi kararlar lisanslı hastane ve hekimlere aittir.",
+    "defaultTitle": "İstanbul ve Türkiye’de Tedavi | HEALIX Uluslararası Hasta Koordinasyonu",
+    "defaultDescription": "Böbrek ve karaciğer nakli, kardiyoloji, onkoloji, ortopedi, beyin cerrahisi ve Parkinson bakımında İstanbul ve Türkiye’de tedavi koordinasyonu. Türkiye’de 33 anlaşmalı sağlık kuruluşu.",
     "ogImageAlt": "Sakin bir danışma alanında yetişkin bir erkek hastayla görüşen erkek hasta koordinatörü"
   },
   "a11y": {
@@ -29,6 +29,7 @@
   },
   "common": {
     "ctaPrimary": "İletişime geçin",
+    "ctaWhatsapp": "WhatsApp’tan yazın",
     "ctaSecondary": "Hasta yolculuğunu inceleyin",
     "learnMore": "Ayrıntılı bilgi",
     "allServices": "Tüm hizmetleri görüntüle",
@@ -545,8 +546,8 @@
     "contactPage": "İletişim sayfası"
   },
   "servicesPage": {
-    "metaTitle": "Hizmetler – Türkiye’de Hasta Koordinasyonu",
-    "metaDescription": "Karaciğer ve böbrek nakli dahil olmak üzere HEALIX MEDICAL’in Türkiye’de uluslararası hasta başvurularını koordine ettiği on iki hizmet alanını inceleyin.",
+    "metaTitle": "Türkiye’de Tedavi | Organ Nakli, Kalp, Onkoloji ve Ortopedi",
+    "metaDescription": "Karaciğer ve böbrek nakli, kardiyoloji, onkoloji, ortopedi, beyin cerrahisi, Parkinson, üroloji, endokrinoloji ve rehabilitasyonda Türkiye’de koordinasyonu inceleyin.",
     "title": "Hizmetler",
     "lead": "Aşağıdaki hizmet alanları HEALIX MEDICAL broşüründeki başlıkları izler. Her alanda sağlık kuruluşlarıyla iletişimi koordine ederiz; tüm klinik kararlar tıbbi ekibe aittir.",
     "descriptionTitle": "Hizmet hakkında",
@@ -561,8 +562,8 @@
     "ctaText": "Kısa bir başvuru gönderin. Lütfen tıbbi rapor veya tanı bilgisi eklemeyin."
   },
   "guidesPage": {
-    "metaTitle": "Rehberler – Türkiye'de Organ Nakli Hukuku ve Verici Kuralları",
-    "metaDescription": "Yabancı hastalar için Türkiye'de organ nakli hukukuna dair sade dilli rehberler: canlı verici kuralları, Etik Komisyonu ve ihtiyaç duyacağınız belgeler.",
+    "metaTitle": "Türkiye’de Tedavi Rehberleri | Ülkeler, Uzmanlıklar ve Nakil Hukuku",
+    "metaDescription": "Ülke ve uzmanlığa göre Türkiye’de tedavi rehberleri: vize ve belgeler, böbrek ve karaciğer nakli, kalp, onkoloji, ortopedi, beyin cerrahisi, Parkinson ve verici kuralları.",
     "title": "Hastalar ve aileleri için rehberler",
     "lead": "Türkiye'de organ naklini düzenleyen yasal çerçeveye dair, yabancı hastalar ve aileleri için hazırlanmış açık ve genel bilgiler. Bu rehberler yürürlükteki kuralları açıklar; kuralları her bir vakaya nakil merkezi ve yetkili makamlar uygular.",
     "backLabel": "Tüm rehberler",
@@ -583,8 +584,8 @@
     }
   },
   "contact": {
-    "metaTitle": "İletişim – HEALIX MEDICAL ile İlk Başvuru",
-    "metaDescription": "HEALIX MEDICAL’e gizliliğinizi koruyan kısa bir ilk başvuru gönderin. Web sitesi üzerinden tıbbi dosya talep edilmez.",
+    "metaTitle": "HEALIX ile WhatsApp’tan İletişim | İstanbul ve Türkiye’de Tedavi",
+    "metaDescription": "İstanbul ve Türkiye’de tedavi başvurunuzu WhatsApp veya iletişim formuyla başlatın. Web sitesi üzerinden tıbbi rapor göndermeyin.",
     "title": "İlk başvurunuzu başlatın",
     "lead": "Temel iletişim bilgilerinizi ve sormak istediğiniz hizmeti paylaşın. Koordinatörümüz tercih ettiğiniz yöntemle sizinle iletişime geçecektir.",
     "beforeTitle": "Göndermeden önce",
@@ -626,9 +627,20 @@
         "contactMethod": "Lütfen bir iletişim yöntemi seçin.",
         "contactValue": "Lütfen seçilen yönteme uygun geçerli bir iletişim bilgisi girin.",
         "service": "Lütfen bir hizmet veya ‘Genel soru’ seçin.",
-        "consent": "Lütfen iletişim onayını işaretleyin."
+        "consent": "Lütfen iletişim onayını işaretleyin.",
+        "countryCode": "Lütfen +962 gibi bir ülke kodu girin.",
+        "bestContactTime": "Lütfen en uygun iletişim zamanını seçin."
       },
-      "errorSummary": "Lütfen işaretlenen alanları kontrol edin."
+      "errorSummary": "Lütfen işaretlenen alanları kontrol edin.",
+      "countryCode": "WhatsApp veya telefon ülke kodu",
+      "countryCodeHint": "Örnek: +962, +971 veya +965",
+      "bestContactTime": "Size ulaşmak için en uygun zaman",
+      "contactTimes": {
+        "morning": "Ülkemde sabah",
+        "afternoon": "Ülkemde öğleden sonra",
+        "evening": "Ülkemde akşam",
+        "any": "Uygun olan her zaman"
+      }
     }
   },
   "legal": {
@@ -793,8 +805,8 @@
     "back": "Ana sayfaya dön"
   },
   "facilitiesPage": {
-    "metaTitle": "Anlaşmalı Sağlık Kuruluşları – HEALIX MEDICAL",
-    "metaDescription": "Medical Park, Liv Hospital ve bağlı üniversite merkezlerini kapsayan Türkiye’deki 33 anlaşmalı sağlık kuruluşunu inceleyin.",
+    "metaTitle": "İstanbul ve Türkiye’de Hastaneler | 33 Anlaşmalı Sağlık Kuruluşu",
+    "metaDescription": "İstanbul, Ankara, Bursa, Antalya ve İzmir dahil Türkiye’deki 33 anlaşmalı sağlık kuruluşunu ve HEALIX üzerinden iletişim koordinasyonunu inceleyin.",
     "eyebrow": "Anlaşmalı Ağ",
     "title": "Türkiye’de 33 anlaşmalı sağlık kuruluşu",
     "lead": "HEALIX MEDICAL; Medical Park, Liv Hospital, bağlı üniversite hastaneleri ve bir ağız ve diş sağlığı merkezini kapsayan iki sözleşme altındaki 33 kuruluşla iletişimi koordine eder. Tüm tıbbi kararlar ilgili kuruluşun lisanslı hekimlerine aittir.",

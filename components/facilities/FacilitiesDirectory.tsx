@@ -9,7 +9,7 @@ import type { Dictionary } from "@/lib/i18n/dictionaries";
 import { facilityPath, pagePath } from "@/lib/i18n/routes";
 import {
   facilities,
-  formatFacilityName,
+  localizedFacilityName,
   type Facility,
   type FacilityBrand,
 } from "@/content/facilities";
@@ -50,7 +50,7 @@ function FacilityCard({
   locale: Locale;
 }) {
   const t = dict.facilitiesPage;
-  const displayName = formatFacilityName(facility.name);
+  const displayName = localizedFacilityName(facility, locale);
 
   return (
     <SpotlightCard className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-line bg-white p-5 shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:border-ice hover:shadow-card">
@@ -75,7 +75,7 @@ function FacilityCard({
             )}
           </div>
 
-          <h3 dir="ltr" className="mt-2.5 text-[14.5px] font-semibold leading-snug text-navy">
+          <h3 dir={locale === "ar" ? "rtl" : "ltr"} className="mt-2.5 text-[14.5px] font-semibold leading-snug text-navy">
             <Link
               href={facilityPath(locale, facility.id)}
               className="transition-colors hover:text-action"
@@ -297,7 +297,7 @@ export function FacilitiesDirectory({ locale, dict }: Props) {
             {/* Dedicated 2-facility flagship row */}
             <div className="grid gap-4 md:grid-cols-2">
               {flagshipLiv.map((facility) => {
-                const displayName = formatFacilityName(facility.name);
+                const displayName = localizedFacilityName(facility, locale);
                 return (
                   <div
                     key={facility.id}
@@ -319,7 +319,7 @@ export function FacilitiesDirectory({ locale, dict }: Props) {
                           <MapPin className="h-3 w-3" strokeWidth={1.75} aria-hidden="true" />
                           <span>{facility.city}</span>
                         </span>
-                        <h3 dir="ltr" className="mt-2.5 text-base font-bold tracking-tight text-white sm:text-lg">
+                        <h3 dir={locale === "ar" ? "rtl" : "ltr"} className="mt-2.5 text-base font-bold tracking-tight text-white sm:text-lg">
                           <Link
                             href={facilityPath(locale, facility.id)}
                             className="transition-colors hover:text-ice-soft"

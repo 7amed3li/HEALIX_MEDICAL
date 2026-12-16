@@ -14,6 +14,9 @@ import { facilityJsonLd } from "@/lib/seo/jsonld";
 import {
   facilities,
   formatFacilityName,
+  arabicFacilityName,
+  facilityBrandLabelsAr,
+  localizedFacilityName,
   getFacilityBySlug,
   facilityAgreementLabels,
   facilityBrandLabels,
@@ -86,12 +89,12 @@ export default async function FacilityDetailPage({ params }: Props) {
 
   const t = dict.facilityPage;
   const loc = locale as Locale;
-  const displayName = formatFacilityName(facility.name);
+  const displayName = localizedFacilityName(facility, loc);
   const cityName = facilityCityNames[facility.city]?.[loc] ?? facility.city;
   const district = facilityDistricts[facility.id]?.[loc];
 
   const facts: { label: string; value: string }[] = [
-    { label: t.brandLabel, value: facilityBrandLabels[facility.brand] },
+    { label: t.brandLabel, value: loc === "ar" ? facilityBrandLabelsAr[facility.brand] : facilityBrandLabels[facility.brand] },
     { label: t.cityLabel, value: cityName },
     ...(district ? [{ label: t.districtLabel, value: district }] : []),
     { label: t.typeLabel, value: facilityTypeLabels[loc][facility.type] },
@@ -111,6 +114,7 @@ export default async function FacilityDetailPage({ params }: Props) {
   const jsonLd = facilityJsonLd({
     locale: loc,
     name: displayName,
+    alternateName: loc === "ar" ? formatFacilityName(facility.name) : arabicFacilityName(facility),
     url: absoluteUrl(`/${loc}/facilities/${facility.id}`),
     homeLabel: dict.nav.home,
     facilitiesLabel: dict.nav.facilities,
@@ -138,7 +142,7 @@ export default async function FacilityDetailPage({ params }: Props) {
 
           <div className="mt-6 max-w-3xl">
             <h1
-              dir="ltr"
+              dir={loc === "ar" ? "rtl" : "ltr"}
               className="text-start text-4xl font-semibold leading-[1.12] text-navy sm:text-5xl"
             >
               {displayName}
@@ -316,8 +320,8 @@ export default async function FacilityDetailPage({ params }: Props) {
                   href={facilityPath(loc, item.id)}
                   className="group rounded-2xl border border-line-soft bg-white p-4 shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-bright/40 hover:shadow-lift"
                 >
-                  <span dir="ltr" className="block text-start text-sm font-semibold text-navy group-hover:text-action">
-                    {formatFacilityName(item.name)}
+                  <span dir={loc === "ar" ? "rtl" : "ltr"} className="block text-start text-sm font-semibold text-navy group-hover:text-action">
+                    {localizedFacilityName(item, loc)}
                   </span>
                   <span className="mt-1 block text-xs text-slate">
                     {facilityCityNames[item.city]?.[loc] ?? item.city}

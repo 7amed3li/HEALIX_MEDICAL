@@ -24,7 +24,7 @@ import { absoluteUrl, buildMetadata, samePathForAllLocales } from "@/lib/seo/met
 import { brandPageJsonLd } from "@/lib/seo/jsonld";
 import { guidePath, pagePath, servicePath } from "@/lib/i18n/routes";
 import { services } from "@/content/services";
-import { facilities, formatFacilityName, type Facility } from "@/content/facilities";
+import { facilities, localizedFacilityName, type Facility } from "@/content/facilities";
 import type { GuideId } from "@/content/guides";
 import { formatPhoneDisplay, siteConfig } from "@/lib/config/site";
 import { BdiText } from "@/components/ui/BdiText";
@@ -453,7 +453,7 @@ export default async function BrandPage({ params }: Props) {
                     <span>{facility.city}</span>
                   </span>
                   <p dir="ltr" className="mt-1 text-xs font-semibold leading-snug text-navy sm:text-[13px]">
-                    {formatFacilityName(facility.name)}
+                    {localizedFacilityName(facility, locale)}
                   </p>
                 </div>
               </div>

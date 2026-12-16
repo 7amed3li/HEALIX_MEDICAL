@@ -11,6 +11,7 @@ import { pagePath } from "@/lib/i18n/routes";
 import { siteConfig, formatPhoneDisplay } from "@/lib/config/site";
 import {
   CONTACT_METHODS,
+  CONTACT_TIMES,
   validateContact,
   type ContactField,
 } from "@/lib/validation/contact";
@@ -40,6 +41,8 @@ export function ContactForm({
   const [language, setLanguage] = useState<string>(locale);
   const [contactMethod, setContactMethod] = useState<string>("whatsapp");
   const [contactValue, setContactValue] = useState("");
+  const [countryCode, setCountryCode] = useState("");
+  const [bestContactTime, setBestContactTime] = useState<string>("any");
   const [service, setService] = useState(defaultServiceId ?? "");
   const [consent, setConsent] = useState(false);
   const [website, setWebsite] = useState(""); // honeypot
@@ -56,6 +59,8 @@ export function ContactForm({
     language: string;
     contactMethod: string;
     contactValue: string;
+    countryCode?: string;
+    bestContactTime?: string;
     service: string;
   }) {
     if (!siteConfig.contact.email) return null;
@@ -67,6 +72,8 @@ export function ContactForm({
       `Preferred language: ${data.language}`,
       `Contact method: ${data.contactMethod}`,
       `Contact value: ${data.contactValue}`,
+      ...(data.countryCode ? [`Country code: ${data.countryCode}`] : []),
+      ...(data.bestContactTime ? [`Best contact time: ${data.bestContactTime}`] : []),
       `Service: ${serviceLabel}`,
     ].join("\n");
     return `mailto:${siteConfig.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
@@ -80,12 +87,14 @@ export function ContactForm({
       language,
       contactMethod,
       contactValue,
+      countryCode,
+      bestContactTime,
       service,
       consent,
     });
 
-    if (!check.ok) {
-      setErrors(check.errors);
+    if (!check.ok || (contactMethod !== "email" && !countryCode.trim())) {
+      setErrors(check.ok ? ["countryCode"] : check.errors);
       setStatus("idle");
       return;
     }
@@ -288,6 +297,58 @@ export function ContactForm({
             <p className="mt-1.5 flex items-center gap-1 text-xs text-brand-red">
               <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               <span>{f.errors.contactValue}</span>
+            </p>
+          )}
+        </div>
+
+        <div>
+          <label htmlFor="contact-country-code" className="block text-sm font-semibold text-navy">
+            {f.countryCode} {contactMethod !== "email" && <span className="text-brand-red">*</span>}
+          </label>
+          <input
+            id="contact-country-code"
+            name="countryCode"
+            type="tel"
+            dir="ltr"
+            autoComplete="tel-country-code"
+            placeholder="+962"
+            value={countryCode}
+            onChange={(e) => setCountryCode(e.target.value)}
+            aria-invalid={hasError("countryCode")}
+            aria-describedby="hint-country-code"
+            className={`mt-1.5 w-full rounded-xl border px-4 py-3 text-sm text-navy transition-colors ${
+              hasError("countryCode") ? "border-brand-red" : "border-line focus:border-action"
+            }`}
+          />
+          <p id="hint-country-code" className="mt-1 text-xs text-slate">{f.countryCodeHint}</p>
+          {hasError("countryCode") && (
+            <p className="mt-1.5 flex items-center gap-1 text-xs text-brand-red">
+              <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>{f.errors.countryCode}</span>
+            </p>
+          )}
+        </div>
+
+        <div>
+          <label htmlFor="contact-best-time" className="block text-sm font-semibold text-navy">
+            {f.bestContactTime} <span className="text-brand-red">*</span>
+          </label>
+          <select
+            id="contact-best-time"
+            name="bestContactTime"
+            value={bestContactTime}
+            onChange={(e) => setBestContactTime(e.target.value)}
+            aria-invalid={hasError("bestContactTime")}
+            className="mt-1.5 w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-navy focus:border-action"
+          >
+            {CONTACT_TIMES.map((time) => (
+              <option key={time} value={time}>{f.contactTimes[time]}</option>
+            ))}
+          </select>
+          {hasError("bestContactTime") && (
+            <p className="mt-1.5 flex items-center gap-1 text-xs text-brand-red">
+              <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>{f.errors.bestContactTime}</span>
             </p>
           )}
         </div>

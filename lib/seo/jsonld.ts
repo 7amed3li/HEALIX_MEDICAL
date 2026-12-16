@@ -34,7 +34,7 @@ export function organizationJsonLd(locale: Locale, description: string) {
       "@type": "Organization",
       "@id": organizationId,
       name: siteConfig.brand,
-      alternateName: "Healix",
+      alternateName: ["Healix", "هيليكس"],
       url: siteConfig.url,
       description,
       ...(siteConfig.logo ? { logo: `${siteConfig.url}${siteConfig.logo.src}` } : {}),
@@ -152,12 +152,14 @@ export function facilityJsonLd(args: {
   homeLabel: string;
   facilitiesLabel: string;
   cityName: string;
+  alternateName?: string;
 }) {
   return [
     {
       "@context": "https://schema.org",
       "@type": "Organization",
       name: args.name,
+      ...(args.alternateName ? { alternateName: args.alternateName } : {}),
       url: args.url,
       address: {
         "@type": "PostalAddress",

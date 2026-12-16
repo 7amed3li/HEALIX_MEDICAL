@@ -72,6 +72,8 @@ export async function POST(request: Request) {
       `Preferred language: ${d.language}`,
       `Contact method: ${d.contactMethod}`,
       `Contact value: ${d.contactValue}`,
+      ...(d.countryCode ? [`Country code: ${d.countryCode}`] : []),
+      ...(d.bestContactTime ? [`Best contact time: ${d.bestContactTime}`] : []),
       `Service: ${d.service}`,
       ...(d.message ? [`Message: ${d.message}`] : []),
       `Submitted at: ${new Date().toISOString()}`,

@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 import path from "node:path";
+import { services } from "./content/services";
+import { facilities } from "./content/facilities";
 
 const nextConfig: NextConfig = {
   turbopack: {
@@ -25,14 +27,49 @@ const nextConfig: NextConfig = {
     globalNotFound: true,
   },
   poweredByHeader: false,
+  skipTrailingSlashRedirect: true,
   async redirects() {
-    // Wrong-slug variant that reached Google (hyphenated "vadi-istanbul");
-    // the facility's real slug has always been "liv-vadistanbul".
-    return ["en", "tr", "ar", "fr", "ru"].map((locale) => ({
-      source: `/${locale}/facilities/liv-vadi-istanbul`,
-      destination: `/${locale}/facilities/liv-vadistanbul`,
-      permanent: true,
-    }));
+    const locales = ["en", "tr", "ar", "fr", "ru"] as const;
+    const redirects: { source: string; destination: string; permanent: true }[] = [];
+    const add = (source: string, destination: string) => {
+      if (source !== destination) {
+        redirects.push({ source, destination, permanent: true });
+      }
+    };
+    const slugify = (value: string) =>
+      value
+        .toLocaleLowerCase("tr-TR")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/ı/g, "i")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+    for (const locale of ["", ...locales]) {
+      const prefix = locale ? `/${locale}` : "";
+      const target = (locale || "en") as (typeof locales)[number];
+      // Legacy section names that reached Google Search Console. Each rule
+      // goes straight to the current canonical page, with no redirect chain.
+      add(`${prefix}/treatments`, `/${target}/services`);
+      add(`${prefix}/treatments/istanbul-hospitals`, `/${target}/facilities`);
+      add(`${prefix}/hospitals`, `/${target}/facilities`);
+      add(`${prefix}/hospitals/liv-hospital-istanbul`, `/${target}/facilities/liv-ulus`);
+      add(`${prefix}/facilities/liv-vadi-istanbul`, `/${target}/facilities/liv-vadistanbul`);
+      for (const service of services) {
+        for (const slug of new Set(Object.values(service.slugs))) {
+          add(`${prefix}/treatments/${slug}`, `/${target}/services/${service.slugs[target]}`);
+        }
+      }
+      for (const facility of facilities) {
+        add(`${prefix}/hospitals/${facility.id}`, `/${target}/facilities/${facility.id}`);
+        const nameSlug = slugify(facility.name);
+        add(`${prefix}/hospitals/${nameSlug}`, `/${target}/facilities/${facility.id}`);
+        add(
+          `${prefix}/hospitals/${nameSlug.replace(/-hastanesi$/, "")}`,
+          `/${target}/facilities/${facility.id}`
+        );
+      }
+    }
+    return redirects;
   },
   async headers() {
     return [

@@ -110,6 +110,39 @@ export const facilityBrandLabels: Record<FacilityBrand, string> = {
   "istanbul-aydin": "İstanbul Aydın University",
 };
 
+export const facilityBrandLabelsAr: Record<FacilityBrand, string> = {
+  "medical-park": "ميديكال بارك",
+  "vm-medical-park": "في إم ميديكال بارك",
+  "liv-hospital": "مستشفى ليف",
+  "istinye-university": "جامعة إستينيا",
+  "istanbul-aydin": "جامعة إسطنبول أيدين",
+};
+
+/** Arabic display name documented for the main brands, keeping the branch qualifier visible. */
+export function arabicFacilityName(facility: Facility): string {
+  if (facility.id === "liv-ulus") return "مستشفى ليف إسطنبول (أولوس)";
+  if (facility.id === "liv-vadistanbul") return "مستشفى ليف إسطنبول (فادي إسطنبول)";
+  const city = facilityCityNames[facility.city]?.ar ?? facility.city;
+  const formatted = formatFacilityName(facility.name)
+    .replace(/ Hastanesi$/, "")
+    .replace(/^Medical Park /, "")
+    .replace(/^VM Medical Park /, "")
+    .replace(/^Liv Hospital /, "")
+    .trim();
+  if (facility.brand === "medical-park") return `ميديكال بارك ${city} (${formatted})`;
+  if (facility.brand === "vm-medical-park") return `في إم ميديكال بارك ${city} (${formatted})`;
+  if (facility.brand === "liv-hospital") return `مستشفى ليف ${city} (${formatted})`;
+  if (facility.brand === "istinye-university")
+    return facility.type === "dental"
+      ? "مركز أبحاث وتطبيقات صحة الفم والأسنان بجامعة إستينيا"
+      : `مستشفى كلية الطب بجامعة إستينيا ${city} (${formatted})`;
+  return `مركز الصحة والتطبيقات والبحوث بجامعة إسطنبول أيدين (${formatted})`;
+}
+
+export function localizedFacilityName(facility: Facility, locale: Locale): string {
+  return locale === "ar" ? arabicFacilityName(facility) : formatFacilityName(facility.name);
+}
+
 export type FacilityAgreement = Facility["agreement"];
 export type FacilityType = Facility["type"];
 

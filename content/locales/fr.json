@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "HEALIX MEDICAL",
-    "defaultTitle": "HEALIX MEDICAL – Coordination de patients internationaux en Turquie",
-    "defaultDescription": "HEALIX MEDICAL coordonne le parcours des patients internationaux à la recherche de services médicaux en Turquie. Les décisions médicales relèvent d’hôpitaux et de médecins agréés.",
+    "defaultTitle": "Soins à Istanbul et en Turquie | Coordination HEALIX",
+    "defaultDescription": "Coordination de soins à Istanbul et en Turquie pour greffe rénale et hépatique, cardiologie, oncologie, orthopédie, neurochirurgie et Parkinson, avec 33 établissements de santé conventionnés en Turquie.",
     "ogImageAlt": "Un coordinateur de soins s’entretenant avec un patient adulte dans un salon de consultation calme"
   },
   "a11y": {
@@ -29,6 +29,7 @@
   },
   "common": {
     "ctaPrimary": "Faire une demande",
+    "ctaWhatsapp": "Écrire sur WhatsApp",
     "ctaSecondary": "Découvrir le parcours",
     "learnMore": "En savoir plus",
     "allServices": "Voir tous les services",
@@ -545,8 +546,8 @@
     "contactPage": "Page de contact"
   },
   "servicesPage": {
-    "metaTitle": "Services – Coordination médicale en Turquie",
-    "metaDescription": "Découvrez les douze domaines dans lesquels HEALIX MEDICAL coordonne les demandes de patients internationaux en Turquie, dont la transplantation hépatique et rénale.",
+    "metaTitle": "Soins en Turquie | Greffes, cœur, cancer et orthopédie",
+    "metaDescription": "Découvrez la coordination en Turquie pour greffe hépatique et rénale, cardiologie, oncologie, orthopédie, neurochirurgie, Parkinson, urologie, endocrinologie et rééducation.",
     "title": "Services",
     "lead": "Les domaines ci-dessous reprennent ceux de la brochure HEALIX MEDICAL. Pour chacun, nous coordonnons la communication avec les prestataires médicaux ; l’équipe médicale prend toutes les décisions cliniques.",
     "descriptionTitle": "À propos de ce service",
@@ -561,8 +562,8 @@
     "ctaText": "Envoyez une courte demande. Merci de ne joindre ni rapport médical ni diagnostic."
   },
   "guidesPage": {
-    "metaTitle": "Guides – Droit de la transplantation et règles du don en Turquie",
-    "metaDescription": "Des guides en langage clair sur le droit turc de la transplantation pour les patients étrangers : règles du donneur vivant, commission d'éthique et documents à préparer.",
+    "metaTitle": "Guides de soins en Turquie | Pays, spécialités et droit de la greffe",
+    "metaDescription": "Guides de soins en Turquie par pays et spécialité : visas et documents, greffe rénale et hépatique, cœur, cancer, orthopédie, neurochirurgie, Parkinson et règles du don.",
     "title": "Guides pour les patients et leurs familles",
     "lead": "Des informations générales et claires sur le cadre juridique qui régit la transplantation d'organes en Turquie, rédigées pour les patients internationaux et leurs familles. Ces guides expliquent les règles en vigueur ; le centre de transplantation et les autorités compétentes les appliquent à chaque cas.",
     "backLabel": "Tous les guides",
@@ -583,8 +584,8 @@
     }
   },
   "contact": {
-    "metaTitle": "Contacter HEALIX MEDICAL – Faire une demande",
-    "metaDescription": "Envoyez à HEALIX MEDICAL une courte demande, respectueuse de votre vie privée. Aucun dossier médical n’est demandé via le site.",
+    "metaTitle": "Contacter HEALIX sur WhatsApp | Soins à Istanbul et en Turquie",
+    "metaDescription": "Commencez votre demande de soins à Istanbul et en Turquie sur WhatsApp ou par le formulaire. N’envoyez pas de rapports médicaux via le site.",
     "title": "Faire une demande",
     "lead": "Indiquez quelques coordonnées et le service qui vous intéresse. Un coordinateur vous contactera par le moyen de votre choix.",
     "beforeTitle": "Avant d’envoyer",
@@ -626,9 +627,20 @@
         "contactMethod": "Veuillez choisir un moyen de contact.",
         "contactValue": "Veuillez saisir des coordonnées valides pour le moyen choisi.",
         "service": "Veuillez choisir un service ou « Question générale ».",
-        "consent": "Veuillez confirmer votre consentement à être contacté."
+        "consent": "Veuillez confirmer votre consentement à être contacté.",
+        "countryCode": "Veuillez saisir un indicatif pays comme +962.",
+        "bestContactTime": "Veuillez choisir le meilleur moment de contact."
       },
-      "errorSummary": "Veuillez corriger les champs signalés."
+      "errorSummary": "Veuillez corriger les champs signalés.",
+      "countryCode": "Indicatif pays WhatsApp ou téléphone",
+      "countryCodeHint": "Exemple : +962, +971 ou +965",
+      "bestContactTime": "Meilleur moment pour vous contacter",
+      "contactTimes": {
+        "morning": "Le matin dans mon pays",
+        "afternoon": "L’après-midi dans mon pays",
+        "evening": "Le soir dans mon pays",
+        "any": "Tout moment adapté"
+      }
     }
   },
   "legal": {
@@ -793,8 +805,8 @@
     "back": "Retour à l’accueil"
   },
   "facilitiesPage": {
-    "metaTitle": "Établissements conventionnés – HEALIX MEDICAL",
-    "metaDescription": "Découvrez les 33 établissements de santé conventionnés en Turquie dans le cadre des accords Medical Park, Liv Hospital et centres universitaires.",
+    "metaTitle": "Hôpitaux à Istanbul et en Turquie | 33 établissements conventionnés",
+    "metaDescription": "Découvrez 33 établissements de santé conventionnés en Turquie, dont des hôpitaux à Istanbul, Ankara, Bursa, Antalya et Izmir, avec une communication coordonnée par HEALIX.",
     "eyebrow": "Réseau conventionné",
     "title": "33 établissements de santé conventionnés en Turquie",
     "lead": "HEALIX MEDICAL coordonne la communication avec 33 établissements désignés dans le cadre de deux accords couvrant Medical Park, Liv Hospital, des hôpitaux universitaires et un centre dentaire. Toute décision médicale appartient aux équipes agréées.",
