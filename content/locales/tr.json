@@ -37,7 +37,8 @@
     "readPrivacy": "Gizlilik politikası",
     "coordinationNotice": "HEALIX MEDICAL, hasta yolculuğunu ve iletişimi koordine eder. Tanı, uygunluk, tedavi kararı ve tıbbi uygulama lisanslı hastane ve sağlık ekibinin sorumluluğundadır.",
     "featured": "Öne Çıkan Branş",
-    "step": "Adım"
+    "step": "Adım",
+    "whatsappPrefillGuide": "Merhaba HEALIX, \"{topic}\" rehberinizi okudum ve Türkiye’de tedavi koordinasyonu hakkında bilgi almak istiyorum."
   },
   "home": {
     "hero": {

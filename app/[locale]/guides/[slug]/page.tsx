@@ -18,6 +18,7 @@ import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { GuideIcon } from "@/components/guides/GuideIcon";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
 import { BdiText } from "@/components/ui/BdiText";
+import { siteConfig } from "@/lib/config/site";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -167,13 +168,17 @@ export default async function GuideDetailPage({ params }: Props) {
               <time dateTime={content.updated}>{updatedLabel}</time>
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
-              <Link
-                href={pagePath(locale as Locale, "contact")}
+              <a
+                href={`${siteConfig.contact.whatsapp}?text=${encodeURIComponent(
+                  dict.common.whatsappPrefillGuide.replace("{topic}", content.name)
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-primary min-h-12 px-6 py-3 text-sm"
               >
-                <span>{content.cta}</span>
+                <span>{dict.common.ctaWhatsapp}</span>
                 <ArrowRight className="flip-rtl h-4 w-4" aria-hidden="true" />
-              </Link>
+              </a>
               <Link
                 href={pagePath(locale as Locale, "services")}
                 className="btn-ghost min-h-12 px-5 py-3 text-sm"
@@ -193,7 +198,7 @@ export default async function GuideDetailPage({ params }: Props) {
             <div className="text-xs leading-relaxed text-navy">
               <p className="font-bold">{dict.servicesPage.noticeTitle}</p>
               <p className="mt-1 text-slate-strong">
-                {dict.servicesPage.notice} ({dict.legal.reviewNotice})
+                {dict.servicesPage.notice}
               </p>
             </div>
           </div>
@@ -350,13 +355,17 @@ export default async function GuideDetailPage({ params }: Props) {
               </p>
             </div>
             <div className="mt-6 shrink-0 lg:mt-0">
-              <Link
-                href={pagePath(locale as Locale, "contact")}
+              <a
+                href={`${siteConfig.contact.whatsapp}?text=${encodeURIComponent(
+                  dict.common.whatsappPrefillGuide.replace("{topic}", content.name)
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-primary min-h-12 px-6 py-3 text-sm"
               >
-                <span>{content.cta}</span>
+                <span>{dict.common.ctaWhatsapp}</span>
                 <ArrowRight className="flip-rtl h-4 w-4" aria-hidden="true" />
-              </Link>
+              </a>
             </div>
           </div>
 

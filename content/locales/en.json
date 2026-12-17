@@ -37,7 +37,8 @@
     "readPrivacy": "Privacy policy",
     "coordinationNotice": "HEALIX MEDICAL coordinates communication and the patient journey. Diagnosis, eligibility, treatment decisions and medical care are the responsibility of the licensed hospital and medical team.",
     "featured": "Key Specialty",
-    "step": "Step"
+    "step": "Step",
+    "whatsappPrefillGuide": "Hello HEALIX, I read your guide \"{topic}\" and I would like to ask about treatment coordination in Türkiye."
   },
   "home": {
     "hero": {

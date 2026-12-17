@@ -34,7 +34,6 @@ export default async function PrivacyPage({ params }: Props) {
             <h1 className="text-4xl font-semibold leading-[1.12] text-navy sm:text-5xl">
               {page.title}
             </h1>
-            <p className="mt-3 text-xs text-slate-strong">{dict.legal.reviewNotice}</p>
           </div>
         </div>
       </section>

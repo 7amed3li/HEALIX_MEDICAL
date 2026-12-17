@@ -27,7 +27,6 @@ const nextConfig: NextConfig = {
     globalNotFound: true,
   },
   poweredByHeader: false,
-  skipTrailingSlashRedirect: true,
   async redirects() {
     const locales = ["en", "tr", "ar", "fr", "ru"] as const;
     const redirects: { source: string; destination: string; permanent: true }[] = [];

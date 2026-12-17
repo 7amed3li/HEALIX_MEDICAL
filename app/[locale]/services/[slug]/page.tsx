@@ -191,7 +191,7 @@ export default async function ServiceDetailPage({ params }: Props) {
               <div className="text-xs leading-relaxed text-navy">
                 <p className="font-bold">{dict.servicesPage.noticeTitle}</p>
                 <p className="mt-1 text-slate-strong">
-                  {dict.servicesPage.notice} ({dict.legal.reviewNotice})
+                  {dict.servicesPage.notice}
                 </p>
               </div>
             </div>

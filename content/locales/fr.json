@@ -37,7 +37,8 @@
     "readPrivacy": "Politique de confidentialité",
     "coordinationNotice": "HEALIX MEDICAL coordonne la communication et le parcours du patient. Le diagnostic, l’éligibilité, les décisions thérapeutiques et les soins médicaux relèvent de la responsabilité de l’hôpital et de l’équipe médicale agréés.",
     "featured": "Spécialité phare",
-    "step": "Étape"
+    "step": "Étape",
+    "whatsappPrefillGuide": "Bonjour HEALIX, j’ai lu votre guide « {topic} » et je souhaite me renseigner sur la coordination de soins en Türkiye."
   },
   "home": {
     "hero": {
