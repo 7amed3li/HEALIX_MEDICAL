@@ -885,6 +885,14 @@
       {
         "q": "I have irritable bowel syndrome. Will travelling to Turkey change the treatment?",
         "a": "Irritable bowel syndrome is diagnosed after excluding organic causes according to symptoms and alarm signs, and its treatment is usually a dietary and medication plan with long follow-up near your home. A specialist opinion may help if the picture is mixed with weight loss, blood or anaemia, and then previous endoscopies and tests are sent before any travel decision."
+      },
+      {
+        "q": "Should I stop blood thinners, diabetes medication or acidity medication before gastroscopy or colonoscopy?",
+        "a": "Do not stop them on your own. Send each medicine name, dose and reason for taking it. The gastroenterologist and your treating doctor will decide what continues or changes according to the procedure, bleeding risk and sedation. The facility written instructions are the reference before travel."
+      },
+      {
+        "q": "After H. pylori treatment, is losing the heartburn enough to prove the infection is gone?",
+        "a": "No. The American College of Gastroenterology guideline from 2024 recommends a test of cure for every treated patient, using a urea breath test, stool antigen test or biopsy when needed, at least four weeks after treatment ends. Ask your doctor when acidity medication should be paused before testing, and do not stop it on your own."
       }
     ],
     "cta": "Enquire about coordination for this service",
@@ -914,7 +922,9 @@
           "Recent blood, iron, liver and pancreas function tests if available",
           "Stomach bacteria tests, their previous treatments and eradication confirmation if performed",
           "Abdominal imaging, MRI or ultrasound and image discs if they exist",
-          "A complete medication list, especially blood thinners and acidity and diabetes medication"
+          "A complete medication list, especially blood thinners and acidity and diabetes medication",
+          "Drug or sedation allergies, heart, lung, diabetes and kidney conditions, and any implanted device or pregnancy",
+          "The dose and timing of every medicine and supplement, including aspirin, anti-inflammatory drugs, iron and acidity medication, without stopping anything on your own"
         ]
       },
       {
@@ -930,7 +940,15 @@
           "A local follow-up appointment to review results and adjust treatment when needed"
         ]
       }
-    ]
+    ],
+    "sources": [
+      "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), Upper GI Endoscopy, published 3 October 2025: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy",
+      "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), Colonoscopy, published 29 May 2026: https://www.niddk.nih.gov/health-information/diagnostic-tests/colonoscopy",
+      "Veitch AM et al., Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology (BSG) and European Society of Gastrointestinal Endoscopy (ESGE) guideline update, Gut, 2021: https://gut.bmj.com/content/70/9/1611.full.txt",
+      "Chey WD et al., ACG Clinical Guideline: Treatment of Helicobacter pylori Infection, The American Journal of Gastroenterology, September 2024, DOI 10.14309/ajg.0000000000002968"
+    ],
+    "sourcesVerified": "Sources checked on 18 December 2026.",
+    "whatsappPrefill": "Hello HEALIX, I read your gastroenterology page and would like to ask about coordination in Türkiye."
   },
   "oncology": {
     "name": "Oncology",

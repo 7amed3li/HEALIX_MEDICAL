@@ -885,6 +885,14 @@
       {
         "q": "Je suis en Égypte et j'ai un côlon irritable : le voyage en Turquie changera-t-il le traitement ?",
         "a": "Le côlon irritable se diagnostique après l'exclusion de causes organiques selon les symptômes et les signes d'alerte, et son traitement est habituellement un plan alimentaire et médicamenteux et un suivi long près de chez vous. Un avis spécialisé peut être utile si le tableau se mêle à une perte de poids, du sang ou une anémie, et dans ce cas les endoscopies et analyses antérieures s'envoient avant toute décision de voyage."
+      },
+      {
+        "q": "Dois-je arrêter les anticoagulants, le traitement du diabète ou de l'acidité avant une gastroscopie ou une coloscopie ?",
+        "a": "Ne les arrêtez pas de vous-même. Envoyez le nom, la dose et la raison de chaque traitement. Le gastroentérologue et votre médecin traitant décideront de ce qui continue ou change selon le geste, le risque de saignement et la sédation. Les instructions écrites de l'établissement font référence avant le voyage."
+      },
+      {
+        "q": "Après un traitement contre H. pylori, la disparition des brûlures suffit-elle à prouver la guérison ?",
+        "a": "Non. La recommandation 2024 de l'American College of Gastroenterology prévoit un test de contrôle pour chaque patient traité, par test respiratoire à l'urée, antigène fécal ou biopsie si nécessaire, au moins quatre semaines après la fin du traitement. Demandez à votre médecin quand suspendre le traitement de l'acidité avant le test, sans l'arrêter de vous-même."
       }
     ],
     "cta": "Demander une coordination pour ce service",
@@ -914,7 +922,9 @@
           "Les analyses récentes de sang, de fer et de fonction du foie et du pancréas si elles existent",
           "Les tests de la bactérie de l'estomac, ses traitements antérieurs et la confirmation de son éradication si elle a été faite",
           "L'imagerie de l'abdomen, l'IRM ou l'échographie et les disques d'images s'ils existent",
-          "La liste complète des médicaments, en particulier les anticoagulants et ceux de l'acidité et du diabète"
+          "La liste complète des médicaments, en particulier les anticoagulants et ceux de l'acidité et du diabète",
+          "Allergies aux médicaments ou à la sédation, maladies du cœur, des poumons, diabète et reins, dispositif implanté ou grossesse le cas échéant",
+          "Dose et horaire de chaque médicament et complément, y compris aspirine, anti-inflammatoires, fer et traitement de l'acidité, sans rien arrêter de vous-même"
         ]
       },
       {
@@ -930,7 +940,15 @@
           "Une date de suivi local pour examiner les résultats et ajuster le traitement si nécessaire"
         ]
       }
-    ]
+    ],
+    "sources": [
+      "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), Upper GI Endoscopy, published 3 October 2025: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy",
+      "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), Colonoscopy, published 29 May 2026: https://www.niddk.nih.gov/health-information/diagnostic-tests/colonoscopy",
+      "Veitch AM et al., Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology (BSG) and European Society of Gastrointestinal Endoscopy (ESGE) guideline update, Gut, 2021: https://gut.bmj.com/content/70/9/1611.full.txt",
+      "Chey WD et al., ACG Clinical Guideline: Treatment of Helicobacter pylori Infection, The American Journal of Gastroenterology, September 2024, DOI 10.14309/ajg.0000000000002968"
+    ],
+    "sourcesVerified": "Sources vérifiées le 18 décembre 2026.",
+    "whatsappPrefill": "Bonjour HEALIX, j'ai lu votre page de gastroentérologie et je souhaite me renseigner sur la coordination en Türkiye."
   },
   "oncology": {
     "name": "Oncologie",

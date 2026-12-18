@@ -17,6 +17,7 @@ import { serviceImage } from "@/lib/service-images";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
 import { BdiText } from "@/components/ui/BdiText";
+import { siteConfig, isValidWhatsAppUrl } from "@/lib/config/site";
 import { TactileButton } from "@/components/ui/TactileButton";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -87,6 +88,18 @@ export default async function ServiceDetailPage({ params }: Props) {
           bullets: string[];
         }[])
       : [];
+  /** Optional evidence block and WhatsApp prefill, present only on
+      service pages whose content carries named, dated sources. */
+  const sources =
+    "sources" in content ? (content.sources as string[]) : [];
+  const sourcesVerified =
+    "sourcesVerified" in content ? (content.sourcesVerified as string) : "";
+  const whatsappPrefill =
+    "whatsappPrefill" in content ? (content.whatsappPrefill as string) : "";
+  const whatsappHref =
+    whatsappPrefill && isValidWhatsAppUrl(siteConfig.contact.whatsapp)
+      ? `${siteConfig.contact.whatsapp}?text=${encodeURIComponent(whatsappPrefill)}`
+      : null;
   const jsonLd = [
     ...serviceJsonLd({
       locale,
@@ -141,9 +154,20 @@ export default async function ServiceDetailPage({ params }: Props) {
                 <BdiText text={content.intro} />
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3.5">
+                {whatsappHref && (
+                  <a
+                    href={whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-primary min-h-12 px-6 py-3 text-sm"
+                  >
+                    <span>{dict.common.ctaWhatsapp}</span>
+                    <ArrowRight className="flip-rtl h-4 w-4" aria-hidden="true" />
+                  </a>
+                )}
                 <TactileButton
                   href={pagePath(locale as Locale, "contact")}
-                  variant="primary"
+                  variant={whatsappHref ? "secondary" : "primary"}
                   className="min-h-12 px-6 py-3 text-sm"
                 >
                   <span>{content.cta}</span>
@@ -327,6 +351,22 @@ export default async function ServiceDetailPage({ params }: Props) {
               <FaqAccordion items={content.faqs} defaultOpenIndex={0} />
             </div>
           </div>
+
+          {sources.length > 0 && (
+            <div className="rounded-[1.5rem] border border-line-soft bg-mist-soft p-6">
+              <h2 className="text-sm font-bold text-navy">{dict.guidesPage.sourcesTitle}</h2>
+              <ul className="mt-3 space-y-1.5 text-xs leading-relaxed text-slate-strong">
+                {sources.map((source) => (
+                  <li key={source}>
+                    <BdiText text={source} />
+                  </li>
+                ))}
+              </ul>
+              {sourcesVerified && (
+                <p className="mt-4 text-xs text-slate">{sourcesVerified}</p>
+              )}
+            </div>
+          )}
 
           {/* 4b. Contact form — the same form as /contact, with this service preselected */}
           <div className="grid items-start gap-8 border-t border-line-soft pt-14 lg:grid-cols-12">

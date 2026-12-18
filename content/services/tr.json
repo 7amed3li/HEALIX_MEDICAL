@@ -885,6 +885,14 @@
       {
         "a": "Huzursuz bağırsak, belirtilere ve alarm işaretlerine göre organik nedenler dışlandıktan sonra teşhis edilir; tedavisi genellikle beslenme ve ilaç planı ile evinize yakın uzun takiptir. Tablo kilo kaybı, kan veya kansızlıkla karışırsa uzman görüşü yararlı olabilir; o durumda seyahat kararından önce önceki endoskopiler ve tahliller gönderilir.",
         "q": "Yakınımda huzursuz bağırsak var, Türkiye'ye seyahat tedavide fark yaratır mı?"
+      },
+      {
+        "q": "Gastroskopi veya kolonoskopi öncesi kan sulandırıcıları, diyabet ve mide asidi ilaçlarını bırakmalı mıyım?",
+        "a": "Kendi kendinize bırakmayın. Her ilacın adını, dozunu ve kullanım nedenini gönderin. Gastroenterolog ve sizi takip eden doktor, işlem türüne, kanama riskine ve sedasyona göre neyin süreceğine veya değişeceğine karar verir. Seyahat öncesi başvuru, kurumun yazılı talimatlarıdır."
+      },
+      {
+        "q": "H. pylori tedavisinden sonra yanmanın geçmesi enfeksiyonun bittiğini gösterir mi?",
+        "a": "Hayır. Amerikan Gastroenteroloji Kolejinin 2024 kılavuzu, tedavi edilen her hastada tedavinin bitiminden en az dört hafta sonra üre nefes testi, dışkı antijeni veya gerekirse biyopsi ile iyileşmenin doğrulanmasını önerir. Test öncesi mide asidi ilacının ne zaman bırakılacağını doktorunuza sorun, kendi kendinize bırakmayın."
       }
     ],
     "cta": "Bu hizmet için koordinasyon talep edin",
@@ -914,7 +922,9 @@
           "Varsa güncel kan, demir, karaciğer ve pankreas fonksiyon tahlilleri",
           "Mide bakterisi testleri, önceki tedavileri ve yapılmışsa yok edilmesinin teyidi",
           "Varsa karın görüntülemesi, MR veya ultrason ile görüntü diskleri",
-          "Özellikle kan sulandırıcılar, mide asidi ve diyabet ilaçları olmak üzere eksiksiz ilaç listesi"
+          "Özellikle kan sulandırıcılar, mide asidi ve diyabet ilaçları olmak üzere eksiksiz ilaç listesi",
+          "İlaç veya sedasyon alerjileri, kalp, akciğer, diyabet ve böbrek hastalıkları, varsa vücut içi cihaz veya gebelik",
+          "Aspirin, iltihap gidericiler, demir ve mide asidi ilaçları dahil tüm ilaç ve takviyelerin dozu ve saati; hiçbirini kendi kendinize bırakmayın"
         ]
       },
       {
@@ -930,7 +940,15 @@
           "Sonuçları incelemek ve gerektiğinde tedaviyi değiştirmek için yerel takip tarihi"
         ]
       }
-    ]
+    ],
+    "sources": [
+      "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), Upper GI Endoscopy, published 3 October 2025: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy",
+      "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), Colonoscopy, published 29 May 2026: https://www.niddk.nih.gov/health-information/diagnostic-tests/colonoscopy",
+      "Veitch AM et al., Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology (BSG) and European Society of Gastrointestinal Endoscopy (ESGE) guideline update, Gut, 2021: https://gut.bmj.com/content/70/9/1611.full.txt",
+      "Chey WD et al., ACG Clinical Guideline: Treatment of Helicobacter pylori Infection, The American Journal of Gastroenterology, September 2024, DOI 10.14309/ajg.0000000000002968"
+    ],
+    "sourcesVerified": "Kaynaklar 18 Aralık 2026 tarihinde kontrol edildi.",
+    "whatsappPrefill": "Merhaba HEALIX, gastroenteroloji sayfanızı okudum ve Türkiye'de koordinasyon hakkında bilgi almak istiyorum."
   },
   "oncology": {
     "name": "Onkoloji",
