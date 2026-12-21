@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowRight, Compass, Globe2, Languages, MessageCircle, Shield, Stethoscope } from "lucide-react";
 import Link from "next/link";
-import { isValidWhatsAppUrl, siteConfig } from "@/lib/config/site";
+import { isValidWhatsAppUrl, siteConfig, whatsappHref } from "@/lib/config/site";
 import { getDir, type Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
 import { pagePath } from "@/lib/i18n/routes";
@@ -86,7 +86,7 @@ export function Hero({ locale, dict }: Props) {
           <div className="anim-hero-4 mt-6 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
             {isValidWhatsAppUrl(siteConfig.contact.whatsapp) ? (
               <a
-                href={siteConfig.contact.whatsapp}
+                href={whatsappHref(locale) ?? siteConfig.contact.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-7 py-3 text-base font-semibold text-white shadow-[0_12px_30px_-6px_rgba(37,211,102,0.5)] transition-colors hover:bg-[#1fb857] sm:w-auto"

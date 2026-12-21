@@ -9,15 +9,15 @@
 1. Liver Transplantation — https://www.healixistanbul.com.tr/en/services/liver-transplantation
 2. Kidney Transplantation — https://www.healixistanbul.com.tr/en/services/kidney-transplantation
 3. Parkinson's Disease — https://www.healixistanbul.com.tr/en/services/parkinsons-disease
-4. Brain & Spine Surgery — https://www.healixistanbul.com.tr/en/services/brain-and-spine-surgery
-5. Oncology — https://www.healixistanbul.com.tr/en/services/oncology
-6. Urology — https://www.healixistanbul.com.tr/en/services/urology
-7. General Surgery — https://www.healixistanbul.com.tr/en/services/general-surgery
-8. Orthopedics & Traumatology — https://www.healixistanbul.com.tr/en/services/orthopedics-and-traumatology
-9. Plastic & Reconstructive Surgery — https://www.healixistanbul.com.tr/en/services/plastic-and-reconstructive-surgery
-10. Gastroenterology — https://www.healixistanbul.com.tr/en/services/gastroenterology
-11. Ear, Nose & Throat (ENT) — https://www.healixistanbul.com.tr/en/services/ear-nose-and-throat
-12. Physical Medicine & Rehabilitation — https://www.healixistanbul.com.tr/en/services/physical-medicine-and-rehabilitation
+4. Orthopedic Surgery — https://www.healixistanbul.com.tr/en/services/orthopedic-surgery
+5. Neurosurgery — https://www.healixistanbul.com.tr/en/services/neurosurgery
+6. Urology and Prostate Care — https://www.healixistanbul.com.tr/en/services/urology-prostate-care
+7. Endocrinology — https://www.healixistanbul.com.tr/en/services/endocrinology
+8. Gastroenterology — https://www.healixistanbul.com.tr/en/services/gastroenterology
+9. Oncology — https://www.healixistanbul.com.tr/en/services/oncology
+10. Cardiology — https://www.healixistanbul.com.tr/en/services/cardiology
+11. Rehabilitation and Physiotherapy — https://www.healixistanbul.com.tr/en/services/rehabilitation-physiotherapy
+12. Hematology — https://www.healixistanbul.com.tr/en/services/hematology
 
 ## 2. Contracted Healthcare Facilities (33 Named Facilities)
 

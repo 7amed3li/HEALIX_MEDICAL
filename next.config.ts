@@ -49,6 +49,12 @@ const nextConfig: NextConfig = {
       // Legacy section names that reached Google Search Console. Each rule
       // goes straight to the current canonical page, with no redirect chain.
       add(`${prefix}/treatments`, `/${target}/services`);
+      add("/hakkimizda", "/tr/about");
+      add("/iletisim", "/tr/contact");
+      add("/tedaviler", "/tr/services");
+      add("/tr/hakkimizda", "/tr/about");
+      add("/tr/iletisim", "/tr/contact");
+      add("/tr/tedaviler", "/tr/services");
       add(`${prefix}/treatments/istanbul-hospitals`, `/${target}/facilities`);
       add(`${prefix}/hospitals`, `/${target}/facilities`);
       add(`${prefix}/hospitals/liv-hospital-istanbul`, `/${target}/facilities/liv-ulus`);

@@ -6,7 +6,7 @@ import { isLocale, type Locale } from "@/lib/i18n/config";
 import { getDictionary, getGuideDictionary, getServiceDictionary } from "@/lib/i18n/dictionaries";
 import { buildMetadata, samePathForAllLocales } from "@/lib/seo/metadata";
 import { guidePath, pagePath, servicePath } from "@/lib/i18n/routes";
-import { formatPhoneDisplay, siteConfig } from "@/lib/config/site";
+import { formatPhoneDisplay, siteConfig, whatsappHref } from "@/lib/config/site";
 import { ContactCta } from "@/components/home/ContactCta";
 import type { GuideId } from "@/content/guides";
 
@@ -68,7 +68,7 @@ export default async function LinksPage({ params }: Props) {
   const guides = await getGuideDictionary(loc);
   const services = await getServiceDictionary(loc);
 
-  const wa = siteConfig.contact.whatsapp;
+  const wa = whatsappHref(loc);
   const waLink = (message: string) => `${wa}?text=${encodeURIComponent(message)}`;
   const countries = [
     { label: t.tunisia, message: t.whatsappMessages.tunisia },

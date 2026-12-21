@@ -115,3 +115,19 @@ export function formatPhoneDisplay(phone: string): string {
   const m = phone.match(/^\+90(\d{3})(\d{3})(\d{2})(\d{2})$/);
   return m ? `+90 ${m[1]} ${m[2]} ${m[3]} ${m[4]}` : phone;
 }
+
+const WHATSAPP_PREFILL: Record<string, string> = {
+  ar: "مرحبًا HEALIX MEDICAL، أستفسر عن تنسيق العلاج في تركيا. بلدي: ... لغتي المفضلة: العربية. الخدمة التي أسأل عنها: ...",
+  en: "Hello HEALIX MEDICAL, I am asking about treatment coordination in Türkiye. My country: ... Preferred language: English. Service I am asking about: ...",
+  fr: "Bonjour HEALIX MEDICAL, je me renseigne sur la coordination de soins en Türkiye. Mon pays : ... Langue préférée : français. Service concerné : ...",
+  ru: "Здравствуйте, HEALIX MEDICAL. Интересуюсь координацией лечения в Турции. Моя страна: ... Предпочтительный язык: русский. Интересующее направление: ...",
+  tr: "Merhaba HEALIX MEDICAL, Türkiye'de tedavi koordinasyonu hakkında bilgi almak istiyorum. Ülkem: ... Tercih ettiğim dil: Türkçe. Sorduğum hizmet: ...",
+};
+
+/** WhatsApp link with a first-message template in the page language. */
+export function whatsappHref(locale: string): string | null {
+  const base = siteConfig.contact.whatsapp;
+  if (!isValidWhatsAppUrl(base)) return null;
+  const text = WHATSAPP_PREFILL[locale] ?? WHATSAPP_PREFILL.en;
+  return `${base}?text=${encodeURIComponent(text)}`;
+}

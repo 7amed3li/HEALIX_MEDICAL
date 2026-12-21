@@ -506,15 +506,19 @@
       },
       {
         "q": "Türkiye'de tedavi maliyeti ne kadar, ameliyat ne kadara mal olur?",
-        "a": "Her vakaya uyan tek bir rakam yoktur ve sitede fiyat yayımlamayız. Maliyet raporlarınız incelendikten sonra belirlenir: kesin tanı, işlemin türü, hastane ve yoğun bakım günleri, ameliyat öncesi tetkikler, ilaçlar, konaklama ve refakatçi. Güncel raporlarınızı, tahlillerinizi ve görüntülerinizi gönderin; vakanız kuruluşta incelenir ve seyahat kararından önce yazılı bir tedavi planı size ulaşır. Her teklifin kuruluşun adını, işlemi, neleri kapsayıp neleri kapsamadığını, kapsanan kalış süresini ve komplikasyon politikasını belirtmesini isteyin. Raporlarınızı görmeden nihai rakam veren her teklif eksiktir, kapsam dışı kalemleri sorun."
+        "a": "Her vakaya uyan tek bir rakam yoktur ve sitede fiyat yayımlamayız. Maliyet raporlarınız incelendikten sonra belirlenir: kesin tanı, işlemin türü, hastane ve yoğun bakım günleri, ameliyat öncesi tetkikler, ilaçlar, konaklama ve refakatçi. Önce raporlar olmadan ilk başvurunuzu gönderin; yanıt sonrası güncel raporlar, tahliller ve görüntüler, kuruluşun incelemesi için onayınızla ayrı ve güvenli bir kanal üzerinden paylaşılır; yazılı teklif veya plan, kuruluşun değerlendirmesinden sonra kuruluşça verilir, öncesinde söz verilmez. Her teklifin kuruluşun adını, işlemi, neleri kapsayıp neleri kapsamadığını, kapsanan kalış süresini ve komplikasyon politikasını belirtmesini isteyin. Raporlarınızı görmeden nihai rakam veren her teklif eksiktir, kapsam dışı kalemleri sorun."
       },
       {
-        "q": "Yakınım Irak, Suudi Arabistan, Mısır veya Mağrip ülkelerinden birinden geliyor, nereden başlamalıyız?",
+        "q": "Hangi ülke rehberiyle başlamalıyım?",
         "a": "Rehberler bölümündeki ülke rehberiyle başlayın: Iraklı hasta rehberi, Suudi ve Körfez hastası rehberi, Mısırlı hasta rehberi ile Libya, Cezayir, Fas ve Tunus rehberleri. Her rehber yaşa göre vizeyi, verici varsa akrabalık belgelerini, seyahatten önce gönderilecek raporları ve reklam rakamları olmadan maliyet etkenlerini açıklar. Okuduktan sonra ilk başvurunuzu raporlar olmadan site formu üzerinden gönderin; tıbbi dosyalar daha sonra onayınızla ayrı ve güvenli bir kanal üzerinden paylaşılır."
       },
       {
         "q": "Refakatçi hastayla Türkiye'de ne kadar kalır?",
         "a": "Refakatçinin kalış süresi, değerlendirme sonrası tıbbi ekibin belirlediği tedavi planına bağlıdır; herkese uyan sabit bir rakam değildir. Bazı planlar bütün kalış boyunca refakatçi gerektirir, bazıları belirli günlerde. Seyahatten önce kuruluşa hasta ve refakatçi için beklenen kalış süresini ve refakatçinin hastaneye yakın kalma olanağını sorun; refakatçinin vizesini ülke rehberinizin açıkladığı gibi yaşına ve ülkesine göre planlayın."
+      },
+      {
+        "q": "Siteyi bir yakınımla paylaşabilir veya birini yönlendirebilir miyim?",
+        "a": "Site bağlantısını veya ülke rehberinizi ihtiyacı olan herkesle paylaşabilirsiniz. Yayımlamak için hasta hikâyesi istemeyiz ve yönlendirme karşılığında bir şey sunmayız; her vaka lisanslı kuruluşça ayrı değerlendirilir."
       }
     ]
   },
@@ -641,7 +645,9 @@
         "afternoon": "Ülkemde öğleden sonra",
         "evening": "Ülkemde akşam",
         "any": "Uygun olan her zaman"
-      }
+      },
+      "message": "Kısa organizasyon sorusu (isteğe bağlı)",
+      "messageHint": "Yalnızca organizasyon sorunuzu yazın; tanı, rapor veya tıbbi ayrıntı eklemeyin."
     }
   },
   "legal": {
@@ -661,7 +667,7 @@
         {
           "h": "Web sitesi üzerinden toplanan veriler",
           "p": [
-            "İletişim formu yalnızca şu bilgileri toplar: adınız, ülkeniz, tercih ettiğiniz dil, tercih ettiğiniz iletişim yöntemi ve iletişim bilginiz, sormak istediğiniz hizmet alanı ve iletişim onayınız.",
+            "İletişim formu yalnızca şu bilgileri toplar: adınız, ülkeniz, tercih ettiğiniz dil, tercih ettiğiniz iletişim yöntemi ve iletişim bilginiz, sormak istediğiniz hizmet alanı, WhatsApp veya telefon seçerseniz ülke kodunuz, size ulaşmak için en uygun zaman, tıbbi ayrıntı içermeyen isteğe bağlı kısa organizasyon sorusu ve iletişim onayınız.",
             "Form; tanı, tıbbi rapor, görüntüleme veya tıbbi geçmiş istemez ve dosya yüklemeye izin vermez. Lütfen forma bu tür bilgiler eklemeyin."
           ]
         },

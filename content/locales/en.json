@@ -506,15 +506,19 @@
       },
       {
         "q": "How much does treatment in Turkey cost? What does the operation cost?",
-        "a": "There is no single figure that suits every case, and we do not publish prices on the website. The cost is set after your reports are studied: the precise diagnosis, the type of procedure, hospital and intensive care days, tests before the procedure, medication, accommodation and companion. Send your recent reports, lab results and imaging, your case is studied at the facility, and a written treatment plan reaches you before you decide to travel. Ask any estimate to state the facility's name, the procedure, what it includes and excludes, the stay period included and the complications policy. Any offer of a final figure before your reports are seen is an incomplete offer, so ask about the excluded items."
+        "a": "There is no single figure that suits every case, and we do not publish prices on the website. The cost is set after your reports are studied: the precise diagnosis, the type of procedure, hospital and intensive care days, tests before the procedure, medication, accommodation and companion. Start with a first enquiry without reports; after the reply, recent reports, lab results and imaging are shared through a separate secure channel with your consent for the facility to study, and any written offer or plan is issued by the facility after its evaluation, with no promise of one before that. Ask any estimate to state the facility's name, the procedure, what it includes and excludes, the stay period included and the complications policy. Any offer of a final figure before your reports are seen is an incomplete offer, so ask about the excluded items."
       },
       {
-        "q": "I am from Iraq, Saudi Arabia, Egypt or the Maghreb. Where do I start?",
+        "q": "Which country guide should I start with?",
         "a": "Start with your country's guide in the guides section: the Iraqi patient guide, the Saudi and Gulf patient guide, the Egyptian patient guide, and the Libya, Algeria, Morocco and Tunisia guides. Each guide explains the visa by age, kinship documents if a donor is with you, what reports to send before travel, and cost factors with no advertising figures. After reading it, send your first enquiry without reports through the website form, and medical files are shared later through a separate secure channel with your consent."
       },
       {
         "q": "How long does the companion stay with the patient in Turkey?",
         "a": "The companion's length of stay is tied to the treatment plan the medical team sets after assessment, not to a fixed figure that suits everyone. Some plans need a companion throughout the stay, and some need one on specific days. Ask the facility before travelling about the expected stay period for patient and companion and about the companion staying near the hospital, and plan the companion's visa by age and country as your country's guide explains."
+      },
+      {
+        "q": "Can I share this with a relative or refer someone?",
+        "a": "You can share the website or your country guide link with anyone who needs it. We do not ask for patient stories to publish and offer nothing in return for a referral; every case is assessed on its own by the licensed facility."
       }
     ]
   },
@@ -641,7 +645,9 @@
         "afternoon": "Afternoon in my country",
         "evening": "Evening in my country",
         "any": "Any suitable time"
-      }
+      },
+      "message": "Short organisational question (optional)",
+      "messageHint": "Write only your organisational question, with no diagnosis, reports or medical details."
     }
   },
   "legal": {
@@ -661,7 +667,7 @@
         {
           "h": "What we collect through the website",
           "p": [
-            "The contact form collects only: your name, country, preferred language, preferred contact method and contact details, the service area you are asking about, and your consent to be contacted.",
+            "The contact form collects only: your name, country, preferred language, preferred contact method and contact details, the service area you are asking about, your WhatsApp or phone country code when you choose those methods, your best contact time, an optional short organisational question with no medical details, and your consent to be contacted.",
             "The form does not ask for diagnoses, medical reports, images or medical history, and it does not allow file uploads. Please do not include such information in the form."
           ]
         },
@@ -809,7 +815,7 @@
     "metaTitle": "Hospitals in Istanbul and Türkiye | 33 Contracted Healthcare Facilities",
     "metaDescription": "Explore 33 contracted healthcare facilities in Türkiye, including hospitals in Istanbul, Ankara, Bursa, Antalya and Izmir, with communication coordinated by HEALIX.",
     "eyebrow": "Contracted Network",
-    "title": "33 contracted healthcare facilities across Türkiye",
+    "title": "33 contracted healthcare facilities in Türkiye",
     "lead": "HEALIX MEDICAL coordinates communication with 33 named facilities under two agreements covering Medical Park, Liv Hospital, affiliated university hospitals, and one dental center. Clinical decisions remain with the licensed medical teams at each facility.",
     "stats": {
       "totalLabel": "Contracted facilities",

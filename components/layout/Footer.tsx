@@ -4,7 +4,7 @@ import { InstagramIcon, FacebookIcon } from "@/components/ui/SocialIcons";
 import { formatNumber, type Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/dictionaries";
 import { pagePath } from "@/lib/i18n/routes";
-import { siteConfig, isValidWhatsAppUrl, formatPhoneDisplay } from "@/lib/config/site";
+import { siteConfig, isValidWhatsAppUrl, formatPhoneDisplay, whatsappHref } from "@/lib/config/site";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 import { FooterLanguages } from "./FooterLanguages";
 import { BdiText } from "@/components/ui/BdiText";
@@ -86,7 +86,7 @@ export function Footer({ locale, dict }: Props) {
                 )}
                 {hasWhatsApp && siteConfig.contact.whatsapp && (
                   <a
-                    href={siteConfig.contact.whatsapp}
+                    href={whatsappHref(locale) ?? siteConfig.contact.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group flex items-center gap-3 transition-colors duration-300 hover:text-ice-soft"

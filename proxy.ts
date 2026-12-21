@@ -31,7 +31,18 @@ function slugify(value: string) {
     .replace(/^-|-$/g, "");
 }
 
+const TURKISH_LEGACY: Record<string, string> = {
+  "/hakkimizda": "/tr/about",
+  "/iletisim": "/tr/contact",
+  "/tedaviler": "/tr/services",
+  "/tr/hakkimizda": "/tr/about",
+  "/tr/iletisim": "/tr/contact",
+  "/tr/tedaviler": "/tr/services",
+};
+
 function legacyDestination(pathname: string): string | null {
+  const turkish = TURKISH_LEGACY[pathname.replace(/\/$/, "")];
+  if (turkish) return turkish;
   const match = pathname.match(/^\/(?:(ar|en|fr|ru|tr)\/)?(treatments|hospitals)(?:\/([^/]+))?\/?$/);
   if (!match) return null;
   const locale = (match[1] || "en") as Locale;

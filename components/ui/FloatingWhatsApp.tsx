@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion } from "motion/react";
-import { siteConfig, isValidWhatsAppUrl } from "@/lib/config/site";
+import { isValidWhatsAppUrl, whatsappHref } from "@/lib/config/site";
 import type { Locale } from "@/lib/i18n/config";
 
 type Props = {
@@ -23,7 +23,7 @@ const LABELS: Record<Locale, string> = {
  * the viewport so it never covers footer disclaimers, copyright, or attribution links.
  */
 export function FloatingWhatsApp({ locale }: Props) {
-  const url = siteConfig.contact.whatsapp;
+  const url = whatsappHref(locale);
   const [footerVisible, setFooterVisible] = useState(false);
 
   useEffect(() => {

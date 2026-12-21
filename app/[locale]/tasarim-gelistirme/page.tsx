@@ -31,8 +31,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ? "تصميم وبرمجة المنصة — HEALIX MEDICAL | Hamed Mohamed"
       : "Design & Development — HEALIX MEDICAL | Hamed Mohamed",
     description: isAr
-      ? "تصميم وبرمجة منصة HEALIX MEDICAL بـ ٥ لغات (١٤٢ صفحة ثابتة، ٣٣ منشأة صحية متعاقدة، وتحسين SEO ووكلاء الذكاء الاصطناعي)."
-      : "End-to-end design and full-stack development of HEALIX MEDICAL: 5 languages with native Arabic RTL, 142 static pages, 33 contracted facilities, and technical SEO + GEO.",
+      ? "تصميم وبرمجة منصة HEALIX MEDICAL بـ ٥ لغات، ٣٣ منشأة صحية متعاقد معها في تركيا، وتحسين SEO ووكلاء الذكاء الاصطناعي."
+      : "End-to-end design and full-stack development of HEALIX MEDICAL: 5 languages with native Arabic RTL, 33 contracted healthcare facilities in Türkiye, and technical SEO + GEO.",
     paths: samePathForAllLocales("/tasarim-gelistirme"),
     ogImageAlt: dict.meta.ogImageAlt,
   });
@@ -68,7 +68,7 @@ const DECISIONS = {
     },
     {
       title: "3. Dual Technical SEO + Generative Engine Optimization (GEO)",
-      body: "Combines a 135-URL multilingual XML image sitemap, self-referencing canonicals, and Service/ItemList/BreadcrumbList JSON-LD with an AI-crawler-aware Edge Proxy (200 OK SSR rewrite on root) plus /llms.txt and /llms-full.txt.",
+      body: "Combines a multilingual XML image sitemap, self-referencing canonicals, and Service/ItemList/BreadcrumbList JSON-LD with an AI-crawler-aware Edge Proxy (200 OK SSR rewrite on root) plus /llms.txt and /llms-full.txt.",
     },
     {
       title: "4. Privacy-First Clinical Boundary & Resilient Enquiry Delivery",
@@ -170,11 +170,11 @@ export default async function CaseStudyPage({ params }: Props) {
           <h1 className="display-type mt-2.5 max-w-3xl text-[1.65rem] font-bold leading-[1.18] text-white sm:mt-3 sm:text-5xl lg:text-[3.3rem]">
             {isAr ? (
               <>
-                من غياب رقمي كامل إلى النتيجة الأولى في جوجل.
+                من غياب رقمي كامل إلى منصة بخمس لغات.
               </>
             ) : (
               <>
-                From invisible <em className="font-normal italic">to first.</em>
+                From invisible <em className="font-normal italic">to five languages.</em>
               </>
             )}
           </h1>
@@ -204,8 +204,8 @@ export default async function CaseStudyPage({ params }: Props) {
               {isAr ? "لغات (العربية RTL)" : "languages (Arabic RTL)"}
             </div>
             <div className="rounded-xl border border-ice/35 bg-ice/10 px-3 py-2 text-[11px] font-semibold text-white sm:rounded-full sm:px-3.5 sm:py-1.5 sm:text-xs">
-              <strong className="text-gold-soft">{formatNumber(142, locale as Locale)}</strong>{" "}
-              {isAr ? "صفحة ثابتة (SSG)" : "static SSG pages"}
+              <strong className="text-gold-soft">{formatNumber(35, locale as Locale)}</strong>{" "}
+              {isAr ? "دليل مريض وبلد" : "patient and country guides"}
             </div>
             <div className="rounded-xl border border-ice/35 bg-ice/10 px-3 py-2 text-[11px] font-semibold text-white sm:rounded-full sm:px-3.5 sm:py-1.5 sm:text-xs">
               <strong className="text-gold-soft">{isAr ? "الدور:" : "Role:"}</strong>{" "}
@@ -302,13 +302,12 @@ export default async function CaseStudyPage({ params }: Props) {
           </div>
           <div className="rounded-xl bg-white/[0.04] p-3.5 sm:rounded-none sm:bg-transparent sm:p-0 border-white/15 lg:border-e lg:pe-6">
             <p className="display-type text-2xl font-bold text-white sm:text-4xl">
-              {formatNumber(12, locale as Locale)}{" "}
-              <span className="text-gold">+ {formatNumber(3, locale as Locale)}</span>
+              {formatNumber(12, locale as Locale)}
             </p>
             <p className="mt-1 text-[11.5px] font-medium leading-snug text-ice-soft sm:text-sm">
               {isAr
-                ? "تخصصاً طبياً + ٣ أدلة قانونية"
-                : "Medical specialties + 3 legal guides"}
+                ? "تخصصاً طبياً للتنسيق"
+                : "Medical coordination specialties"}
             </p>
           </div>
           <div className="rounded-xl bg-white/[0.04] p-3.5 sm:rounded-none sm:bg-transparent sm:p-0 border-white/15 lg:border-e lg:pe-6">
@@ -323,12 +322,12 @@ export default async function CaseStudyPage({ params }: Props) {
           </div>
           <div className="rounded-xl bg-white/[0.04] p-3.5 sm:rounded-none sm:bg-transparent sm:p-0">
             <p className="display-type text-2xl font-bold text-white sm:text-4xl">
-              #<span className="text-gold">{formatNumber(1, locale as Locale)}</span>
+              {formatNumber(35, locale as Locale)}
             </p>
             <p className="mt-1 text-[11.5px] font-medium leading-snug text-ice-soft sm:text-sm">
               {isAr
-                ? "في بحث جوجل عن “healix istanbul”"
-                : "On Google for “healix istanbul”"}
+                ? "دليل مريض وبلد بخمس لغات"
+                : "Patient and country guides in 5 languages"}
             </p>
           </div>
         </div>
@@ -504,19 +503,19 @@ export default async function CaseStudyPage({ params }: Props) {
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-action" aria-hidden="true" />
                   <span>
-                    <strong>{isAr ? "١٤٢ صفحة ثابتة (SSG)" : "142 static pages"}</strong>{" "}
+                    <strong>{isAr ? "منصة بخمس لغات" : "Five-language platform"}</strong>{" "}
                     {isAr
-                      ? "تعمل بسرعة فائقة عبر ٥ لغات مع دعم عربي RTL كامل"
-                      : "pre-rendered across 5 languages with native Arabic RTL"}
+                      ? "مع دعم عربي RTL كامل وأدلة مرضى وبلدان"
+                      : "with native Arabic RTL and patient and country guides"}
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-action" aria-hidden="true" />
                   <span>
-                    <strong>{isAr ? "النتيجة #١ في جوجل" : "#1 on Google"}</strong>{" "}
+                    <strong>{isAr ? "أدلة بلدان المرضى" : "Patient country guides"}</strong>{" "}
                     {isAr
-                      ? "لاسم العلامة التجارية مع فهرسة أكثر من ١٢٥ رابط متعدد اللغات"
-                      : "for brand queries with 125+ localized URLs indexed in Search Console"}
+                      ? "بالتأشيرة والوثائق لكل بلد، مع مصادر وتاريخ تحقق"
+                      : "with visa and document guidance per country, sources and verification dates"}
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -686,6 +685,13 @@ export default async function CaseStudyPage({ params }: Props) {
               >
                 <span>{isAr ? "ابدأ مشروعك" : "Start a Project"}</span>
                 <ArrowRight className="flip-rtl h-4 w-4 shrink-0" aria-hidden="true" />
+              </a>
+
+              <a
+                href="mailto:hamed.m.abdelalim@gmail.com?subject=Similar%20project%20enquiry"
+                className="inline-flex h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-gold/50 px-6 text-xs font-semibold text-gold-soft transition-colors hover:bg-gold/10 sm:h-12 sm:px-7 sm:text-sm"
+              >
+                <span>{isAr ? "راسل المطور مباشرة" : "Email the developer"}</span>
               </a>
 
               {/* Secondary Action: Explore Live Project */}

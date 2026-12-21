@@ -45,6 +45,7 @@ export function ContactForm({
   const [bestContactTime, setBestContactTime] = useState<string>("any");
   const [service, setService] = useState(defaultServiceId ?? "");
   const [consent, setConsent] = useState(false);
+  const [message, setMessage] = useState("");
   const [website, setWebsite] = useState(""); // honeypot
 
   const [errors, setErrors] = useState<ContactField[]>([]);
@@ -62,6 +63,7 @@ export function ContactForm({
     countryCode?: string;
     bestContactTime?: string;
     service: string;
+    message?: string;
   }) {
     if (!siteConfig.contact.email) return null;
     const serviceLabel = serviceOptions.find((s) => s.id === data.service)?.name ?? data.service;
@@ -75,6 +77,7 @@ export function ContactForm({
       ...(data.countryCode ? [`Country code: ${data.countryCode}`] : []),
       ...(data.bestContactTime ? [`Best contact time: ${data.bestContactTime}`] : []),
       `Service: ${serviceLabel}`,
+      ...(data.message ? [`Organisational question: ${data.message}`] : []),
     ].join("\n");
     return `mailto:${siteConfig.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   }
@@ -91,6 +94,7 @@ export function ContactForm({
       bestContactTime,
       service,
       consent,
+      message,
     });
 
     if (!check.ok || (contactMethod !== "email" && !countryCode.trim())) {
@@ -239,6 +243,7 @@ export function ContactForm({
           <select
             id="contact-language"
             name="language"
+            required
             value={language}
             onChange={(e) => setLanguage(e.target.value)}
             aria-invalid={hasError("language")}
@@ -259,6 +264,7 @@ export function ContactForm({
           <select
             id="contact-method"
             name="contactMethod"
+            required
             value={contactMethod}
             onChange={(e) => setContactMethod(e.target.value)}
             aria-invalid={hasError("contactMethod")}
@@ -282,6 +288,7 @@ export function ContactForm({
             type={contactMethod === "email" ? "email" : "tel"}
             dir="ltr"
             required
+            autoComplete={contactMethod === "email" ? "email" : "tel"}
             value={contactValue}
             onChange={(e) => setContactValue(e.target.value)}
             aria-invalid={hasError("contactValue")}
@@ -310,6 +317,7 @@ export function ContactForm({
             name="countryCode"
             type="tel"
             dir="ltr"
+            required={contactMethod !== "email"}
             autoComplete="tel-country-code"
             placeholder="+962"
             value={countryCode}
@@ -331,7 +339,7 @@ export function ContactForm({
 
         <div>
           <label htmlFor="contact-best-time" className="block text-sm font-semibold text-navy">
-            {f.bestContactTime} <span className="text-brand-red">*</span>
+            {f.bestContactTime}
           </label>
           <select
             id="contact-best-time"
@@ -386,17 +394,35 @@ export function ContactForm({
         </div>
       </div>
 
+      <div className="mt-5">
+        <label htmlFor="contact-message" className="block text-sm font-semibold text-navy">
+          {f.message}
+        </label>
+        <textarea
+          id="contact-message"
+          name="message"
+          rows={3}
+          maxLength={1000}
+          value={message}
+          onChange={(e) => setMessage(e.target.value)}
+          aria-describedby="hint-contact-message"
+          className="mt-1.5 w-full rounded-xl border border-line px-4 py-3 text-sm text-navy transition-colors focus:border-action"
+        />
+        <p id="hint-contact-message" className="mt-1 text-xs text-slate">{f.messageHint}</p>
+      </div>
+
       <div className="mt-6">
         <label className="flex cursor-pointer items-start gap-3 text-sm text-navy">
           <input
             type="checkbox"
+            required
             checked={consent}
             onChange={(e) => setConsent(e.target.checked)}
             aria-invalid={hasError("consent")}
             className="mt-1 h-4 w-4 shrink-0 rounded border-line text-action"
           />
           <span>
-            {f.consent}{" "}
+            {f.consent} <span className="text-brand-red">*</span>{" "}
             <Link
               href={pagePath(locale, "privacy")}
               className="font-semibold text-action underline underline-offset-4 hover:text-action-hover"

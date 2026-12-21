@@ -7,7 +7,7 @@ import { isLocale } from "@/lib/i18n/config";
 import { getDictionary, getServiceDictionary } from "@/lib/i18n/dictionaries";
 import { buildMetadata, samePathForAllLocales } from "@/lib/seo/metadata";
 import { services } from "@/content/services";
-import { siteConfig, isValidWhatsAppUrl, formatPhoneDisplay } from "@/lib/config/site";
+import { siteConfig, isValidWhatsAppUrl, formatPhoneDisplay, whatsappHref } from "@/lib/config/site";
 import { ContactForm } from "@/components/forms/ContactForm";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -144,7 +144,7 @@ export default async function ContactPage({ params }: Props) {
                 )}
                 {hasWhatsApp && siteConfig.contact.whatsapp && (
                   <a
-                    href={siteConfig.contact.whatsapp}
+                    href={whatsappHref(locale) ?? siteConfig.contact.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-xl bg-action px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-action-hover"
