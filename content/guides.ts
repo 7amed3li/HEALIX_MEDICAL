@@ -44,6 +44,10 @@ export const GUIDE_IDS = [
   "documents-palestinian-patients",
   "documents-emirati-patients",
   "documents-kuwaiti-patients",
+  "documents-lebanese-patients",
+  "documents-qatari-patients",
+  "documents-omani-patients",
+  "documents-bahraini-patients",
   "documents-before-treatment-turkey",
   "medical-visa-turkey",
   "patient-companion-approval-steps-turkey",
@@ -389,6 +393,46 @@ export const guides: GuideDefinition[] = [
       fr: "documents-patients-koweitiens",
       ru: "dokumenty-dlya-kuveytskikh-patsientov",
       tr: "kuveytli-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-lebanese-patients",
+    slugs: {
+      ar: "documents-lebanese-patients",
+      en: "documents-lebanese-patients",
+      fr: "documents-patients-libanais",
+      ru: "dokumenty-dlya-livanskikh-patsientov",
+      tr: "lubnanli-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-qatari-patients",
+    slugs: {
+      ar: "documents-qatari-patients",
+      en: "documents-qatari-patients",
+      fr: "documents-patients-qataris",
+      ru: "dokumenty-dlya-katarskikh-patsientov",
+      tr: "katarli-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-omani-patients",
+    slugs: {
+      ar: "documents-omani-patients",
+      en: "documents-omani-patients",
+      fr: "documents-patients-omanais",
+      ru: "dokumenty-dlya-omanskikh-patsientov",
+      tr: "ummanli-hastalar-icin-belgeler",
+    },
+  },
+  {
+    id: "documents-bahraini-patients",
+    slugs: {
+      ar: "documents-bahraini-patients",
+      en: "documents-bahraini-patients",
+      fr: "documents-patients-bahreinis",
+      ru: "dokumenty-dlya-bakhreynskikh-patsientov",
+      tr: "bahreynli-hastalar-icin-belgeler",
     },
   },
   {
