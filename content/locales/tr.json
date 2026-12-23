@@ -38,14 +38,17 @@
     "coordinationNotice": "HEALIX MEDICAL, hasta yolculuğunu ve iletişimi koordine eder. Tanı, uygunluk, tedavi kararı ve tıbbi uygulama lisanslı hastane ve sağlık ekibinin sorumluluğundadır.",
     "featured": "Öne Çıkan Branş",
     "step": "Adım",
-    "whatsappPrefillGuide": "Merhaba HEALIX, \"{topic}\" rehberinizi okudum ve Türkiye’de tedavi koordinasyonu hakkında bilgi almak istiyorum."
+    "whatsappPrefillGuide": "Merhaba HEALIX, \"{topic}\" rehberinizi okudum ve Türkiye’de tedavi koordinasyonu hakkında bilgi almak istiyorum.",
+    "whatsappPrefillService": "Merhaba HEALIX, {topic} sayfanızı okudum ve Türkiye’de tedavi koordinasyonu hakkında bilgi almak istiyorum."
   },
   "home": {
     "hero": {
       "eyebrow": "Uluslararası hasta koordinasyonu · Türkiye",
       "title": "Tedavi yolculuğunuz net bir adımla başlar",
       "lead": "HEALIX MEDICAL, uluslararası hastaların ve ailelerinin ilk başvurularını düzenlemelerine ve Türkiye’deki sağlık kuruluşlarıyla iletişimi koordine etmelerine yardımcı olur. Tüm tıbbi kararlar lisanslı hekimlere aittir.",
-      "imageAlt": "Aydınlık ve sakin bir danışma alanında yetişkin erkek hastayı dinleyen tabletli erkek koordinatör"
+      "imageAlt": "Aydınlık ve sakin bir danışma alanında yetişkin erkek hastayı dinleyen tabletli erkek koordinatör",
+      "proof": "Türkiye’de 33 anlaşmalı sağlık kuruluşuyla iletişim koordinasyonu",
+      "mapAlt": "Rotaları Türkiye’de birleşen noktalı dünya haritası"
     },
     "strip": [
       {
@@ -638,7 +641,7 @@
       },
       "errorSummary": "Lütfen işaretlenen alanları kontrol edin.",
       "countryCode": "WhatsApp veya telefon ülke kodu",
-      "countryCodeHint": "Örnek: +962, +971 veya +965",
+      "countryCodeHint": "Örnek: +90, +49 veya +44",
       "bestContactTime": "Size ulaşmak için en uygun zaman",
       "contactTimes": {
         "morning": "Ülkemde sabah",
@@ -647,8 +650,10 @@
         "any": "Uygun olan her zaman"
       },
       "message": "Kısa organizasyon sorusu (isteğe bağlı)",
-      "messageHint": "Yalnızca organizasyon sorunuzu yazın; tanı, rapor veya tıbbi ayrıntı eklemeyin."
-    }
+      "messageHint": "Yalnızca organizasyon sorunuzu yazın; tanı, rapor veya tıbbi ayrıntı eklemeyin.",
+      "countryCodePlaceholder": "+90"
+    },
+    "imageAlt": "Gün batımında İstanbul Boğazı"
   },
   "legal": {
     "updated": "Son güncelleme",

@@ -38,14 +38,17 @@
     "coordinationNotice": "HEALIX MEDICAL coordinates communication and the patient journey. Diagnosis, eligibility, treatment decisions and medical care are the responsibility of the licensed hospital and medical team.",
     "featured": "Key Specialty",
     "step": "Step",
-    "whatsappPrefillGuide": "Hello HEALIX, I read your guide \"{topic}\" and I would like to ask about treatment coordination in Türkiye."
+    "whatsappPrefillGuide": "Hello HEALIX, I read your guide \"{topic}\" and I would like to ask about treatment coordination in Türkiye.",
+    "whatsappPrefillService": "Hello HEALIX, I read your {topic} page and would like to ask about treatment coordination in Türkiye."
   },
   "home": {
     "hero": {
       "eyebrow": "International patient coordination · Türkiye",
       "title": "Your treatment journey starts with a clear step",
       "lead": "HEALIX MEDICAL helps international patients and families organise their first contact and coordinate communication with medical providers in Türkiye. Every medical decision stays with the licensed medical team.",
-      "imageAlt": "A male coordinator with a tablet listening to an adult male patient in a bright, calm lounge"
+      "imageAlt": "A male coordinator with a tablet listening to an adult male patient in a bright, calm lounge",
+      "proof": "Communication coordinated with 33 contracted healthcare facilities in Türkiye",
+      "mapAlt": "Dotted world map with routes converging on Türkiye"
     },
     "strip": [
       {
@@ -638,7 +641,7 @@
       },
       "errorSummary": "Please correct the highlighted fields.",
       "countryCode": "WhatsApp or phone country code",
-      "countryCodeHint": "Example: +962, +971 or +965",
+      "countryCodeHint": "Example: +44, +1 or +61",
       "bestContactTime": "Best time to contact you",
       "contactTimes": {
         "morning": "Morning in my country",
@@ -647,8 +650,10 @@
         "any": "Any suitable time"
       },
       "message": "Short organisational question (optional)",
-      "messageHint": "Write only your organisational question, with no diagnosis, reports or medical details."
-    }
+      "messageHint": "Write only your organisational question, with no diagnosis, reports or medical details.",
+      "countryCodePlaceholder": "+44"
+    },
+    "imageAlt": "The Bosphorus in Istanbul at sunset"
   },
   "legal": {
     "updated": "Last updated",

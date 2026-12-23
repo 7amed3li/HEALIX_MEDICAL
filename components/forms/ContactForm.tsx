@@ -308,6 +308,7 @@ export function ContactForm({
           )}
         </div>
 
+        {contactMethod !== "email" && (
         <div>
           <label htmlFor="contact-country-code" className="block text-sm font-semibold text-navy">
             {f.countryCode} {contactMethod !== "email" && <span className="text-brand-red">*</span>}
@@ -319,7 +320,7 @@ export function ContactForm({
             dir="ltr"
             required={contactMethod !== "email"}
             autoComplete="tel-country-code"
-            placeholder="+962"
+            placeholder={f.countryCodePlaceholder}
             value={countryCode}
             onChange={(e) => setCountryCode(e.target.value)}
             aria-invalid={hasError("countryCode")}
@@ -336,6 +337,7 @@ export function ContactForm({
             </p>
           )}
         </div>
+        )}
 
         <div>
           <label htmlFor="contact-best-time" className="block text-sm font-semibold text-navy">
@@ -412,8 +414,10 @@ export function ContactForm({
       </div>
 
       <div className="mt-6">
-        <label className="flex cursor-pointer items-start gap-3 text-sm text-navy">
+        <label htmlFor="contact-consent" className="flex cursor-pointer items-start gap-3 text-sm text-navy">
           <input
+            id="contact-consent"
+            name="consent"
             type="checkbox"
             required
             checked={consent}

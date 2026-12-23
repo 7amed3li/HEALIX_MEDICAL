@@ -134,10 +134,10 @@ export default async function BrandPage({ params }: Props) {
 
       {/* 1. HERO */}
       <section className="on-dark grain relative overflow-hidden bg-ink text-white">
-        <div className="absolute inset-0" aria-hidden="true">
+        <div className="absolute inset-0">
           <Image
             src="/images/hero-world-map.webp"
-            alt=""
+            alt={dict.home.hero.mapAlt}
             fill
             loading="eager"
             quality={72}

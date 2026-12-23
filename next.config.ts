@@ -27,6 +27,9 @@ const nextConfig: NextConfig = {
     globalNotFound: true,
   },
   poweredByHeader: false,
+  // proxy.ts owns trailing-slash handling so legacy /treatments/ and
+  // /hospitals/ redirect in one hop instead of slash-strip then redirect.
+  skipTrailingSlashRedirect: true,
   async redirects() {
     const locales = ["en", "tr", "ar", "fr", "ru"] as const;
     const redirects: { source: string; destination: string; permanent: true }[] = [];
@@ -49,6 +52,8 @@ const nextConfig: NextConfig = {
       // Legacy section names that reached Google Search Console. Each rule
       // goes straight to the current canonical page, with no redirect chain.
       add(`${prefix}/treatments`, `/${target}/services`);
+      add(`${prefix}/treatments/`, `/${target}/services`);
+      add(`${prefix}/hospitals/`, `/${target}/facilities`);
       add("/hakkimizda", "/tr/about");
       add("/iletisim", "/tr/contact");
       add("/tedaviler", "/tr/services");
@@ -56,6 +61,7 @@ const nextConfig: NextConfig = {
       add("/tr/iletisim", "/tr/contact");
       add("/tr/tedaviler", "/tr/services");
       add(`${prefix}/treatments/istanbul-hospitals`, `/${target}/facilities`);
+      add(`${prefix}/treatments/istanbul-hospitals/`, `/${target}/facilities`);
       add(`${prefix}/hospitals`, `/${target}/facilities`);
       add(`${prefix}/hospitals/liv-hospital-istanbul`, `/${target}/facilities/liv-ulus`);
       add(`${prefix}/facilities/liv-vadi-istanbul`, `/${target}/facilities/liv-vadistanbul`);

@@ -38,14 +38,17 @@
     "coordinationNotice": "HEALIX MEDICAL coordonne la communication et le parcours du patient. Le diagnostic, l’éligibilité, les décisions thérapeutiques et les soins médicaux relèvent de la responsabilité de l’hôpital et de l’équipe médicale agréés.",
     "featured": "Spécialité phare",
     "step": "Étape",
-    "whatsappPrefillGuide": "Bonjour HEALIX, j’ai lu votre guide « {topic} » et je souhaite me renseigner sur la coordination de soins en Türkiye."
+    "whatsappPrefillGuide": "Bonjour HEALIX, j’ai lu votre guide « {topic} » et je souhaite me renseigner sur la coordination de soins en Türkiye.",
+    "whatsappPrefillService": "Bonjour HEALIX, j’ai lu votre page « {topic} » et je souhaite me renseigner sur la coordination de soins en Turquie."
   },
   "home": {
     "hero": {
       "eyebrow": "Coordination de patients internationaux · Turquie",
       "title": "Votre parcours de soins commence par une étape claire",
       "lead": "HEALIX MEDICAL aide les patients internationaux et leurs familles à organiser leur premier contact et à coordonner la communication avec les prestataires médicaux en Turquie. Chaque décision médicale reste du ressort de l’équipe médicale agréée.",
-      "imageAlt": "Un coordinateur muni d’une tablette écoute un patient adulte dans un salon lumineux et calme"
+      "imageAlt": "Un coordinateur muni d’une tablette écoute un patient adulte dans un salon lumineux et calme",
+      "proof": "Communication coordonnée avec 33 établissements de santé conventionnés en Turquie",
+      "mapAlt": "Carte du monde en points dont les routes convergent vers la Turquie"
     },
     "strip": [
       {
@@ -638,7 +641,7 @@
       },
       "errorSummary": "Veuillez corriger les champs signalés.",
       "countryCode": "Indicatif pays WhatsApp ou téléphone",
-      "countryCodeHint": "Exemple : +962, +971 ou +965",
+      "countryCodeHint": "Exemple : +33, +32 ou +41",
       "bestContactTime": "Meilleur moment pour vous contacter",
       "contactTimes": {
         "morning": "Le matin dans mon pays",
@@ -647,8 +650,10 @@
         "any": "Tout moment adapté"
       },
       "message": "Question organisationnelle courte (facultatif)",
-      "messageHint": "Écrivez uniquement votre question organisationnelle, sans diagnostic, comptes rendus ni détails médicaux."
-    }
+      "messageHint": "Écrivez uniquement votre question organisationnelle, sans diagnostic, comptes rendus ni détails médicaux.",
+      "countryCodePlaceholder": "+33"
+    },
+    "imageAlt": "Le Bosphore à Istanbul au coucher du soleil"
   },
   "legal": {
     "updated": "Dernière mise à jour",

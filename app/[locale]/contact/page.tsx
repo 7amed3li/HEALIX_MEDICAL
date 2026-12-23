@@ -59,7 +59,51 @@ export default async function ContactPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="bg-white py-20 sm:py-24">
+      <section className="bg-white py-14 sm:py-20">
+        <div className="container-page">
+          {/* Confirmed direct channels appear only when configured */}
+          {(siteConfig.contact.phone || siteConfig.contact.email || hasWhatsApp) && (
+            <div className="mb-10 flex flex-wrap items-center gap-3 rounded-[1.5rem] border border-line-soft bg-white p-4 text-sm text-navy shadow-soft sm:p-5">
+              {siteConfig.contact.phone && (
+                <a
+                  href={`tel:${siteConfig.contact.phone}`}
+                  className="group flex items-center gap-3.5 rounded-xl p-2 transition-colors hover:bg-mist/70"
+                >
+                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-ice/45 bg-mist-soft text-action transition-colors group-hover:bg-action group-hover:text-white">
+                    <Phone className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                  </span>
+                  <span dir="ltr" className="font-semibold text-navy group-hover:text-action">
+                    {formatPhoneDisplay(siteConfig.contact.phone)}
+                  </span>
+                </a>
+              )}
+              {siteConfig.contact.email && (
+                <a
+                  href={`mailto:${siteConfig.contact.email}`}
+                  className="group flex items-center gap-3.5 rounded-xl p-2 transition-colors hover:bg-mist/70"
+                >
+                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-ice/45 bg-mist-soft text-action transition-colors group-hover:bg-action group-hover:text-white">
+                    <Mail className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                  </span>
+                  <span dir="ltr" className="font-semibold text-navy group-hover:text-action">
+                    {siteConfig.contact.email}
+                  </span>
+                </a>
+              )}
+              {hasWhatsApp && siteConfig.contact.whatsapp && (
+                <a
+                  href={whatsappHref(locale) ?? siteConfig.contact.whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1fb857]"
+                >
+                  <MessageCircle className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                  <span>{dict.common.ctaWhatsapp}</span>
+                </a>
+              )}
+            </div>
+          )}
+        </div>
         <div className="container-page grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <ContactForm
@@ -76,7 +120,7 @@ export default async function ContactPage({ params }: Props) {
             <div className="relative overflow-hidden rounded-[1.5rem] shadow-card ring-1 ring-line-soft">
               <Image
                 src="/images/istanbul-contact.webp"
-                alt=""
+                alt={dict.contact.imageAlt}
                 width={1400}
                 height={1000}
                 priority
@@ -112,49 +156,6 @@ export default async function ContactPage({ params }: Props) {
                 ))}
               </ul>
             </div>
-
-            {/* Confirmed direct channels appear only when configured */}
-            {(siteConfig.contact.phone || siteConfig.contact.email || hasWhatsApp) && (
-              <div className="space-y-3 rounded-[1.5rem] border border-line-soft bg-white p-6 text-sm text-navy shadow-soft">
-                {siteConfig.contact.phone && (
-                  <a
-                    href={`tel:${siteConfig.contact.phone}`}
-                    className="group flex items-center gap-3.5 rounded-xl p-2 transition-colors hover:bg-mist/70"
-                  >
-                    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-ice/45 bg-mist-soft text-action transition-colors group-hover:bg-action group-hover:text-white">
-                      <Phone className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
-                    </span>
-                    <span dir="ltr" className="font-semibold text-navy group-hover:text-action">
-                      {formatPhoneDisplay(siteConfig.contact.phone)}
-                    </span>
-                  </a>
-                )}
-                {siteConfig.contact.email && (
-                  <a
-                    href={`mailto:${siteConfig.contact.email}`}
-                    className="group flex items-center gap-3.5 rounded-xl p-2 transition-colors hover:bg-mist/70"
-                  >
-                    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-ice/45 bg-mist-soft text-action transition-colors group-hover:bg-action group-hover:text-white">
-                      <Mail className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
-                    </span>
-                    <span dir="ltr" className="font-semibold text-navy group-hover:text-action">
-                      {siteConfig.contact.email}
-                    </span>
-                  </a>
-                )}
-                {hasWhatsApp && siteConfig.contact.whatsapp && (
-                  <a
-                    href={whatsappHref(locale) ?? siteConfig.contact.whatsapp}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-xl bg-action px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-action-hover"
-                  >
-                    <MessageCircle className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
-                    <span>WhatsApp</span>
-                  </a>
-                )}
-              </div>
-            )}
 
             <div className="rounded-[1.5rem] border border-line-soft bg-white p-7 shadow-soft">
               <h2 className="text-[1.05rem] font-semibold text-navy">

@@ -95,7 +95,9 @@ export default async function ServiceDetailPage({ params }: Props) {
   const sourcesVerified =
     "sourcesVerified" in content ? (content.sourcesVerified as string) : "";
   const whatsappPrefill =
-    "whatsappPrefill" in content ? (content.whatsappPrefill as string) : "";
+    "whatsappPrefill" in content
+      ? (content.whatsappPrefill as string)
+      : dict.common.whatsappPrefillService.replace("{topic}", content.name);
   const whatsappHref =
     whatsappPrefill && isValidWhatsAppUrl(siteConfig.contact.whatsapp)
       ? `${siteConfig.contact.whatsapp}?text=${encodeURIComponent(whatsappPrefill)}`

@@ -22,10 +22,10 @@ export function Hero({ locale, dict }: Props) {
   return (
     <section className="on-dark grain relative overflow-hidden bg-ink text-white">
       {/* Global network backdrop – dotted world map, arcs converging on Türkiye */}
-      <div className="absolute inset-0" aria-hidden="true">
+      <div className="absolute inset-0">
         <Image
           src="/images/hero-world-map.webp"
-          alt=""
+          alt={dict.home.hero.mapAlt}
           fill
           loading="eager"
           quality={72}
@@ -110,6 +110,11 @@ export function Hero({ locale, dict }: Props) {
               {dict.common.ctaSecondary}
             </Link>
           </div>
+
+          <p className="anim-hero-4 mt-5 flex items-center gap-2 text-sm font-semibold text-ice-soft sm:text-base">
+            <Shield className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+            <span>{dict.home.hero.proof}</span>
+          </p>
 
           <p className="anim-hero-4 mt-6 max-w-md border-s-2 border-ice/70 ps-3.5 text-xs leading-relaxed text-white/75 sm:mt-8 sm:ps-4 sm:text-[13px]">
             <BdiText text={dict.common.coordinationNotice} />
