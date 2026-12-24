@@ -25,6 +25,14 @@ export type FacilityContent = {
   intro: string;
   overview: string[];
   cta: string;
+  /** Facility-specific framing for the connected-services block. Present
+   * only where the facility's own official site documents highlighted
+   * areas the linked HEALIX services match (liv-ulus); absent elsewhere,
+   * where the shared dictionary text renders instead. */
+  servicesNote?: string;
+  /** Search-phrased questions answered from the same sourced facts as the
+   * overview. Present in all five locales for a facility or in none. */
+  faqs?: { q: string; a: string }[];
   sourceNote?: string;
 };
 export type FacilityDictionary = Record<string, FacilityContent>;

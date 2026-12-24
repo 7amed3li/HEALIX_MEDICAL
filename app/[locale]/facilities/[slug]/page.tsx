@@ -10,7 +10,9 @@ import {
   getServiceDictionary,
 } from "@/lib/i18n/dictionaries";
 import { buildMetadata, absoluteUrl, type LocalizedPaths } from "@/lib/seo/metadata";
-import { facilityJsonLd } from "@/lib/seo/jsonld";
+import { facilityJsonLd, faqPageJsonLd } from "@/lib/seo/jsonld";
+import type { ServiceId } from "@/content/services";
+import type { GuideId } from "@/content/guides";
 import {
   facilities,
   formatFacilityName,
@@ -28,11 +30,41 @@ import { facilityPath, pagePath, servicePath } from "@/lib/i18n/routes";
 import { SERVICE_RELATED_GUIDES } from "@/lib/service-guides";
 import { RelatedGuidesStrip } from "@/components/guides/RelatedGuidesStrip";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
+import { FaqAccordion } from "@/components/ui/FaqAccordion";
 import { BdiText } from "@/components/ui/BdiText";
 import { TactileButton } from "@/components/ui/TactileButton";
 import { ContactCta } from "@/components/home/ContactCta";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
+
+/**
+ * Facilities whose own official website documents highlighted areas get
+ * HEALIX coordination services matched to those areas, instead of the
+ * default transplant pair. Framing stays coordination-only: the link
+ * never claims the facility performs a given treatment for a given
+ * patient. Liv Hospital Ulus areas verified on livhospital.com,
+ * 24 December 2026 (robotic/hybrid cancer surgery, orthopedics and
+ * robotic joint replacement, regenerative medicine, rehabilitation
+ * adjacent wound and burn care).
+ */
+const FACILITY_SERVICES: Record<string, ServiceId[]> = {
+  "liv-ulus": [
+    "oncology",
+    "orthopedic-surgery",
+    "hematology",
+    "rehabilitation-physiotherapy",
+  ],
+};
+
+const FACILITY_GUIDES: Record<string, GuideId[]> = {
+  "liv-ulus": [
+    "oncology-cancer-treatment-turkey",
+    "orthopedic-surgery-turkey",
+    "rehabilitation-physiotherapy-turkey",
+    "documents-before-treatment-turkey",
+    "medical-visa-turkey",
+  ],
+};
 
 export function generateStaticParams() {
   const params: { locale: string; slug: string }[] = [];
@@ -102,9 +134,15 @@ export default async function FacilityDetailPage({ params }: Props) {
   ];
 
   const isDental = facility.type === "dental";
-  const relevantServices = isDental
+  const relevantServices: ServiceId[] = isDental
     ? []
-    : (["liver-transplantation", "kidney-transplantation"] as const);
+    : (FACILITY_SERVICES[facility.id] ?? [
+        "liver-transplantation",
+        "kidney-transplantation",
+      ]);
+  const relevantGuides: GuideId[] =
+    FACILITY_GUIDES[facility.id] ??
+    SERVICE_RELATED_GUIDES["kidney-transplantation"];
 
   const others = [
     ...facilities.filter((f) => f.id !== facility.id && f.brand === facility.brand),
@@ -127,6 +165,14 @@ export default async function FacilityDetailPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      {content.faqs && content.faqs.length > 0 ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(faqPageJsonLd(content.faqs)),
+          }}
+        />
+      ) : null}
       {/* 1. Hero */}
       <section className="page-hero">
         <div className="container-page">
@@ -227,7 +273,13 @@ export default async function FacilityDetailPage({ params }: Props) {
               {t.servicesTitle}
             </h2>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate">
-              <BdiText text={isDental ? t.servicesTextDental : t.servicesText} />
+              <BdiText
+                text={
+                  isDental
+                    ? t.servicesTextDental
+                    : (content.servicesNote ?? t.servicesText)
+                }
+              />
             </p>
             {relevantServices.length > 0 ? (
               <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -267,12 +319,32 @@ export default async function FacilityDetailPage({ params }: Props) {
           {!isDental && (
             <RelatedGuidesStrip
               locale={loc}
-              guideIds={SERVICE_RELATED_GUIDES["kidney-transplantation"]}
+              guideIds={relevantGuides}
               guideDict={guideDict}
               title={dict.servicesPage.relatedGuidesTitle}
               allGuidesLabel={dict.guidesPage.backLabel}
             />
           )}
+
+          {/* 4c. Facility FAQ — search-phrased questions answered from the
+              same sourced facts as the overview. Only facilities with
+              documented facts carry one (liv-ulus); FAQPage JSON-LD above
+              is built from this exact rendered data. */}
+          {content.faqs && content.faqs.length > 0 ? (
+            <div className="grid items-start gap-8 border-t border-line-soft pt-14 lg:grid-cols-12">
+              <div className="lg:col-span-4">
+                <h2 className="text-2xl font-semibold text-navy sm:text-[1.7rem]">
+                  {t.faqTitle}
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-slate">
+                  {dict.common.coordinationNotice}
+                </p>
+              </div>
+              <div className="lg:col-span-8">
+                <FaqAccordion items={content.faqs} defaultOpenIndex={0} />
+              </div>
+            </div>
+          ) : null}
 
           {/* 5. Sources — only where facts came from the facility's own site */}
           {content.sourceNote ? (

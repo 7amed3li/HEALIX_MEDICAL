@@ -1,15 +1,40 @@
 {
   "liv-ulus": {
-    "metaTitle": "Liv Hospital Ulus – Anlaşmalı Sağlık Tesisi, İstanbul",
-    "metaDescription": "Liv Hospital Ulus, HEALIX MEDICAL'ın Türkiye'de iletişimini koordine ettiği 33 anlaşmalı sağlık tesisinden biridir. Bu tesisle ilgili başvurunuzun koordine edilmesi için HEALIX ile iletişime geçin.",
-    "intro": "Liv Hospital Ulus, İstanbul ilinde bulunan bir Liv Hospital tesisidir ve HEALIX MEDICAL'ın özel Liv Hospital anlaşması kapsamındaki iki tesisten biridir. HEALIX MEDICAL, uluslararası hastalar ile bu tesis arasındaki iletişimi koordine eder; tüm klinik kararlar tesisin lisanslı tıbbi ekibi tarafından verilir.",
+    "metaTitle": "Liv Hospital Ulus, Beşiktaş İstanbul – Anlaşmalı Tesis",
+    "metaDescription": "İstanbul Beşiktaş'ta 2013 yılında açılan Liv Hospital Ulus, HEALIX MEDICAL'ın Türkiye'de iletişimini koordine ettiği 33 anlaşmalı sağlık tesisinden biridir.",
+    "intro": "Liv Hospital Ulus, İstanbul'un Beşiktaş ilçesinde bulunan bir Liv Hospital tesisidir ve HEALIX MEDICAL'ın özel Liv Hospital anlaşması kapsamındaki iki tesisten biridir. HEALIX MEDICAL, uluslararası hastalar ile bu tesis arasındaki iletişimi koordine eder; tüm klinik kararlar tesisin lisanslı tıbbi ekibi tarafından verilir.",
     "overview": [
-      "HEALIX MEDICAL'ın anlaşmalı ağında Liv Hospital Ulus, İstanbul ilinde, özel Liv Ulus ve Vadistanbul anlaşması kapsamında bir Liv Hospital hastane olarak kayıtlıdır. Tesisin resmî web sitesi, konumunu İstanbul ilinin Beşiktaş ilçesi olarak vermektedir.",
-      "Liv Hospital Ulus ile ilgili başvurunuzun koordine edilmesi için HEALIX MEDICAL'a sorabilirsiniz: HEALIX, sorularınızı hazırlamanıza yardımcı olur ve tesisin uluslararası hasta ekibiyle iletişimi koordine eder. HEALIX MEDICAL tıbbi bakım sunmaz; herhangi bir tedavinin sizin için uygun olup olmadığına tesisin kendi hekimleri karar verir.",
-      "Fransa'dan veya Fransızca konuşulan bir ülkeden yazıyorsanız, HEALIX MEDICAL'dan İstanbul şehrindeki Liv Hospital Ulus için talebinizi Fransızca koordine etmesini isteyebilirsiniz; bu kuruluş, Türkiye'deki 33 anlaşmalı sağlık kuruluşundan biridir. HEALIX MEDICAL iletişimi koordine eder ve sorularınızı hazırlamanıza yardım eder; klinik kararlar kuruluşun tıbbi ekibine aittir."
+      "HEALIX MEDICAL'ın anlaşmalı ağında Liv Hospital Ulus, İstanbul'da Liv Hospital markası altında, özel Liv Ulus ve Vadistanbul anlaşması kapsamında bir hastane olarak kayıtlıdır. HEALIX MEDICAL'ın Türkiye'de iletişimini koordine ettiği 33 anlaşmalı sağlık tesisinden biridir.",
+      "Hastanenin resmî web sitesi, Liv Hospital Ulus'un 2013 yılında açıldığını ve Liv adının Leading International Vision ifadesinin baş harflerinden geldiğini belirtir. Aynı resmî sayfa, Liv Hospital için Center of Excellence ve JCI akreditasyonlarını ve Ekonomi Bakanlığı tarafından Turquality markası olarak kabul edilmesini listeler.",
+      "Hastanenin resmî web sitesinin Liv Hospital Ulus için öne çıkardığı alanlar arasında hastane içinde GMP standartlarında kurulan rejeneratif tıp kök hücre üretim ve uygulama merkezi, komplike kanser cerrahilerinde kullanılan hibrit ameliyathanelerle robotik cerrahi, ileri düzey obezite cerrahisi, robotik diz ve kalça protezi ve MR Linac radyoterapisi bulunur. Sayfa ayrıca kozmetik dermatoloji ve estetik, ortopedi, geçmeyen yara bakımı ve yanık tedavisinden söz eder.",
+      "Resmî adres Ahmet Adnan Saygun Caddesi, Canan Sokak No:5, 34340 Beşiktaş, İstanbul'dur. Hastanenin resmî ulaşım bilgisi, İstanbul Havalimanı'ndan taksi yolculuğunu trafiğe bağlı olarak yaklaşık 30-45 dakika, Sabiha Gökçen Havalimanı'ndan ise yaklaşık 45-60 dakika olarak verir.",
+      "Liv Hospital Ulus ile ilgili başvurunuzun koordine edilmesi için HEALIX MEDICAL'a sorabilirsiniz: HEALIX, sorularınızı ve tıbbi raporlarınızı hazırlamanıza yardımcı olur ve tesisin uluslararası hasta ekibiyle iletişimi koordine eder. HEALIX MEDICAL tıbbi bakım sunmaz; herhangi bir tedavinin sizin için uygun olup olmadığına tesisin kendi hekimleri karar verir."
     ],
     "cta": "Bu tesis hakkında başvuru yapın",
-    "sourceNote": "Bu sayfadaki ilçe bilgisi, hastanenin resmî web sitesinden (livhospital.com) alınmıştır; Kasım 2026'da kontrol edilmiştir."
+    "servicesNote": "HEALIX MEDICAL bu tesisle iletişimi koordine eder. Aşağıdaki koordinasyon hizmetleri, hastanenin resmî web sitesinin Liv Hospital Ulus için öne çıkardığı alanlarla eşleşir; her vakayı tesisin lisanslı tıbbi ekibi değerlendirir ve uygun tedaviye, varsa, onlar karar verir.",
+    "faqs": [
+      {
+        "q": "Liv Hospital Ulus nerede?",
+        "a": "Liv Hospital Ulus, İstanbul Beşiktaş'ın Ulus semtinde, Ahmet Adnan Saygun Caddesi, Canan Sokak No:5, 34340 adresindedir; bilgi, 24 Aralık 2026'da kontrol edilen hastanenin resmî web sitesindendir."
+      },
+      {
+        "q": "Liv Hospital Ulus ne zaman açıldı?",
+        "a": "Hastanenin resmî web sitesi, Liv Hospital Ulus'un 2013 yılında açıldığını belirtir. Liv adı, Leading International Vision ifadesinin baş harflerinden gelir."
+      },
+      {
+        "q": "Liv Hospital Ulus hangi tedavi alanlarını öne çıkarıyor?",
+        "a": "Resmî web sitesi; hastane içinde GMP standartlarında rejeneratif tıp kök hücre merkezi, komplike kanser cerrahisi için hibrit ameliyathanelerle robotik cerrahi, ileri düzey obezite cerrahisi, robotik diz ve kalça protezi, MR Linac radyoterapisi, ortopedi, kozmetik dermatoloji ve estetik, geçmeyen yara bakımı ve yanık tedavisini öne çıkarır. Bunlardan hangisinin vakanıza uygun olduğunu HEALIX değil, tesisin hekimleri değerlendirir."
+      },
+      {
+        "q": "Liv Hospital Ulus akredite mi?",
+        "a": "Hastanenin resmî web sitesi, Liv Hospital için Center of Excellence ve JCI akreditasyonlarını ve Ekonomi Bakanlığı tarafından Turquality markası olarak kabul edilmesini listeler; 24 Aralık 2026'da kontrol edilmiştir. Akreditasyon durumu değişebilir, başvuru sırasında güncel durumu sorun."
+      },
+      {
+        "q": "HEALIX üzerinden Liv Hospital Ulus için nasıl başvuru yaparım?",
+        "a": "Sorularınızı ve mevcut tıbbi raporlarınızı HEALIX MEDICAL'a gönderin. HEALIX, tesisin uluslararası hasta ekibiyle iletişimi koordine eder ve istediklerini hazırlamanıza yardımcı olur. HEALIX tanı koymaz, tedavi fiyatı yayınlamaz ve sonuç vaat etmez; değerlendirme ve varsa maliyet, vakanızı inceledikten sonra tesis tarafından belirlenir."
+      }
+    ],
+    "sourceNote": "Bu sayfadaki Liv Hospital Ulus bilgileri (açılış yılı, adın kökeni, akreditasyonlar, öne çıkarılan alanlar, adres ve havalimanı yolculuk süreleri) hastanenin resmî web sitesi livhospital.com'dan alınmış ve 24 Aralık 2026'da kontrol edilmiştir."
   },
   "liv-vadistanbul": {
     "metaTitle": "Liv Hospital Vadistanbul – Anlaşmalı Sağlık Tesisi, İstanbul",
