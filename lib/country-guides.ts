@@ -40,3 +40,30 @@ export const COUNTRY_GUIDE_COUNTRIES: Partial<Record<GuideId, Record<Locale, str
 export function countryGuideCountry(id: GuideId, locale: Locale): string | null {
   return COUNTRY_GUIDE_COUNTRIES[id]?.[locale] ?? null;
 }
+
+/** Dialling code shown as the form placeholder on each country guide, so
+ *  the example matches the visitor's own country. The Saudi and Gulf
+ *  guide covers several countries, so it keeps the generic placeholder. */
+export const COUNTRY_GUIDE_DIAL_CODES: Partial<Record<GuideId, string>> = {
+  "documents-tunisian-patients": "+216",
+  "documents-algerian-patients": "+213",
+  "documents-moroccan-patients": "+212",
+  "documents-libyan-patients": "+218",
+  "documents-iraqi-patients": "+964",
+  "documents-egyptian-patients": "+20",
+  "documents-jordanian-patients": "+962",
+  "documents-syrian-patients": "+963",
+  "documents-yemeni-patients": "+967",
+  "documents-sudanese-patients": "+249",
+  "documents-palestinian-patients": "+970",
+  "documents-emirati-patients": "+971",
+  "documents-kuwaiti-patients": "+965",
+  "documents-lebanese-patients": "+961",
+  "documents-qatari-patients": "+974",
+  "documents-omani-patients": "+968",
+  "documents-bahraini-patients": "+973",
+};
+
+export function countryGuideDialCode(id: GuideId): string | null {
+  return COUNTRY_GUIDE_DIAL_CODES[id] ?? null;
+}

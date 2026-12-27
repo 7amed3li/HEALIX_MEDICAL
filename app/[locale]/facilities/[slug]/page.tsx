@@ -34,6 +34,7 @@ import { FaqAccordion } from "@/components/ui/FaqAccordion";
 import { BdiText } from "@/components/ui/BdiText";
 import { TactileButton } from "@/components/ui/TactileButton";
 import { ContactCta } from "@/components/home/ContactCta";
+import { siteConfig, isValidWhatsAppUrl } from "@/lib/config/site";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -122,6 +123,17 @@ export default async function FacilityDetailPage({ params }: Props) {
   const t = dict.facilityPage;
   const loc = locale as Locale;
   const displayName = localizedFacilityName(facility, loc);
+  /** WhatsApp first message names this facility, same pattern as the
+   *  service pages, so the coordinator knows which facility page the
+   *  visitor came from. */
+  const whatsappPrefill = dict.common.whatsappPrefillFacility.replaceAll(
+    "{topic}",
+    displayName
+  );
+  const whatsappHref =
+    whatsappPrefill && isValidWhatsAppUrl(siteConfig.contact.whatsapp)
+      ? `${siteConfig.contact.whatsapp}?text=${encodeURIComponent(whatsappPrefill)}`
+      : null;
   const cityName = facilityCityNames[facility.city]?.[loc] ?? facility.city;
   const district = facilityDistricts[facility.id]?.[loc];
 
@@ -197,9 +209,21 @@ export default async function FacilityDetailPage({ params }: Props) {
               <BdiText text={content.intro} />
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
+              {whatsappHref && (
+                <a
+                  data-contact-track="facility-whatsapp"
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary min-h-12 px-6 py-3 text-sm"
+                >
+                  <span>{dict.common.ctaWhatsapp}</span>
+                  <ArrowRight className="flip-rtl h-4 w-4" aria-hidden="true" />
+                </a>
+              )}
               <TactileButton
                 href={pagePath(loc, "contact")}
-                variant="primary"
+                variant={whatsappHref ? "secondary" : "primary"}
                 className="min-h-12 px-6 py-3 text-sm"
               >
                 <span>{content.cta}</span>

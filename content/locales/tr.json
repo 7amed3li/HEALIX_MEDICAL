@@ -40,6 +40,7 @@
     "step": "Adım",
     "whatsappPrefillGuide": "Merhaba HEALIX, \"{topic}\" rehberinizi okudum. Ülkem: {country}. Sorduğum hizmet: Türkiye’de tedavi koordinasyonu.",
     "whatsappPrefillService": "Merhaba HEALIX, {topic} sayfanızı okudum. Sorduğum hizmet: {topic}. Ülkem: ...",
+    "whatsappPrefillFacility": "Merhaba HEALIX, {topic} sayfanızı okudum. Bu kuruluşla iletişim koordinasyonu hakkında bilgi almak istiyorum. Ülkem: ... Sorduğum hizmet: ...",
     "guideContextLabel": "Rehber bağlamı"
   },
   "home": {
@@ -166,7 +167,7 @@
     ]
   },
   "about": {
-    "metaTitle": "HEALIX MEDICAL Hakkında – Uluslararası Hasta Koordinasyonu",
+    "metaTitle": "Uluslararası Hasta Koordinasyonu",
     "metaDescription": "HEALIX MEDICAL, Türkiye’de sağlık hizmetlerini araştıran uluslararası hastalar için süreç koordinasyonu sağlar. Rolümüzü ve çalışma ilkelerimizi öğrenin.",
     "title": "HEALIX MEDICAL hakkında",
     "lead": "HEALIX MEDICAL, Türkiye’de sağlık hizmetlerini araştıran uluslararası hastaların başvuru ve iletişim sürecini koordine eder.",
@@ -467,7 +468,7 @@
     "guideLinkText": "Bu rehber, Healix sağlık turizmindendir"
   },
   "faqPage": {
-    "metaTitle": "Sıkça Sorulan Sorular – HEALIX MEDICAL",
+    "metaTitle": "Sıkça Sorulan Sorular",
     "metaDescription": "HEALIX MEDICAL ile ilk iletişim, koordinasyon rolümüz, desteklenen diller, gizlilik ve Türkiye’ye seyahat süreci hakkında genel bilgiler.",
     "title": "Sıkça sorulan sorular",
     "lead": "Tanı amacı taşımayan genel bilgiler. Tanı, tıbbi uygunluk, tedavi veya organ nakli mevzuatına ilişkin sorular tıbbi ekip ve yetkili makamlarca yanıtlanmalıdır.",
@@ -527,7 +528,7 @@
     ]
   },
   "linksPage": {
-    "metaTitle": "Resmi Bağlantılar – HEALIX MEDICAL",
+    "metaTitle": "Resmi Bağlantılar",
     "metaDescription": "Tüm resmi HEALIX MEDICAL bağlantıları tek yerde: ülkeye göre WhatsApp, Tunus, Cezayir, Fas ve Libya'dan hastalar için belge rehberleri, hizmetler, sözleşmeli tesisler ve sosyal medya.",
     "title": "Resmi bağlantılar",
     "lead": "HEALIX MEDICAL ile iletişime geçmenin ve hasta rehberlerimizi okumanın tüm resmi yolları tek yerde.",
@@ -663,7 +664,7 @@
     "updated": "Son güncelleme",
     "reviewNotice": "Bu metin başlangıç sürümü olarak yayınlanmıştır ve nihai hukuki incelemeye tabidir.",
     "privacy": {
-      "metaTitle": "Gizlilik ve Çerezler – HEALIX MEDICAL",
+      "metaTitle": "Gizlilik ve Çerezler",
       "metaDescription": "HEALIX MEDICAL’in iletişim başvurularını nasıl işlediği, web sitesinde toplanan veriler ve çerez ile reklam araçlarına yaklaşımımız.",
       "title": "Gizlilik ve çerez politikası",
       "sections": [
@@ -714,7 +715,7 @@
       ]
     },
     "terms": {
-      "metaTitle": "Kullanım Koşulları – HEALIX MEDICAL",
+      "metaTitle": "Kullanım Koşulları",
       "metaDescription": "HEALIX MEDICAL web sitesinin kullanım koşulları, koordinasyon hizmetimizin niteliği ve sitedeki bilgilerin sınırları.",
       "title": "Kullanım koşulları",
       "sections": [
@@ -757,7 +758,7 @@
       ]
     },
     "disclaimer": {
-      "metaTitle": "Tıbbi Sorumluluk Reddi – HEALIX MEDICAL",
+      "metaTitle": "Tıbbi Sorumluluk Reddi",
       "metaDescription": "HEALIX MEDICAL bir hasta koordinasyon şirketidir. Web sitesi içeriği genel bilgilendirme amaçlıdır ve tıbbi tavsiye yerine geçmez.",
       "title": "Tıbbi sorumluluk reddi",
       "sections": [

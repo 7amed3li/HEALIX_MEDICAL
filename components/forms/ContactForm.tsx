@@ -29,6 +29,8 @@ type Props = {
   defaultCountry?: string;
   /** Guide or service context carried into the message, so it is not retyped. */
   defaultContext?: string;
+  /** Dialling code example matching the guide country, when known. */
+  defaultCountryCodePlaceholder?: string;
 };
 
 export function ContactForm({
@@ -39,6 +41,7 @@ export function ContactForm({
   defaultServiceId,
   defaultCountry,
   defaultContext,
+  defaultCountryCodePlaceholder,
 }: Props) {
   const f = dict.contact.form;
   const [startedAt] = useState<number>(() => Date.now());
@@ -344,7 +347,7 @@ export function ContactForm({
             dir="ltr"
             required={contactMethod !== "email"}
             autoComplete="tel-country-code"
-            placeholder={f.countryCodePlaceholder}
+            placeholder={defaultCountryCodePlaceholder ?? f.countryCodePlaceholder}
             value={countryCode}
             onChange={(e) => setCountryCode(e.target.value)}
             aria-invalid={hasError("countryCode")}

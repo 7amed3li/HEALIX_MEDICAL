@@ -21,7 +21,7 @@ import { BdiText } from "@/components/ui/BdiText";
 import { siteConfig } from "@/lib/config/site";
 import { services } from "@/content/services";
 import { ContactForm } from "@/components/forms/ContactForm";
-import { countryGuideCountry } from "@/lib/country-guides";
+import { countryGuideCountry, countryGuideDialCode } from "@/lib/country-guides";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -369,6 +369,7 @@ export default async function GuideDetailPage({ params }: Props) {
                   receiverConfigured={receiverConfigured}
                   defaultServiceId="general"
                   defaultCountry={guideCountry}
+                  defaultCountryCodePlaceholder={countryGuideDialCode(guide.id) ?? undefined}
                   defaultContext={`${dict.common.guideContextLabel}: ${content.name}`}
                 />
               </div>

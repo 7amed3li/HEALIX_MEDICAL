@@ -40,6 +40,7 @@
     "step": "Étape",
     "whatsappPrefillGuide": "Bonjour HEALIX, j’ai lu votre guide « {topic} ». Mon pays : {country}. Service concerné : coordination de soins en Türkiye.",
     "whatsappPrefillService": "Bonjour HEALIX, j’ai lu votre page « {topic} ». Service concerné : {topic}. Mon pays : ...",
+    "whatsappPrefillFacility": "Bonjour HEALIX, j’ai lu votre page « {topic} ». Je me renseigne sur la coordination du contact avec cet établissement. Mon pays : ... Service concerné : ...",
     "guideContextLabel": "Contexte du guide"
   },
   "home": {
@@ -166,7 +167,7 @@
     ]
   },
   "about": {
-    "metaTitle": "À propos de HEALIX MEDICAL – Coordination de patients",
+    "metaTitle": "Coordination de patients internationaux",
     "metaDescription": "HEALIX MEDICAL est une société de coordination au service des patients internationaux recherchant des services médicaux en Turquie. Notre rôle et nos principes.",
     "title": "À propos de HEALIX MEDICAL",
     "lead": "HEALIX MEDICAL coordonne le parcours des patients internationaux qui envisagent des services médicaux en Turquie.",
@@ -467,7 +468,7 @@
     "guideLinkText": "Ce guide est signé Healix, tourisme médical"
   },
   "faqPage": {
-    "metaTitle": "Questions fréquentes – HEALIX MEDICAL",
+    "metaTitle": "Questions fréquentes",
     "metaDescription": "Réponses aux questions générales sur la prise de contact avec HEALIX MEDICAL, notre rôle de coordination, les langues du site, la confidentialité et le voyage en Turquie.",
     "title": "Questions fréquentes",
     "lead": "Informations générales, non médicales. Les questions relatives au diagnostic, à l’éligibilité, au traitement ou à la législation sur le don d’organes doivent être adressées à l’équipe médicale et aux autorités compétentes.",
@@ -527,7 +528,7 @@
     ]
   },
   "linksPage": {
-    "metaTitle": "Liens officiels – HEALIX MEDICAL",
+    "metaTitle": "Liens officiels",
     "metaDescription": "Tous les liens officiels de HEALIX MEDICAL au même endroit : WhatsApp par pays, guides de documents pour les patients de Tunisie, d'Algérie, du Maroc et de Libye, services, établissements contractuels et réseaux sociaux.",
     "title": "Liens officiels",
     "lead": "Tous les moyens officiels de contacter HEALIX MEDICAL et de lire nos guides pour patients, au même endroit.",
@@ -663,7 +664,7 @@
     "updated": "Dernière mise à jour",
     "reviewNotice": "Ce texte est publié en version initiale et fait l’objet d’une vérification juridique.",
     "privacy": {
-      "metaTitle": "Confidentialité et cookies – HEALIX MEDICAL",
+      "metaTitle": "Confidentialité et cookies",
       "metaDescription": "Comment HEALIX MEDICAL traite les demandes de contact, quelles données le site collecte et notre approche des cookies et des outils publicitaires.",
       "title": "Politique de confidentialité et de cookies",
       "sections": [
@@ -714,7 +715,7 @@
       ]
     },
     "terms": {
-      "metaTitle": "Conditions d’utilisation – HEALIX MEDICAL",
+      "metaTitle": "Conditions d’utilisation",
       "metaDescription": "Conditions d’utilisation du site HEALIX MEDICAL, notamment la nature de notre service de coordination et les limites des informations publiées sur le site.",
       "title": "Conditions d’utilisation",
       "sections": [
@@ -757,7 +758,7 @@
       ]
     },
     "disclaimer": {
-      "metaTitle": "Avertissement médical – HEALIX MEDICAL",
+      "metaTitle": "Avertissement médical",
       "metaDescription": "HEALIX MEDICAL est une société de coordination de patients. Le contenu du site est une information générale et ne remplace pas un avis médical.",
       "title": "Avertissement médical",
       "sections": [
