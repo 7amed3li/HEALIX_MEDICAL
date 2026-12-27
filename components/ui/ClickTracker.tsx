@@ -17,12 +17,14 @@ export function ClickTracker() {
       if (!anchor) return;
       const href = anchor.getAttribute("href") || "";
       const path = window.location.pathname;
+      const locale = path.split("/")[1] || "";
+      const placement = anchor.getAttribute("data-contact-track") || "untagged";
       if (href.startsWith("tel:")) {
-        track("call_click", { path });
+        track("call_click", { path, locale, placement });
       } else if (href.includes("wa.me") || href.includes("whatsapp.com")) {
-        track("whatsapp_click", { path });
+        track("whatsapp_click", { path, locale, placement });
       } else if (href.startsWith("mailto:")) {
-        track("email_click", { path });
+        track("email_click", { path, locale, placement });
       }
     }
     document.addEventListener("click", onClick);

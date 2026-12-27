@@ -38,8 +38,9 @@
     "coordinationNotice": "HEALIX MEDICAL coordinates communication and the patient journey. Diagnosis, eligibility, treatment decisions and medical care are the responsibility of the licensed hospital and medical team.",
     "featured": "Key Specialty",
     "step": "Step",
-    "whatsappPrefillGuide": "Hello HEALIX, I read your guide \"{topic}\" and I would like to ask about treatment coordination in Türkiye.",
-    "whatsappPrefillService": "Hello HEALIX, I read your {topic} page and would like to ask about treatment coordination in Türkiye."
+    "whatsappPrefillGuide": "Hello HEALIX, I read your guide \"{topic}\". My country: {country}. Service I am asking about: treatment coordination in Türkiye.",
+    "whatsappPrefillService": "Hello HEALIX, I read your {topic} page. Service I am asking about: {topic}. My country: ...",
+    "guideContextLabel": "Guide context"
   },
   "home": {
     "hero": {
@@ -589,13 +590,16 @@
       "libya": "Libya",
       "morocco": "Morocco",
       "tunisia": "Tunisia"
-    }
+    },
+    "formTitle": "Start your enquiry from this guide",
+    "formText": "Your country and this guide context are already filled in, so you do not need to type them again. Please do not add medical details."
   },
   "contact": {
-    "metaTitle": "Contact HEALIX on WhatsApp | Treatment in Istanbul, Türkiye",
+    "metaTitle": "Contact on WhatsApp | Treatment in Istanbul, Türkiye",
     "metaDescription": "Start a treatment enquiry for Istanbul and Türkiye on WhatsApp or through the contact form. Do not send medical reports through the website.",
     "title": "Start your enquiry",
     "lead": "Share a few contact details and the service you are asking about. A coordinator will contact you using your preferred method.",
+    "proofLine": "HEALIX MEDICAL coordinates communication with 33 contracted healthcare facilities in Türkiye.",
     "beforeTitle": "Before you send",
     "before": [
       "Do not include diagnoses, reports, images or medical history.",

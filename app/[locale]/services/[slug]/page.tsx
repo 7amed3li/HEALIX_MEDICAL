@@ -97,7 +97,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   const whatsappPrefill =
     "whatsappPrefill" in content
       ? (content.whatsappPrefill as string)
-      : dict.common.whatsappPrefillService.replace("{topic}", content.name);
+      : dict.common.whatsappPrefillService.replaceAll("{topic}", content.name);
   const whatsappHref =
     whatsappPrefill && isValidWhatsAppUrl(siteConfig.contact.whatsapp)
       ? `${siteConfig.contact.whatsapp}?text=${encodeURIComponent(whatsappPrefill)}`
@@ -158,6 +158,7 @@ export default async function ServiceDetailPage({ params }: Props) {
               <div className="mt-8 flex flex-wrap items-center gap-3.5">
                 {whatsappHref && (
                   <a
+                    data-contact-track="service-whatsapp"
                     href={whatsappHref}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -168,7 +169,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                   </a>
                 )}
                 <TactileButton
-                  href={pagePath(locale as Locale, "contact")}
+                  href={`${pagePath(locale as Locale, "contact")}?service=${svc.id}`}
                   variant={whatsappHref ? "secondary" : "primary"}
                   className="min-h-12 px-6 py-3 text-sm"
                 >
@@ -407,7 +408,7 @@ export default async function ServiceDetailPage({ params }: Props) {
             </div>
             <div className="mt-6 shrink-0 lg:mt-0">
               <Link
-                href={pagePath(locale as Locale, "contact")}
+                href={`${pagePath(locale as Locale, "contact")}?service=${svc.id}`}
                 className="btn-primary min-h-12 px-6 py-3 text-sm"
               >
                 <span>{content.cta}</span>

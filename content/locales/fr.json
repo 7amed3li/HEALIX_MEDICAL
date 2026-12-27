@@ -38,8 +38,9 @@
     "coordinationNotice": "HEALIX MEDICAL coordonne la communication et le parcours du patient. Le diagnostic, l’éligibilité, les décisions thérapeutiques et les soins médicaux relèvent de la responsabilité de l’hôpital et de l’équipe médicale agréés.",
     "featured": "Spécialité phare",
     "step": "Étape",
-    "whatsappPrefillGuide": "Bonjour HEALIX, j’ai lu votre guide « {topic} » et je souhaite me renseigner sur la coordination de soins en Türkiye.",
-    "whatsappPrefillService": "Bonjour HEALIX, j’ai lu votre page « {topic} » et je souhaite me renseigner sur la coordination de soins en Turquie."
+    "whatsappPrefillGuide": "Bonjour HEALIX, j’ai lu votre guide « {topic} ». Mon pays : {country}. Service concerné : coordination de soins en Türkiye.",
+    "whatsappPrefillService": "Bonjour HEALIX, j’ai lu votre page « {topic} ». Service concerné : {topic}. Mon pays : ...",
+    "guideContextLabel": "Contexte du guide"
   },
   "home": {
     "hero": {
@@ -589,13 +590,16 @@
       "libya": "Libye",
       "morocco": "Maroc",
       "tunisia": "Tunisie"
-    }
+    },
+    "formTitle": "Commencez votre demande depuis ce guide",
+    "formText": "Votre pays et le contexte de ce guide sont déjà remplis, inutile de les saisir à nouveau. Merci de ne pas ajouter de détails médicaux."
   },
   "contact": {
-    "metaTitle": "Contacter HEALIX sur WhatsApp | Soins à Istanbul et en Turquie",
+    "metaTitle": "Contacter sur WhatsApp | Soins à Istanbul et en Turquie",
     "metaDescription": "Commencez votre demande de soins à Istanbul et en Turquie sur WhatsApp ou par le formulaire. N’envoyez pas de rapports médicaux via le site.",
     "title": "Faire une demande",
     "lead": "Indiquez quelques coordonnées et le service qui vous intéresse. Un coordinateur vous contactera par le moyen de votre choix.",
+    "proofLine": "HEALIX MEDICAL coordonne la communication avec 33 établissements de santé sous contrat en Türkiye.",
     "beforeTitle": "Avant d’envoyer",
     "before": [
       "N’indiquez ni diagnostic, ni rapport, ni image, ni antécédents médicaux.",

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { track } from "@vercel/analytics";
 import Link from "next/link";
 import { AlertCircle, CheckCircle2, Info, Mail, Phone } from "lucide-react";
@@ -25,6 +25,10 @@ type Props = {
   receiverConfigured: boolean;
   /** When embedded on a service page, preselect that service in the form. */
   defaultServiceId?: string;
+  /** When embedded on a country guide, prefill the visitor country. */
+  defaultCountry?: string;
+  /** Guide or service context carried into the message, so it is not retyped. */
+  defaultContext?: string;
 };
 
 export function ContactForm({
@@ -33,11 +37,13 @@ export function ContactForm({
   serviceOptions,
   receiverConfigured,
   defaultServiceId,
+  defaultCountry,
+  defaultContext,
 }: Props) {
   const f = dict.contact.form;
   const [startedAt] = useState<number>(() => Date.now());
   const [name, setName] = useState("");
-  const [country, setCountry] = useState("");
+  const [country, setCountry] = useState(defaultCountry ?? "");
   const [language, setLanguage] = useState<string>(locale);
   const [contactMethod, setContactMethod] = useState<string>("whatsapp");
   const [contactValue, setContactValue] = useState("");
@@ -45,7 +51,7 @@ export function ContactForm({
   const [bestContactTime, setBestContactTime] = useState<string>("any");
   const [service, setService] = useState(defaultServiceId ?? "");
   const [consent, setConsent] = useState(false);
-  const [message, setMessage] = useState("");
+  const [message, setMessage] = useState(defaultContext ?? "");
   const [website, setWebsite] = useState(""); // honeypot
 
   const [errors, setErrors] = useState<ContactField[]>([]);
@@ -53,6 +59,24 @@ export function ContactForm({
   const [mailtoHref, setMailtoHref] = useState<string | null>(null);
 
   const hasError = (field: ContactField) => errors.includes(field);
+
+  useEffect(() => {
+    if (defaultCountry || defaultContext || defaultServiceId) return;
+    const params = new URLSearchParams(window.location.search);
+    const serviceParam = params.get("service");
+    const countryParam = params.get("country");
+    const contextParam = params.get("context");
+    const frame = requestAnimationFrame(() => {
+      if (serviceParam && (serviceParam === "general" || serviceOptions.some((o) => o.id === serviceParam))) {
+        setService(serviceParam);
+      }
+      if (countryParam && countryParam.length <= 80) setCountry(countryParam);
+      if (contextParam && contextParam.length <= 300) setMessage(contextParam);
+    });
+    return () => cancelAnimationFrame(frame);
+    // Runs once on mount to carry referring guide/service context into the form.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   function buildMailtoUrl(data: {
     name: string;
@@ -148,6 +172,7 @@ export function ContactForm({
 
   return (
     <form
+      data-contact-track="contact-form"
       onSubmit={handleSubmit}
       noValidate
       className="rounded-[1.75rem] border border-line-soft bg-white p-7 shadow-card sm:p-10"
@@ -308,7 +333,6 @@ export function ContactForm({
           )}
         </div>
 
-        {contactMethod !== "email" && (
         <div>
           <label htmlFor="contact-country-code" className="block text-sm font-semibold text-navy">
             {f.countryCode} {contactMethod !== "email" && <span className="text-brand-red">*</span>}
@@ -337,7 +361,6 @@ export function ContactForm({
             </p>
           )}
         </div>
-        )}
 
         <div>
           <label htmlFor="contact-best-time" className="block text-sm font-semibold text-navy">

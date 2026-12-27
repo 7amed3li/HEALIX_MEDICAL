@@ -61,6 +61,7 @@ export function FloatingWhatsApp({ locale }: Props) {
       }`}
     >
       <motion.a
+        data-contact-track="floating-whatsapp"
         href={url}
         target="_blank"
         rel="noopener noreferrer"

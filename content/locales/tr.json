@@ -38,8 +38,9 @@
     "coordinationNotice": "HEALIX MEDICAL, hasta yolculuğunu ve iletişimi koordine eder. Tanı, uygunluk, tedavi kararı ve tıbbi uygulama lisanslı hastane ve sağlık ekibinin sorumluluğundadır.",
     "featured": "Öne Çıkan Branş",
     "step": "Adım",
-    "whatsappPrefillGuide": "Merhaba HEALIX, \"{topic}\" rehberinizi okudum ve Türkiye’de tedavi koordinasyonu hakkında bilgi almak istiyorum.",
-    "whatsappPrefillService": "Merhaba HEALIX, {topic} sayfanızı okudum ve Türkiye’de tedavi koordinasyonu hakkında bilgi almak istiyorum."
+    "whatsappPrefillGuide": "Merhaba HEALIX, \"{topic}\" rehberinizi okudum. Ülkem: {country}. Sorduğum hizmet: Türkiye’de tedavi koordinasyonu.",
+    "whatsappPrefillService": "Merhaba HEALIX, {topic} sayfanızı okudum. Sorduğum hizmet: {topic}. Ülkem: ...",
+    "guideContextLabel": "Rehber bağlamı"
   },
   "home": {
     "hero": {
@@ -589,13 +590,16 @@
       "libya": "Libya",
       "morocco": "Fas",
       "tunisia": "Tunus"
-    }
+    },
+    "formTitle": "Bu rehberden başvurunuzu başlatın",
+    "formText": "Ülkeniz ve bu rehberin bağlamı formda hazır yazılıdır, yeniden yazmanız gerekmez. Lütfen tıbbi ayrıntı eklemeyin."
   },
   "contact": {
-    "metaTitle": "HEALIX ile WhatsApp’tan İletişim | İstanbul ve Türkiye’de Tedavi",
+    "metaTitle": "WhatsApp'tan İletişim | İstanbul ve Türkiye'de Tedavi",
     "metaDescription": "İstanbul ve Türkiye’de tedavi başvurunuzu WhatsApp veya iletişim formuyla başlatın. Web sitesi üzerinden tıbbi rapor göndermeyin.",
     "title": "İlk başvurunuzu başlatın",
     "lead": "Temel iletişim bilgilerinizi ve sormak istediğiniz hizmeti paylaşın. Koordinatörümüz tercih ettiğiniz yöntemle sizinle iletişime geçecektir.",
+    "proofLine": "HEALIX MEDICAL, Türkiye'de sözleşmeli 33 sağlık kuruluşu ile iletişimi koordine eder.",
     "beforeTitle": "Göndermeden önce",
     "before": [
       "Tanı, rapor, görüntüleme veya tıbbi geçmiş bilgisi yazmayın.",

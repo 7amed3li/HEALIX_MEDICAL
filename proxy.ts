@@ -35,6 +35,7 @@ const TURKISH_LEGACY: Record<string, string> = {
   "/hakkimizda": "/tr/about",
   "/iletisim": "/tr/contact",
   "/tedaviler": "/tr/services",
+  "/hastaneler": "/tr/facilities",
   "/tr/hakkimizda": "/tr/about",
   "/tr/iletisim": "/tr/contact",
   "/tr/tedaviler": "/tr/services",

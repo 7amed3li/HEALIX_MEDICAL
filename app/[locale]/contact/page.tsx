@@ -55,6 +55,10 @@ export default async function ContactPage({ params }: Props) {
             <p className="mt-3 text-base leading-relaxed text-slate sm:text-lg">
               {dict.contact.lead}
             </p>
+            <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-line-soft bg-white px-4 py-2 text-sm font-semibold text-navy shadow-soft">
+              <ShieldCheck className="h-4 w-4 shrink-0 text-action" aria-hidden="true" />
+              <span>{dict.contact.proofLine}</span>
+            </p>
           </div>
         </div>
       </section>
@@ -66,6 +70,7 @@ export default async function ContactPage({ params }: Props) {
             <div className="mb-10 flex flex-wrap items-center gap-3 rounded-[1.5rem] border border-line-soft bg-white p-4 text-sm text-navy shadow-soft sm:p-5">
               {siteConfig.contact.phone && (
                 <a
+                  data-contact-track="contact-phone"
                   href={`tel:${siteConfig.contact.phone}`}
                   className="group flex items-center gap-3.5 rounded-xl p-2 transition-colors hover:bg-mist/70"
                 >
@@ -79,6 +84,7 @@ export default async function ContactPage({ params }: Props) {
               )}
               {siteConfig.contact.email && (
                 <a
+                  data-contact-track="contact-email"
                   href={`mailto:${siteConfig.contact.email}`}
                   className="group flex items-center gap-3.5 rounded-xl p-2 transition-colors hover:bg-mist/70"
                 >
@@ -92,6 +98,7 @@ export default async function ContactPage({ params }: Props) {
               )}
               {hasWhatsApp && siteConfig.contact.whatsapp && (
                 <a
+                  data-contact-track="contact-whatsapp"
                   href={whatsappHref(locale) ?? siteConfig.contact.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"

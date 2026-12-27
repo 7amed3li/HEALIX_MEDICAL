@@ -86,6 +86,7 @@ export function Hero({ locale, dict }: Props) {
           <div className="anim-hero-4 mt-6 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
             {isValidWhatsAppUrl(siteConfig.contact.whatsapp) ? (
               <a
+                data-contact-track="hero-whatsapp"
                 href={whatsappHref(locale) ?? siteConfig.contact.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"

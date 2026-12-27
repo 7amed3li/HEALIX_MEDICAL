@@ -21,6 +21,30 @@
 - Dedicated agreement (2 facilities): Liv Hospital Ulus, Liv Hospital Vadistanbul
 - MLP / Medical Park & University agreement (31 facilities): Medical Park, VM Medical Park, Liv Hospital (Ankara, Gaziantep, Samsun), İstinye Üniversitesi Tıp Fakültesi Hastanesi (including Dental Research & Application Center), and İstanbul Aydın Üniversitesi Sağlık Uygulama ve Araştırma Merkezi.
 
+## Country Guides for Patients
+- Documents a Tunisian Patient Needs for a Liver or Kidney Transplant in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-tunisian-patients
+- Documents an Algerian Patient Needs for a Liver or Kidney Transplant in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-algerian-patients
+- Documents a Moroccan Patient Needs for a Liver or Kidney Transplant in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-moroccan-patients
+- Documents a Libyan Patient Needs for a Liver or Kidney Transplant in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-libyan-patients
+- Guide for Iraqi Patients: Treatment and Organ Transplantation in Turkey: https://www.healixistanbul.com.tr/en/guides/documents-iraqi-patients
+- Guide for Saudi and Gulf Patients: Treatment in Turkey: https://www.healixistanbul.com.tr/en/guides/documents-saudi-gulf-patients
+- Guide for Egyptian Patients: Treatment in Turkey: https://www.healixistanbul.com.tr/en/guides/documents-egyptian-patients
+- Guide for Jordanian Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-jordanian-patients
+- Guide for Syrian Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-syrian-patients
+- Guide for Yemeni Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-yemeni-patients
+- Guide for Sudanese Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-sudanese-patients
+- Guide for Palestinian Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-palestinian-patients
+- Guide for Emirati Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-emirati-patients
+- Guide for Kuwaiti Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-kuwaiti-patients
+- Guide for Lebanese Patients Seeking Treatment in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-lebanese-patients
+- Qatar Patient Guide to Treatment in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-qatari-patients
+- Oman Patient Guide: Treatment in Türkiye, Days and Documents: https://www.healixistanbul.com.tr/en/guides/documents-omani-patients
+- Guide for Bahraini Patients Seeking Treatment in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-bahraini-patients
+
+## All Guides and Pages
+- Guides index (all languages): https://www.healixistanbul.com.tr/en/guides
+- Sitemap with every page in Arabic, English, French, Russian and Turkish: https://www.healixistanbul.com.tr/sitemap.xml
+
 ## Official Contact Channels
 - Phone & WhatsApp: +90 552 138 97 21 (https://wa.me/905521389721)
 - Email: healixtr@gmail.com

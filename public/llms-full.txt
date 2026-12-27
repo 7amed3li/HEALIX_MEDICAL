@@ -1,4 +1,4 @@
-# HEALIX MEDICAL – Full Services & Contracted Network Reference
+# HEALIX MEDICAL: Full Services & Contracted Network Reference
 
 > Official Domain: https://www.healixistanbul.com.tr
 > Phone & WhatsApp: +90 552 138 97 21 (https://wa.me/905521389721)
@@ -6,18 +6,18 @@
 > Role: International patient coordination and communication services in Türkiye. All clinical diagnosis, eligibility, and treatment decisions remain exclusively with licensed hospitals and medical teams.
 
 ## 1. Medical Coordination Services (12 Specialties)
-1. Liver Transplantation — https://www.healixistanbul.com.tr/en/services/liver-transplantation
-2. Kidney Transplantation — https://www.healixistanbul.com.tr/en/services/kidney-transplantation
-3. Parkinson's Disease — https://www.healixistanbul.com.tr/en/services/parkinsons-disease
-4. Orthopedic Surgery — https://www.healixistanbul.com.tr/en/services/orthopedic-surgery
-5. Neurosurgery — https://www.healixistanbul.com.tr/en/services/neurosurgery
-6. Urology and Prostate Care — https://www.healixistanbul.com.tr/en/services/urology-prostate-care
-7. Endocrinology — https://www.healixistanbul.com.tr/en/services/endocrinology
-8. Gastroenterology — https://www.healixistanbul.com.tr/en/services/gastroenterology
-9. Oncology — https://www.healixistanbul.com.tr/en/services/oncology
-10. Cardiology — https://www.healixistanbul.com.tr/en/services/cardiology
-11. Rehabilitation and Physiotherapy — https://www.healixistanbul.com.tr/en/services/rehabilitation-physiotherapy
-12. Hematology — https://www.healixistanbul.com.tr/en/services/hematology
+1. Liver Transplantation: https://www.healixistanbul.com.tr/en/services/liver-transplantation
+2. Kidney Transplantation: https://www.healixistanbul.com.tr/en/services/kidney-transplantation
+3. Parkinson's Disease: https://www.healixistanbul.com.tr/en/services/parkinsons-disease
+4. Orthopedic Surgery: https://www.healixistanbul.com.tr/en/services/orthopedic-surgery
+5. Neurosurgery: https://www.healixistanbul.com.tr/en/services/neurosurgery
+6. Urology and Prostate Care: https://www.healixistanbul.com.tr/en/services/urology-prostate-care
+7. Endocrinology: https://www.healixistanbul.com.tr/en/services/endocrinology
+8. Gastroenterology: https://www.healixistanbul.com.tr/en/services/gastroenterology
+9. Oncology: https://www.healixistanbul.com.tr/en/services/oncology
+10. Cardiology: https://www.healixistanbul.com.tr/en/services/cardiology
+11. Rehabilitation and Physiotherapy: https://www.healixistanbul.com.tr/en/services/rehabilitation-physiotherapy
+12. Hematology: https://www.healixistanbul.com.tr/en/services/hematology
 
 ## 2. Contracted Healthcare Facilities (33 Named Facilities)
 
@@ -52,8 +52,35 @@
 26. MEDICAL PARK SEYHAN HASTANESİ (Adana)
 27. MEDICAL PARK GEBZE HASTANESİ (Kocaeli)
 28. VM MEDICAL PARK KOCAELİ HASTANESİ (Kocaeli)
-29. İSTİNYE ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ – ESENYURT EK BİNASI (İstanbul)
-30. İSTİNYE ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ – TOPKAPI EK BİNASI (İstanbul)
-31. İSTİNYE ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ – GAZİOSMANPAŞA EK BİNASI (İstanbul)
-32. İSTİNYE ÜNİVERSİTESİ AĞIZ VE DİŞ SAĞLIĞI ARAŞTIRMA VE UYGULAMA MERKEZİ (İstanbul – Dental Center)
+29. İSTİNYE ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ: ESENYURT EK BİNASI (İstanbul)
+30. İSTİNYE ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ: TOPKAPI EK BİNASI (İstanbul)
+31. İSTİNYE ÜNİVERSİTESİ TIP FAKÜLTESİ HASTANESİ: GAZİOSMANPAŞA EK BİNASI (İstanbul)
+32. İSTİNYE ÜNİVERSİTESİ AĞIZ VE DİŞ SAĞLIĞI ARAŞTIRMA VE UYGULAMA MERKEZİ (İstanbul: Dental Center)
 33. İSTANBUL AYDIN ÜNİVERSİTESİ SAĞLIK UYGULAMA VE ARAŞTIRMA MERKEZİ (İstanbul)
+
+## 3. Country Guides for Patients (English index, same guides in Arabic, French, Russian and Turkish)
+- Documents a Tunisian Patient Needs for a Liver or Kidney Transplant in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-tunisian-patients
+- Documents an Algerian Patient Needs for a Liver or Kidney Transplant in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-algerian-patients
+- Documents a Moroccan Patient Needs for a Liver or Kidney Transplant in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-moroccan-patients
+- Documents a Libyan Patient Needs for a Liver or Kidney Transplant in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-libyan-patients
+- Guide for Iraqi Patients: Treatment and Organ Transplantation in Turkey: https://www.healixistanbul.com.tr/en/guides/documents-iraqi-patients
+- Guide for Saudi and Gulf Patients: Treatment in Turkey: https://www.healixistanbul.com.tr/en/guides/documents-saudi-gulf-patients
+- Guide for Egyptian Patients: Treatment in Turkey: https://www.healixistanbul.com.tr/en/guides/documents-egyptian-patients
+- Guide for Jordanian Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-jordanian-patients
+- Guide for Syrian Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-syrian-patients
+- Guide for Yemeni Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-yemeni-patients
+- Guide for Sudanese Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-sudanese-patients
+- Guide for Palestinian Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-palestinian-patients
+- Guide for Emirati Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-emirati-patients
+- Guide for Kuwaiti Patients: Treatment in Türkiye, Visa and Documents: https://www.healixistanbul.com.tr/en/guides/documents-kuwaiti-patients
+- Guide for Lebanese Patients Seeking Treatment in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-lebanese-patients
+- Qatar Patient Guide to Treatment in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-qatari-patients
+- Oman Patient Guide: Treatment in Türkiye, Days and Documents: https://www.healixistanbul.com.tr/en/guides/documents-omani-patients
+- Guide for Bahraini Patients Seeking Treatment in Türkiye: https://www.healixistanbul.com.tr/en/guides/documents-bahraini-patients
+
+## 4. Key Pages
+- Facilities: https://www.healixistanbul.com.tr/en/facilities
+- Services: https://www.healixistanbul.com.tr/en/services
+- Guides: https://www.healixistanbul.com.tr/en/guides
+- Contact: https://www.healixistanbul.com.tr/en/contact
+- Sitemap: https://www.healixistanbul.com.tr/sitemap.xml

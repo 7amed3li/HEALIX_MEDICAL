@@ -57,6 +57,8 @@ const nextConfig: NextConfig = {
       add("/hakkimizda", "/tr/about");
       add("/iletisim", "/tr/contact");
       add("/tedaviler", "/tr/services");
+      add("/hastaneler", "/tr/facilities");
+      add("/hastaneler/", "/tr/facilities");
       add("/tr/hakkimizda", "/tr/about");
       add("/tr/iletisim", "/tr/contact");
       add("/tr/tedaviler", "/tr/services");

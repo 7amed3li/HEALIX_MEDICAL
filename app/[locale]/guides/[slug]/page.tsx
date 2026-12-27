@@ -19,6 +19,9 @@ import { GuideIcon } from "@/components/guides/GuideIcon";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
 import { BdiText } from "@/components/ui/BdiText";
 import { siteConfig } from "@/lib/config/site";
+import { services } from "@/content/services";
+import { ContactForm } from "@/components/forms/ContactForm";
+import { countryGuideCountry } from "@/lib/country-guides";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -126,6 +129,13 @@ export default async function GuideDetailPage({ params }: Props) {
     "rehabilitation-physiotherapy-turkey",
   ];
   const transplantServices = ["kidney-transplantation", "liver-transplantation"] as const;
+  const guideCountry = countryGuideCountry(guide.id, locale as Locale);
+  const whatsappText = dict.common.whatsappPrefillGuide
+    .replace("{topic}", content.name)
+    .replace("{country}", guideCountry ?? "...");
+  const whatsappLink = `${siteConfig.contact.whatsapp}?text=${encodeURIComponent(whatsappText)}`;
+  const serviceOptions = services.map((item) => ({ id: item.id, name: serviceDict[item.id].name }));
+  const receiverConfigured = Boolean(process.env.CONTACT_RECEIVER_URL || process.env.RESEND_API_KEY);
 
   const updatedLabel = new Intl.DateTimeFormat(localeConfig[locale].htmlLang, {
     dateStyle: "long",
@@ -169,9 +179,8 @@ export default async function GuideDetailPage({ params }: Props) {
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <a
-                href={`${siteConfig.contact.whatsapp}?text=${encodeURIComponent(
-                  dict.common.whatsappPrefillGuide.replace("{topic}", content.name)
-                )}`}
+                data-contact-track="guide-whatsapp"
+                href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary min-h-12 px-6 py-3 text-sm"
@@ -340,6 +349,32 @@ export default async function GuideDetailPage({ params }: Props) {
             </div>
           )}
 
+          {/* 5c. Embedded enquiry form on country guides, with country and
+              guide context prefilled so the visitor does not retype them. */}
+          {guideCountry && (
+            <div className="border-t border-line-soft pt-14">
+              <div className="max-w-3xl">
+                <h2 className="text-2xl font-semibold text-navy sm:text-[1.7rem]">
+                  {dict.guidesPage.formTitle}
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-slate sm:text-base">
+                  {dict.guidesPage.formText}
+                </p>
+              </div>
+              <div className="mt-8 max-w-3xl">
+                <ContactForm
+                  locale={locale as Locale}
+                  dict={dict}
+                  serviceOptions={serviceOptions}
+                  receiverConfigured={receiverConfigured}
+                  defaultServiceId="general"
+                  defaultCountry={guideCountry}
+                  defaultContext={`${dict.common.guideContextLabel}: ${content.name}`}
+                />
+              </div>
+            </div>
+          )}
+
           {/* 6. CTA banner */}
           <div className="on-dark surface-dark grain relative overflow-hidden rounded-[2rem] p-8 shadow-lift sm:p-11 lg:flex lg:items-center lg:justify-between lg:gap-10">
             <span
@@ -356,9 +391,8 @@ export default async function GuideDetailPage({ params }: Props) {
             </div>
             <div className="mt-6 shrink-0 lg:mt-0">
               <a
-                href={`${siteConfig.contact.whatsapp}?text=${encodeURIComponent(
-                  dict.common.whatsappPrefillGuide.replace("{topic}", content.name)
-                )}`}
+                data-contact-track="guide-whatsapp-cta"
+                href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary min-h-12 px-6 py-3 text-sm"

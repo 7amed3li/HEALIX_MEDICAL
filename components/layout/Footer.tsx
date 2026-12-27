@@ -86,6 +86,7 @@ export function Footer({ locale, dict }: Props) {
                 )}
                 {hasWhatsApp && siteConfig.contact.whatsapp && (
                   <a
+                    data-contact-track="footer-whatsapp"
                     href={whatsappHref(locale) ?? siteConfig.contact.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
