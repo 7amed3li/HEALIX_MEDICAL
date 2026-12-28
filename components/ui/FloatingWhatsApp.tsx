@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
 import { isValidWhatsAppUrl, whatsappHref } from "@/lib/config/site";
 import type { Locale } from "@/lib/i18n/config";
@@ -23,7 +24,8 @@ const LABELS: Record<Locale, string> = {
  * the viewport so it never covers footer disclaimers, copyright, or attribution links.
  */
 export function FloatingWhatsApp({ locale }: Props) {
-  const url = whatsappHref(locale);
+  const pathname = usePathname();
+  const url = whatsappHref(locale, pathname);
   const [footerVisible, setFooterVisible] = useState(false);
 
   useEffect(() => {

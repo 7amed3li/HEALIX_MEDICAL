@@ -124,10 +124,27 @@ const WHATSAPP_PREFILL: Record<string, string> = {
   tr: "Merhaba HEALIX MEDICAL, Türkiye'de tedavi koordinasyonu hakkında bilgi almak istiyorum. Ülkem: ... Tercih ettiğim dil: Türkçe. Sorduğum hizmet: ...",
 };
 
-/** WhatsApp link with a first-message template in the page language. */
-export function whatsappHref(locale: string): string | null {
+const WHATSAPP_PAGE_LINE: Record<string, string> = {
+  ar: "الصفحة التي أكتب منها:",
+  en: "Page I am writing from:",
+  fr: "Page depuis laquelle j'écris :",
+  ru: "Страница, с которой я пишу:",
+  tr: "Yazdığım sayfa:",
+};
+
+/**
+ * WhatsApp link with a first-message template in the page language.
+ * When the visitor is on an inner page, the template names that page so the
+ * first message carries its own context instead of arriving generic.
+ */
+export function whatsappHref(locale: string, pagePath?: string | null): string | null {
   const base = siteConfig.contact.whatsapp;
   if (!isValidWhatsAppUrl(base)) return null;
-  const text = WHATSAPP_PREFILL[locale] ?? WHATSAPP_PREFILL.en;
+  let text = WHATSAPP_PREFILL[locale] ?? WHATSAPP_PREFILL.en;
+  const inner = pagePath?.replace(new RegExp(`^/${locale}/?`), "").replace(/\/$/, "");
+  if (inner) {
+    const line = WHATSAPP_PAGE_LINE[locale] ?? WHATSAPP_PAGE_LINE.en;
+    text = `${text} ${line} https://www.healixistanbul.com.tr/${locale}/${inner}`;
+  }
   return `${base}?text=${encodeURIComponent(text)}`;
 }
